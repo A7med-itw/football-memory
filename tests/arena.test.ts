@@ -9,7 +9,7 @@ it('locks membership, clocks, private keys, rankings and one server score per ro
     const seed = execFileSync(process.execPath, ['scripts/seed.mjs'], { encoding: 'utf8' })
     await db.exec(seed)
     await db.exec(seed)
-    expect(await scalar('count(*)::int from clubs where published')).toBe(100)
+    expect(await scalar('count(*)::int from clubs where published')).toBe(432)
     for (let i = 1; i <= 5; i++)
       await db.query('insert into profiles(id,username) values($1,$2)', [uid(i), 'user' + i])
     await login(1)
@@ -41,7 +41,7 @@ it('locks membership, clocks, private keys, rankings and one server score per ro
       )
       expect(state.prompt.options.length).toBe(4)
       expect(state.prompt).not.toHaveProperty('answer')
-      expect(state.total).toBe(room === league ? 5 : 10)
+      expect(state.total).toBe(10)
     }
     await login(3)
     await expect(scalar("join_room('" + asyncId + "')")).rejects.toThrow()

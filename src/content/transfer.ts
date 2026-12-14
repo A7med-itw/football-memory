@@ -28,7 +28,7 @@ export function parseClubs(text: string, format: 'csv' | 'json'): Club[] {
       stadium: r.stadium || null,
     }))
   }
-  if (!Array.isArray(rows) || !rows.length || rows.length > 100) throw Error('Invalid count')
+  if (!Array.isArray(rows) || !rows.length || rows.length > 1000) throw Error('Invalid count')
   const records = rows.map(validate)
   if (new Set(records.map((c) => c.id)).size !== records.length) throw Error('Duplicate club')
   return records

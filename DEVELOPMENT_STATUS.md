@@ -9,14 +9,14 @@ Last reviewed 14 December 2026.
 - Public [GitHub repository](https://github.com/A7med-itw/football-memory), MIT code license, project specifications, strict TypeScript, React, Vite, Tailwind, local fonts and Arabic RTL and English LTR layouts.
 - IndexedDB-backed guest study. Choice, written and reverse recall, progressive masking, visual hints, fact questions, mistake log, achievements, levels, XP, streaks and 60-second solo practice.
 - Deterministic ts-fsrs scheduling at 90% retention, 15 new crests per day by default and independent per-device controls for new crests and due review rounds. Optional 20-question placement prioritizes misses locally. Mastery needs 30 days of stability plus unassisted writing and reverse recall on separate due days.
-- 100 sourced club records split 80/20. 28 current crests and two historical Bayern variants with source links, checksums and licensing metadata. [Content register](THIRD_PARTY.md).
+- 432 records including 80 European top-flight clubs and 352 Gulf clubs. 38 current crests and two historical Bayern variants with source links, checksums and licensing metadata. [Content register](THIRD_PARTY.md).
 - Supabase migrations, Auth, explicit guest transfer, idempotent event batches and ordered synchronization. Friends, invitation links, server scoring, room membership, leaderboards, Realtime updates, inbox and optional Web Push. Competitive rounds quiz foundation years. Private rooms cap membership at four. Async rooms expire after 48 hours.
 - Dashboard for admin claims, aggregate usage, public player moderation, club data and assignment of reviewed artwork. JSON and CSV round trips. Workbox offline caching.
 - [GitHub Pages](https://a7med-itw.github.io/football-memory/) successfully deployed using GitHub Actions. The live Arabic training page, public assets and representative crest checksums were verified. The workflow builds and tests before deployment. [Live workflow status](https://github.com/A7med-itw/football-memory/actions).
 
 ## Cloud configuration
 
-- Created a Supabase Free project in Mumbai. Applied the three migrations and seeded the production tables. The live database returned 100 clubs, 20 GCC clubs and 28 current images. RLS and explicit table grants are enabled.
+- Created a Supabase Free project in Mumbai. Applied the four migrations and seeded the production tables. The live database returned 100 clubs, 20 GCC clubs and 28 current images. RLS and explicit table grants are enabled.
 - Set the Pages URL as the Auth site and allowed redirect. Configured public Supabase variables in GitHub Actions. A production build checks the anonymous catalogue against Git before deployment.
 
 ## Local checks

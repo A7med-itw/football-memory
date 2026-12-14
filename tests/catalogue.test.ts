@@ -1,13 +1,27 @@
 import { expect, it } from 'vitest'
 import { readFileSync, readdirSync } from 'node:fs'
 import { createHash } from 'node:crypto'
-import { catalogue, validate } from '../src/content/catalogue'
+import { catalogue, validate, mergeContent } from '../src/content/catalogue'
 import { names, normalize, items, question } from '../src/learning/engine'
 import { rules } from '../src/rules'
 it('checks the regional split, non-ambiguous aliases and every shipped file', () => {
   expect(catalogue.filter((c) => c.region === 'EU')).toHaveLength(80)
-  expect(catalogue.filter((c) => c.region === 'GCC')).toHaveLength(20)
-  expect(new Set(catalogue.map((c) => c.id)).size).toBe(100)
+  expect(catalogue.filter((c) => c.region === 'GCC')).toHaveLength(rules.gcc)
+  expect(new Set(catalogue.map((c) => c.id)).size).toBe(rules.europe + rules.gcc)
+  for (const [country, count] of Object.entries({
+    OM: 47,
+    SA: 174,
+    AE: 68,
+    QA: 20,
+    KW: 19,
+    BH: 24,
+  }))
+    expect(catalogue.filter((c) => c.country === country)).toHaveLength(count)
+  expect(catalogue.filter((c) => c.crests.length)).toHaveLength(38)
+  const dropped = { ...catalogue[0], id: 'vfl-wolfsburg', league: '2. Bundesliga' }
+  expect(mergeContent([dropped])).toEqual(catalogue)
+  expect(() => validate({ ...dropped, id: 'another', region: 'GCC' })).toThrow()
+  expect(() => validate({ ...dropped, id: 'another' })).toThrow()
   const ids = new Map<string, string>()
   const files = []
   for (const club of catalogue) {

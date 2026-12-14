@@ -6,5 +6,5 @@ export const rules = {
   roomLimit: 4,
   challengeHours: 48,
   europe: 80,
-  gcc: 20,
+  gcc: 352,
 } as const

@@ -1,3 +1,4 @@
+import { inSeason } from './season'
 import raw from './clubs.json'
 import type { Club, Crest } from '../model'
 import { db } from '../storage/log'
@@ -13,6 +14,7 @@ export function validate(value: unknown): Club {
   const c = value as Club
   if (
     !/^[a-z0-9-]{1,64}$/.test(c.id) ||
+    !inSeason(c) ||
     !safe(c.en) ||
     !safe(c.ar) ||
     !Array.isArray(c.aliases) ||
@@ -49,14 +51,16 @@ export function validate(value: unknown): Club {
 export const catalogue: Club[] = raw.map(validate)
 export function mergeContent(overrides: Club[]) {
   const result = new Map(catalogue.map((c) => [c.id, c]))
-  for (const c of overrides) result.set(c.id, validate(c))
+  for (const c of overrides) if (inSeason(c)) result.set(c.id, validate(c))
   return [...result.values()]
 }
 export async function refreshContent() {
   if (!api) return
   const { data, error } = await api.from('clubs').select('id,data').eq('published', true)
   if (error) throw error
-  const rows = data.map((r) => validate({ ...r.data, id: r.id }))
+  const rows = data
+    .filter((r) => inSeason({ ...r.data, id: r.id }))
+    .map((r) => validate({ ...r.data, id: r.id }))
   await db.transaction('rw', db.content, async () => {
     await db.content.clear()
     await db.content.bulkPut(rows)

@@ -12,6 +12,9 @@ if (url || key) {
   const { data, error } = await db.from('clubs').select('id,data').eq('published', true)
   if (error) throw Error('Catalogue unavailable: ' + error.code)
   assert.deepEqual(data.map((c) => c.id).sort(), clubs.map((c) => c.id).sort())
-  assert.equal(data.filter((c) => c.data.region === 'GCC').length, 20)
-  console.log('Anonymous catalogue verified for 100 clubs')
+  assert.equal(
+    data.filter((c) => c.data.region === 'GCC').length,
+    clubs.filter((c) => c.region === 'GCC').length,
+  )
+  console.log('Anonymous catalogue verified for', clubs.length, 'clubs')
 } else console.log('Guest build without Supabase')
