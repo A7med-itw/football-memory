@@ -1,36 +1,25 @@
-# Development status
+# Football Memory · development status
 
-## Completed
+Last reviewed 14 December 2026.
 
-- Local main branch, remote URL, MIT code license, typed React/Vite scaffold, Tailwind, dependency lock and planning documents.
-- First Vitest smoke test and production build passed.
+## Implemented
 
-## Open
+- Public [GitHub repository](https://github.com/A7med-itw/football-memory), MIT code license, project specifications, strict TypeScript, React, Vite, Tailwind, local fonts and Arabic RTL and English LTR layouts.
+- IndexedDB-backed guest study. Choice, written and reverse recall, progressive masking, visual hints, fact questions, mistake log, achievements, levels, XP, streaks and 60-second solo practice.
+- Deterministic ts-fsrs scheduling at 90% retention and 15 new crests daily. Optional 20-question placement prioritizes misses locally. Mastery needs 30 days of stability plus unassisted writing and reverse recall on separate due days.
+- 100 sourced club records split 80/20. 28 current crests and two historical Bayern variants with source links, checksums and licensing metadata. [Content register](THIRD_PARTY.md).
+- Supabase migrations, Auth, explicit guest transfer, idempotent event batches and ordered synchronization. Friends, invitation links, server scoring, room membership, leaderboards, Realtime updates, inbox and optional Web Push. Competitive rounds quiz foundation years. Private rooms cap membership at four. Async rooms expire after 48 hours.
+- Dashboard for admin claims, aggregate usage, public player moderation, club data and assignment of reviewed artwork. JSON and CSV round trips. Workbox offline caching.
+- GitHub Pages source set to GitHub Actions. The workflow builds and tests before deployment. [Live workflow status](https://github.com/A7med-itw/football-memory/actions).
 
-Database, learning, authentication, catalogue review, statistics, competition, administration, offline delivery, full tests and deployment.
+## Local checks
 
-GitHub returned 404 for the requested repository. The in-app browser requires authentication. No remote publication has been confirmed.
+- 12 Vitest cases passed. They include PGlite execution of SQL migrations with simulated Supabase roles, tenant isolation, replay protection, room capacity, expiry and score checks, offline event retry, catalogue integrity, CSV and JSON and 5,000-review replay under two seconds.
+- Eight Playwright cases passed in Chrome on 1360×880 and 375×812 viewports. They cover Arabic and English grading, offline reload and assets, hints, daily limits, stats persistence and placement.
+- Production build passed and the payload is below 2.5 MB. pnpm reported no known production dependency vulnerabilities. Deno type checking passed for the push function.
 
-## Database
+## Remaining and external dependencies
 
-Implemented RLS for profiles, approved content, private event logs, notifications and push subscriptions. Added aggregate-only administration and isolated PostgreSQL tests. Competition tables follow the learning milestone.
-
-## Learning
-
-Question components and the FSRS reducer pass six tests and a production build. Mastery requires successful unassisted typing and reverse selection on distinct scheduled days at 30+ days stability. Fact cards have independent schedules. Next integrate storage and the reviewed catalogue.
-
-## Identity and catalogue
-
-PKCE OAuth and email links are wired when configured. Guest import and lost acknowledgements passed simulated IndexedDB tests. Catalogue review covers 100 referenced fact records. The offline bundle has 27 current and two historical artwork files. Additional rights evidence is needed for 73 current crests. Nine tests and build passed.
-
-## Practice integration
-
-Guest study, placement prioritization, timed solo practice, library, mistake history, XP, levels, streaks and achievement views are connected. Four production-preview Playwright scenarios passed across desktop and 375px mobile. Local practice needs no credentials.
-
-## Competition
-
-Added invitation links, friend codes, pending requests, leaderboards, room lifecycle, five game modes and Realtime subscriptions. Online rounds use verified foundation years. Ten tests including isolated PostgreSQL grading and membership checks passed. The hosted multi-client path still requires configured accounts.
-
-## Offline testing
-
-Workbox guest study passed reload while offline on desktop and mobile. Added the Ajax crest after confirming its reinstatement. 28 current and two historical files now ship. The 12 Vitest tests, six Playwright scenarios, Deno check, static size budget and production dependency audit passed. Push delivery needs a project webhook and VAPID credentials.
+- Without public Supabase configuration the hosted app provides guest learning. Provision the project and provider settings in [README.md](README.md). Verify real email and Google redirects, cross-device sync, Realtime rooms with separate accounts, administrator access and push delivery on supported devices. No production credentials are included.
+- 72 clubs have facts only. Obtain and document rights before adding those images. Expand the historical catalogue with separately reviewed variants. Recheck dynamic league and stadium records each season. The current evidence comes from linked reference pages and does not constitute independent legal clearance.
+- Test deployments under actual free-tier usage. Server grading validates each answer and deadline. It cannot prevent a person from looking up public facts elsewhere. Administrative writes currently require coordination if two editors work on one club.
