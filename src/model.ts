@@ -1,5 +1,7 @@
 export type Lang = 'ar' | 'en'
-export interface Crest {
+export type Crest =
+  PublishedCrest | { license: 'Device'; file: string; era: 'current'; source?: never; sha1?: never }
+export interface PublishedCrest {
   file: string
   source: string
   license: 'Public domain' | 'CC0'
@@ -45,7 +47,8 @@ export interface Question {
   mask: number
 }
 export const isFact = (mode: Mode): mode is Fact => facts.some((f) => f === mode)
-export const imagePath = (crest: Crest) => import.meta.env.BASE_URL + 'crests/' + crest.file
+export const imagePath = (crest: Crest) =>
+  crest.license === 'Device' ? crest.file : import.meta.env.BASE_URL + 'crests/' + crest.file
 const regions = {
   ar: new Intl.DisplayNames(['ar'], { type: 'region' }),
   en: new Intl.DisplayNames(['en'], { type: 'region' }),

@@ -165,7 +165,10 @@ export function Training({ owner, clubs, cards, events, now }: StudyProps & { ow
   )
   useEffect(() => {
     if (q || drill || paused) return
-    const priority = JSON.parse(localStorage.getItem('placement-' + owner) ?? '[]')
+    const priority = [
+      ...pool.filter((i) => i.crest?.license === 'Device').map((i) => i.key),
+      ...JSON.parse(localStorage.getItem('placement-' + owner) ?? '[]'),
+    ]
     if (style === 'facts') {
       const task = factQueue(clubs, cards, now)[0]
       if (task) ask(question(task.item, task.mode, items(clubs, cards, true)))

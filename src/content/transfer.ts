@@ -3,6 +3,8 @@ import { validate } from './catalogue'
 import type { Club } from '../model'
 
 export function serialize(clubs: Club[], format: 'csv' | 'json') {
+  if (clubs.some((c) => c.crests.some((x) => x.license === 'Device')))
+    throw Error('Private artwork')
   if (format === 'json') return JSON.stringify(clubs, null, 2)
   return Papa.unparse(
     clubs.map((c) => ({

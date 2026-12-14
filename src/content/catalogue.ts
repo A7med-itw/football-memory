@@ -38,6 +38,7 @@ export function validate(value: unknown): Club {
   for (const x of c.crests) {
     const known = approved.get(x.file)
     if (
+      x.license === 'Device' ||
       !known ||
       known.club !== c.id ||
       !source(x.source) ||

@@ -33,7 +33,14 @@ export function Prompt({
   }
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (e.target instanceof HTMLInputElement || e.metaKey || e.altKey || e.ctrlKey || e.repeat)
+      if (
+        document.querySelector('dialog[open]') ||
+        e.target instanceof HTMLInputElement ||
+        e.metaKey ||
+        e.altKey ||
+        e.ctrlKey ||
+        e.repeat
+      )
         return
       if (feedback && !busy && e.key === 'Enter') {
         e.preventDefault()
@@ -50,8 +57,10 @@ export function Prompt({
     ? [club[lang === 'en' ? 'ar' : 'en'], value.slice(0, 1) + '…', value.slice(0, 2) + '…']
     : [
         country(club.country, lang),
-        club.league,
-        mode === 'reverse' ? club.founded : t('first') + ' · ' + club[lang].slice(0, 3),
+        club.league ?? club[lang === 'ar' ? 'en' : 'ar'].slice(0, 1) + '…',
+        mode === 'reverse'
+          ? (club.founded ?? club[lang === 'ar' ? 'en' : 'ar'])
+          : t('first') + ' · ' + club[lang].slice(0, 3),
       ]
   const historic = crest && crest.era !== 'current'
   return (

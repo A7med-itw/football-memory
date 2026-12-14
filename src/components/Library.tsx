@@ -1,19 +1,34 @@
+import { LocalImage } from './LocalImage'
+import { ImageOff } from 'lucide-react'
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { LockKeyhole, Search, ShieldCheck, Trophy } from 'lucide-react'
 import { country, imagePath, isFact, label, type Lang } from '../model'
 import { mastered, names, normalize, report } from '../learning/engine'
 import type { StudyProps } from './Training'
-export function Library({ clubs, cards }: StudyProps) {
+export function Library({ clubs, cards, owner }: StudyProps & { owner: string }) {
   const { t, i18n } = useTranslation()
   const lang = i18n.language as Lang
   const [query, search] = useState('')
   const [region, filter] = useState('all')
-  const results = clubs.filter(
-    (c) =>
-      (region === 'all' || (region === 'crestOnly' ? c.crests.length : c.region === region)) &&
-      names(c).some((n) => normalize(n).includes(normalize(query))),
+  const ar = lang === 'ar'
+  const [nation, pick] = useState('')
+  const [opened, open] = useState('')
+  const term = normalize(query)
+  const scope = clubs.filter(
+    (c) => region === 'all' || (region === 'crestOnly' ? c.crests.length : c.region === region),
   )
+  const countries = [...new Set(scope.map((c) => c.country))].sort((a, b) =>
+    country(a, lang).localeCompare(country(b, lang), lang),
+  )
+  const results = scope
+    .filter(
+      (c) =>
+        (!nation || nation === c.country) &&
+        (!term || names(c).some((n) => normalize(n).includes(term))),
+    )
+    .sort((a, b) => Number(!!b.crests.length) - Number(!!a.crests.length))
+  const visible = results.filter((c) => c.crests.length).length
   return (
     <div className="stack">
       <div className="toolbar">
@@ -29,53 +44,105 @@ export function Library({ clubs, cards }: StudyProps) {
         </label>
         <div className="segmented">
           {['all', 'EU', 'GCC', 'crestOnly'].map((r) => (
-            <button key={r} aria-pressed={r === region} onClick={() => filter(r)}>
+            <button
+              key={r}
+              aria-pressed={r === region}
+              onClick={() => {
+                filter(r)
+                pick('')
+              }}
+            >
               {t(r)}
             </button>
           ))}
         </div>
-        <strong>{results.length}</strong>
+        <select
+          aria-label={ar ? 'تصفية بالدولة' : 'Filter by country'}
+          value={nation}
+          onChange={(e) => pick(e.target.value)}
+        >
+          <option value="">{ar ? 'كل الدول' : 'All countries'}</option>
+          {countries.map((code) => (
+            <option key={code} value={code}>
+              {country(code, lang)}
+            </option>
+          ))}
+        </select>
+      </div>
+      <div className="row flex-wrap muted text-sm">
+        <span>
+          {ar ? 'عدد الأندية' : 'Clubs'} · <strong>{results.length}</strong>
+        </span>
+        <span>
+          {t('crestOnly')} · {visible}
+        </span>
       </div>
       {!results.length && <p>{t('noMatch')}</p>}
       <div className="library">
         {results.map((c) => (
-          <details key={c.id} className="panel">
+          <details
+            key={c.id}
+            className="panel"
+            name="clubs"
+            onToggle={(e) => {
+              if (e.currentTarget.open) open(c.id)
+            }}
+          >
             <summary>
-              <span className="crest">
+              <span className={c.crests.length ? 'crest' : 'crest empty'}>
                 {c.crests.length ? (
                   <img alt="" src={imagePath(c.crests[0])} />
                 ) : (
-                  <strong>{c.country}</strong>
+                  <ImageOff size={22} aria-hidden />
                 )}
               </span>
               <div className="grow">
                 <h3>{c[lang]}</h3>
                 <small>
-                  {country(c.country, lang)} · <bdi>{c.league}</bdi>
+                  {country(c.country, lang)}
+                  {c.league && (
+                    <>
+                      {' '}
+                      · <bdi>{c.league}</bdi>
+                    </>
+                  )}
                 </small>
+                {!c.crests.length && (
+                  <small className="block muted">{ar ? 'معلومات فقط' : 'Facts only'}</small>
+                )}
+                {c.crests[0]?.license === 'Device' && (
+                  <small className="block text-emerald-300">
+                    {ar ? 'صورة من الجهاز' : 'Device image'}
+                  </small>
+                )}
               </div>
               {mastered(cards.get(c.id)) && <ShieldCheck color="var(--green)" />}
             </summary>
             <div className="stack split">
               <bdi>{c[lang === 'ar' ? 'en' : 'ar']}</bdi>
-              <p>
-                <bdi>{c.founded}</bdi> · <bdi>{c.stadium}</bdi>
-              </p>
+              {(c.founded || c.stadium) && (
+                <bdi>{[c.founded, c.stadium].filter(Boolean).join(' · ')}</bdi>
+              )}
+              {opened === c.id && (!c.crests.length || c.crests[0].license === 'Device') && (
+                <LocalImage owner={owner} id={c.id} added={!!c.crests.length} />
+              )}
               <a href={c.source} target="_blank" rel="noreferrer">
                 {t('source')} · {c.checked}
               </a>
-              {c.crests.map((x, i) =>
-                i && !mastered(cards.get(c.id)) ? (
-                  <small key={x.era}>
-                    <LockKeyhole size={16} className="inline" /> {x.era} · {t('lock')}
-                  </small>
-                ) : (
-                  <a href={x.source} target="_blank" rel="noreferrer" key={x.era}>
-                    {i > 0 && <img alt={x.era} src={imagePath(x)} width="60" />}
-                    {t('rights')} · {x.license} {i > 0 && x.era}
-                  </a>
-                ),
-              )}
+              {c.crests
+                .filter((x) => x.license !== 'Device')
+                .map((x, i) =>
+                  i && !mastered(cards.get(c.id)) ? (
+                    <small key={x.era}>
+                      <LockKeyhole size={16} className="inline" /> {x.era} · {t('lock')}
+                    </small>
+                  ) : (
+                    <a href={x.source} target="_blank" rel="noreferrer" key={x.era}>
+                      {i > 0 && <img alt={x.era} src={imagePath(x)} width="60" />}
+                      {t('rights')} · {x.license} {i > 0 && x.era}
+                    </a>
+                  ),
+                )}
             </div>
           </details>
         ))}
