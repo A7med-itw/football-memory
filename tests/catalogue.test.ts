@@ -20,7 +20,7 @@ it('checks the regional split, non-ambiguous aliases and every shipped file',()=
  for(const c of club.crests){
  const svg=readFileSync('public/crests/'+c.file)
  expect(createHash('sha1').update(svg).digest('hex')).toBe(c.sha1)
- expect(svg.toString()).not.toMatch(/<script|<foreignObject|\son\w+=|(?:href|src)="(?!#)|@import|url\((?!#)/i)
+ if(c.file.endsWith('.svg'))expect(svg.toString()).not.toMatch(/<script|<foreignObject|\son\w+=|(?:href|src)="(?!#)|@import|url\((?!#)/i)
  expect(c.source).toMatch(/^https:\/\/commons.wikimedia.org\/wiki\/File:/)
  files.push(c.file)
  }

@@ -14,6 +14,7 @@ import {api,useIdentity,useSync} from './network/client'
 import {db,historyFor} from './storage/log'
 import type {User} from '@supabase/supabase-js'
 
+const Admin=lazy(()=>import('./components/Admin'))
 const Arena=lazy(()=>import('./components/Arena'))
 function App(){
  const user=useIdentity()
@@ -26,7 +27,7 @@ function Workspace({user}:{user:User|null}){
  const {t,i18n}=useTranslation()
  const ar=i18n.language==='ar'
  const owner=user?.id??'guest'
- const [page,go]=useState(api&&/[?&](room|friend)=/.test(location.search)?'arena':'practice')
+ const [page,go]=useState(api&&/[?&](room|friend|inbox)=/.test(location.search)?'arena':'practice')
  const events=useLiveQuery(()=>historyFor(owner),[owner])
  const overrides=useLiveQuery(()=>db.content.toArray())
  const clubs=useMemo(()=>mergeContent(overrides??[]),[overrides])
@@ -57,6 +58,8 @@ function Workspace({user}:{user:User|null}){
  <div hidden={page!=='practice'}>{page==='practice'&&<Training {...context} owner={owner}/>}</div>
  {page==='clubs'&&<Library {...context}/>}
  {page==='stats'&&<Stats {...context}/>}
+  {user?.app_metadata.role==='admin'&&page==='account'&&<button className="secondary mb-4" onClick={()=>go('admin')}>{t('admin')}</button>}
+ {page==='admin'&&user?.app_metadata.role==='admin'&&<Suspense fallback={t('loading')}><Admin clubs={clubs}/></Suspense>}
  {page==='arena'&&user&&<Suspense fallback={t('loading')}><Arena owner={owner} clubs={clubs}/></Suspense>}
  {(page==='account'||page==='arena'&&!user)&&api&&<Account user={user}/>}
  </main></>

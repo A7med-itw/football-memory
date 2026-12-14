@@ -1493,7 +1493,15 @@
     "founded": 1900,
     "source": "https://en.wikipedia.org/wiki/AFC_Ajax",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "afc-ajax.png",
+        "era": "current",
+        "source": "https://commons.wikimedia.org/wiki/File:Logo_AFC_Ajax_(1928-1991,_2025-).png",
+        "license": "Public domain",
+        "sha1": "09c0e3ca9a66e9806f9343d0e8e5d14bdd20bc0f"
+      }
+    ]
   },
   {
     "id": "psv-eindhoven",
