@@ -14,3 +14,7 @@ GitHub returned 404 for the requested repository. The in-app browser requires au
 ## Database
 
 Implemented RLS for profiles, approved content, private event logs, notifications and push subscriptions. Added aggregate-only administration and isolated PostgreSQL tests. Competition tables follow the learning milestone.
+
+## Learning
+
+Question components and the FSRS reducer pass six tests and a production build. Mastery requires successful unassisted typing and reverse selection on distinct scheduled days at 30+ days stability. Fact cards have independent schedules. Next integrate storage and the reviewed catalogue.
