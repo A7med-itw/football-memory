@@ -1,6 +1,6 @@
 # Football Memory · development status
 
-Last reviewed 14 December 2026.
+Last reviewed 15 December 2026.
 
 ## Implemented
 
@@ -16,6 +16,7 @@ Last reviewed 14 December 2026.
 
 ## Cloud configuration
 
+- Created a dedicated Football Memory project in Google Cloud on 15 December 2026. The Billing page confirmed no billing account is linked. Google Auth setup is pending the owner's support email selection. No OAuth client or secret has been created.
 - Created a Supabase Free project in Mumbai. Applied the four migrations and seeded the production tables. The live database returned 432 published clubs, 352 GCC clubs and 38 current images. Verified anonymous search is denied and authenticated registration is granted. RLS and explicit table grants are enabled.
 - Set the Pages URL as the Auth site and allowed redirect. Configured public Supabase variables in GitHub Actions. A production build checks the anonymous catalogue against Git before deployment.
 
