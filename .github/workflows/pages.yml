@@ -9,6 +9,10 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: football-memory-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   verify:
     runs-on: ubuntu-latest
@@ -33,8 +37,14 @@ jobs:
           VITE_PUBLIC_EMAIL_ENABLED: ${{ vars.VITE_PUBLIC_EMAIL_ENABLED }}
           VITE_VAPID_PUBLIC_KEY: ${{ vars.VITE_VAPID_PUBLIC_KEY }}
       - run: node scripts/budget.mjs
-      - run: pnpm exec playwright install --with-deps chromium
-      - run: pnpm e2e
+      - name: Exercise the production preview on the runner's Chrome
+        run: |
+          if command -v google-chrome >/dev/null 2>&1; then
+            LOCAL_CHROME=1 pnpm e2e
+          else
+            pnpm exec playwright install --with-deps chromium
+            pnpm e2e
+          fi
       - run: pnpm dlx deno@2.9.9 check --no-lock --node-modules-dir=none supabase/functions/push/index.ts
       - uses: actions/upload-pages-artifact@v4
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
