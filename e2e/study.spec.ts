@@ -57,10 +57,11 @@ test('hints remove distractors and daily scheduling stops at 15 new crests', asy
   await expect(page.locator('.study')).toContainText('caught up')
 })
 test('custom limits persist and keep the remaining reviews available', async ({ page }) => {
-  await page.clock.install()
+  const start = Date.now()
+  await page.clock.setFixedTime(start)
   await page.goto('./')
   await page.getByRole('button', { name: 'EN', exact: true }).click()
-  await page.getByText('Adjust crest counts').click()
+  await page.getByRole('button', { name: 'Adjust crest counts' }).click()
   await page.getByLabel('New crests per day').fill('2')
   await page.getByLabel('Due reviews per round').fill('1')
   await page.getByText('Save on this device').click()
@@ -71,7 +72,7 @@ test('custom limits persist and keep the remaining reviews available', async ({ 
   }
   await expect(page.locator('.goal')).toContainText('2 / 2')
   await expect(page.locator('.study')).toContainText('caught up')
-  await page.clock.fastForward(86400000 * 30)
+  await page.clock.setFixedTime(start + 86400000 * 30)
   await page.reload()
   await page.locator('.answer').first().click()
   await page.getByRole('button', { name: 'Next', exact: true }).click()

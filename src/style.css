@@ -783,3 +783,65 @@ dialog.preferences {
   width: 5.75rem;
   text-align: center;
 }
+.account-card {
+  max-width: 510px;
+  margin: 0 auto;
+  gap: 1.15rem;
+  padding: clamp(18px, 4vw, 34px);
+}
+.account-card > .row {
+  justify-content: flex-start;
+}
+.account-icon {
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  height: 48px;
+  flex: 0 0 48px;
+  background: #234b46;
+  color: var(--green);
+}
+.field-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.field-icon svg {
+  position: absolute;
+  left: 13px;
+  color: var(--muted);
+}
+.field-icon input {
+  padding-left: 40px;
+  width: 100%;
+}
+.provider {
+  padding: 13px;
+  border-radius: 12px;
+  border: 1px solid var(--edge);
+}
+.provider.google {
+  background: white;
+  color: #151921;
+}
+.provider.apple {
+  background: black;
+  color: white;
+}
+.provider:hover {
+  transform: translateY(-2px);
+}
+.divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+.divider::before,
+.divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--edge);
+}

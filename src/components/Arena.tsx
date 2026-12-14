@@ -1,3 +1,4 @@
+import { Username, Suggestions, type Profile } from './Profile'
 import { getInvitation, clearInvitation } from '../network/invites'
 import { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -7,7 +8,7 @@ import type { Club, Lang } from '../model'
 
 type Player = { username: string; points: number; answered: number }
 type Contact = { username: string; accepted: boolean; incoming: boolean }
-type Profile = { username: string; code: string; suspended: boolean }
+
 type Notice = { id: number; kind: string; body: string; seen: boolean }
 type Room = { id: string; host: string; kind: string; started: string | null; expires: string }
 type State = {
@@ -205,11 +206,19 @@ function Match({ id, owner, exit }: { id: string; owner: string; exit: () => voi
     </section>
   )
 }
-export default function Arena({ owner, clubs }: { owner: string; clubs: Club[] }) {
+export default function Arena({
+  owner,
+  clubs,
+  focusFriends,
+}: {
+  owner: string
+  clubs: Club[]
+  focusFriends: boolean
+}) {
   const { t, i18n } = useTranslation()
   const ar = i18n.language === 'ar'
   const [profile, identify] = useState<Profile | null>()
-  const [username, name] = useState('')
+
   const [params] = useState(() => getInvitation(location.search, Date.now()))
   useEffect(() => {
     clearInvitation()
@@ -221,7 +230,7 @@ export default function Arena({ owner, clubs }: { owner: string; clubs: Club[] }
   const [room, join] = useState('')
   const [game, select] = useState<Game>('duel')
   const leagues = [...new Set(clubs.map((c) => c.league).filter((v): v is string => !!v))].filter(
-    (v) => clubs.filter((c) => c.league === v).length >= 2,
+    (v) => clubs.filter((c) => c.league === v && c.founded !== null).length >= 2,
   )
   const [league, filter] = useState(leagues[0])
   const [scores, rank] = useState<Player[]>([])
@@ -287,7 +296,8 @@ export default function Arena({ owner, clubs }: { owner: string; clubs: Club[] }
       void db.removeChannel(channel)
     }
   }, [owner, friendsOnly, room])
-  const connect = (key: string) => run(() => rpc('connect_friend', { handle: key.trim() }))
+  const connect = (key: string) =>
+    run(() => rpc('connect_friend', { handle: key.trim().replace(/^@/, '') }))
   const open = (id: string) =>
     run(async () => {
       await rpc('join_room', { rid: id })
@@ -305,98 +315,84 @@ export default function Arena({ owner, clubs }: { owner: string; clubs: Club[] }
         </p>
       )}
       {profile === undefined ? null : profile === null ? (
-        <form
-          className="panel stack"
-          onSubmit={(e) => {
-            e.preventDefault()
-            void run(async () => unwrap(await db.from('profiles').insert({ id: owner, username })))
-          }}
-        >
-          <label>{ar ? 'اسم المستخدم العام' : 'Public username'} (a–z, 0–9, _)</label>
-          <input
-            dir="ltr"
-            required
-            pattern="[a-z0-9_]{3,24}"
-            value={username}
-            onChange={(e) => name(e.target.value.toLowerCase())}
-          />
-          <button className="primary" disabled={busy}>
-            {t('start')}
-          </button>
-        </form>
+        <section className="panel stack">
+          <Username saved={() => void run(async () => {})} />
+        </section>
       ) : profile.suspended ? (
         <p>{ar ? 'المنافسات موقوفة لهذا الحساب' : 'Competition access suspended'}</p>
       ) : (
         <>
-          <section className="panel stack">
-            <div className="toolbar">
-              {(Object.keys(games) as Game[]).map((key) => (
-                <button
-                  key={key}
-                  className={key === game ? 'primary' : 'secondary'}
-                  onClick={() => select(key)}
-                >
-                  {games[key][ar ? 0 : 1]}
+          {!focusFriends && (
+            <section className="panel stack">
+              <div className="toolbar">
+                {(Object.keys(games) as Game[]).map((key) => (
+                  <button
+                    key={key}
+                    className={key === game ? 'primary' : 'secondary'}
+                    onClick={() => select(key)}
+                  >
+                    {games[key][ar ? 0 : 1]}
+                  </button>
+                ))}
+              </div>
+              {game === 'league' && (
+                <select value={league} onChange={(e) => filter(e.target.value)}>
+                  {leagues.map((v) => (
+                    <option key={v}>{v}</option>
+                  ))}
+                </select>
+              )}
+              {game === 'async' && (
+                <select value={rival} onChange={(e) => challenge(e.target.value)}>
+                  <option value="">{ar ? 'اختر صديقًا' : 'Choose a friend'}</option>
+                  {friends
+                    .filter((f) => f.accepted)
+                    .map((f) => (
+                      <option key={f.username}>{f.username}</option>
+                    ))}
+                </select>
+              )}
+              <button
+                className="primary"
+                disabled={busy || (game === 'async' && !rival)}
+                onClick={() =>
+                  run(async () =>
+                    join(
+                      await rpc('create_room', {
+                        game,
+                        competition: game === 'league' ? league : null,
+                        rival: game === 'async' ? rival : null,
+                      }),
+                    ),
+                  )
+                }
+              >
+                {t('start')}
+              </button>
+              <form
+                className="write-line"
+                onSubmit={(e) => {
+                  e.preventDefault()
+                  void open(code.trim())
+                }}
+              >
+                <input
+                  required
+                  placeholder={ar ? 'رمز الغرفة' : 'Room code'}
+                  value={code}
+                  onChange={(e) => enter(e.target.value)}
+                />
+                <button className="secondary" disabled={busy}>
+                  {ar ? 'انضمام' : 'Join'}
+                </button>
+              </form>
+              {rooms.map((r) => (
+                <button key={r.id} className="secondary" onClick={() => join(r.id)}>
+                  {games[r.kind as Game][ar ? 0 : 1]} · {r.id.slice(0, 8)}
                 </button>
               ))}
-            </div>
-            {game === 'league' && (
-              <select value={league} onChange={(e) => filter(e.target.value)}>
-                {leagues.map((v) => (
-                  <option key={v}>{v}</option>
-                ))}
-              </select>
-            )}
-            {game === 'async' && (
-              <select value={rival} onChange={(e) => challenge(e.target.value)}>
-                <option value="">{ar ? 'اختر صديقًا' : 'Choose a friend'}</option>
-                {friends
-                  .filter((f) => f.accepted)
-                  .map((f) => (
-                    <option key={f.username}>{f.username}</option>
-                  ))}
-              </select>
-            )}
-            <button
-              className="primary"
-              disabled={busy || (game === 'async' && !rival)}
-              onClick={() =>
-                run(async () =>
-                  join(
-                    await rpc('create_room', {
-                      game,
-                      competition: game === 'league' ? league : null,
-                      rival: game === 'async' ? rival : null,
-                    }),
-                  ),
-                )
-              }
-            >
-              {t('start')}
-            </button>
-            <form
-              className="write-line"
-              onSubmit={(e) => {
-                e.preventDefault()
-                void open(code.trim())
-              }}
-            >
-              <input
-                required
-                placeholder={ar ? 'رمز الغرفة' : 'Room code'}
-                value={code}
-                onChange={(e) => enter(e.target.value)}
-              />
-              <button className="secondary" disabled={busy}>
-                {ar ? 'انضمام' : 'Join'}
-              </button>
-            </form>
-            {rooms.map((r) => (
-              <button key={r.id} className="secondary" onClick={() => join(r.id)}>
-                {games[r.kind as Game][ar ? 0 : 1]} · {r.id.slice(0, 8)}
-              </button>
-            ))}
-          </section>
+            </section>
+          )}
           <div className="library">
             <section className="panel stack">
               <h3>
@@ -412,6 +408,10 @@ export default function Arena({ owner, clubs }: { owner: string; clubs: Club[] }
               >
                 <input
                   required
+                  dir="ltr"
+                  autoCapitalize="none"
+                  spellCheck={false}
+                  aria-label={ar ? 'البحث باسم المستخدم أو الرمز' : 'Search by username or code'}
                   placeholder={ar ? 'اسم أو رمز صديق' : 'Username or code'}
                   value={handle}
                   onChange={(e) => invite(e.target.value)}
@@ -420,6 +420,12 @@ export default function Arena({ owner, clubs }: { owner: string; clubs: Club[] }
                   {ar ? 'إضافة' : 'Add'}
                 </button>
               </form>
+              <Suggestions
+                query={handle}
+                busy={busy}
+                exclude={friends.map((f) => f.username)}
+                add={(n) => void connect(n)}
+              />
               {friends.map((f) => (
                 <div className="row" key={f.username}>
                   {f.username}

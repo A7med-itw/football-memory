@@ -5,6 +5,8 @@ const copy = {
   clubs: ['الأندية', 'Clubs'],
   stats: ['تقدّمي', 'Progress'],
   arena: ['المنافسات', 'Arena'],
+  signIn: ['تسجيل الدخول', 'Sign in'],
+  friends: ['الأصدقاء', 'Friends'],
   account: ['حسابي', 'Account'],
   guest: ['ضيف', 'Guest'],
   admin: ['الإدارة', 'Admin'],

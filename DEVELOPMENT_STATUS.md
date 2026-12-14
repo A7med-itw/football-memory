@@ -4,9 +4,11 @@ Last reviewed 14 December 2026.
 
 ## Implemented
 
+- The account page supports Google and Apple PKCE redirects when enabled in Supabase, username registration, renaming and search. Provider redirects tested with intercepted authorization requests. Live credential setup remains external.
+
 - Public [GitHub repository](https://github.com/A7med-itw/football-memory), MIT code license, project specifications, strict TypeScript, React, Vite, Tailwind, local fonts and Arabic RTL and English LTR layouts.
 - IndexedDB-backed guest study. Choice, written and reverse recall, progressive masking, visual hints, fact questions, mistake log, achievements, levels, XP, streaks and 60-second solo practice.
-- Deterministic ts-fsrs scheduling at 90% retention and 15 new crests daily. Optional 20-question placement prioritizes misses locally. Mastery needs 30 days of stability plus unassisted writing and reverse recall on separate due days.
+- Deterministic ts-fsrs scheduling at 90% retention, 15 new crests per day by default and independent per-device controls for new crests and due review rounds. Optional 20-question placement prioritizes misses locally. Mastery needs 30 days of stability plus unassisted writing and reverse recall on separate due days.
 - 100 sourced club records split 80/20. 28 current crests and two historical Bayern variants with source links, checksums and licensing metadata. [Content register](THIRD_PARTY.md).
 - Supabase migrations, Auth, explicit guest transfer, idempotent event batches and ordered synchronization. Friends, invitation links, server scoring, room membership, leaderboards, Realtime updates, inbox and optional Web Push. Competitive rounds quiz foundation years. Private rooms cap membership at four. Async rooms expire after 48 hours.
 - Dashboard for admin claims, aggregate usage, public player moderation, club data and assignment of reviewed artwork. JSON and CSV round trips. Workbox offline caching.

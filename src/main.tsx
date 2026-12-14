@@ -1,3 +1,4 @@
+import { authReturn } from './network/providers'
 import { lazy, Suspense, useEffect, useMemo, useState } from 'react'
 import { createRoot } from 'react-dom/client'
 import { useTranslation } from 'react-i18next'
@@ -49,7 +50,11 @@ function Workspace({ user }: { user: User | null }) {
   const owner = user?.id ?? 'guest'
   const [page, go] = useState(() => {
     const link = getInvitation(location.search, Date.now())
-    return api && ['friend', 'room', 'inbox'].some((k) => link.has(k)) ? 'arena' : 'practice'
+    return api && ['friend', 'room', 'inbox'].some((k) => link.has(k))
+      ? 'arena'
+      : api && authReturn
+        ? 'account'
+        : 'practice'
   })
   const events = useLiveQuery(() => historyFor(owner), [owner])
   const overrides = useLiveQuery(() => db.content.toArray())
@@ -100,7 +105,7 @@ function Workspace({ user }: { user: User | null }) {
             {api ? (
               <button className="secondary" onClick={() => go('account')}>
                 <UserRound size={18} />
-                {t(user ? 'account' : 'guest')}
+                {user ? t('account') : ar ? 'دخول' : 'Sign in'}
               </button>
             ) : (
               <span>
@@ -113,7 +118,9 @@ function Workspace({ user }: { user: User | null }) {
       </header>
       <main className="wrap">
         <div className="row title">
-          <h1>{t(page === 'practice' ? 'progress' : page)}</h1>
+          <h1>
+            {t(page === 'practice' ? 'progress' : page === 'account' && !user ? 'signIn' : page)}
+          </h1>
           <div className="summary">
             {state === 'offline' && (
               <span>
@@ -146,12 +153,14 @@ function Workspace({ user }: { user: User | null }) {
             <Admin clubs={clubs} />
           </Suspense>
         )}
-        {page === 'arena' && user && (
+        {(page === 'arena' || page === 'friends') && user && (
           <Suspense fallback={t('loading')}>
-            <Arena owner={owner} clubs={clubs} />
+            <Arena owner={owner} clubs={clubs} focusFriends={page === 'friends'} />
           </Suspense>
         )}
-        {(page === 'account' || (page === 'arena' && !user)) && api && <Account user={user} />}
+        {(page === 'account' || (page === 'arena' && !user)) && api && (
+          <Account user={user} practice={() => go('practice')} friends={() => go('friends')} />
+        )}
       </main>
     </>
   )
