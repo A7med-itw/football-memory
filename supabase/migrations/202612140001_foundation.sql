@@ -76,3 +76,7 @@ begin
 end $$;
 revoke all on function public.admin_stats() from public;
 grant execute on function public.admin_stats() to authenticated;
+
+-- Support projects configured to grant Data API privileges explicitly.
+grant select on public.notifications to service_role;
+grant select,delete on public.subscriptions to service_role;

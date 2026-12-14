@@ -25,6 +25,14 @@ it('isolates immutable review events, profiles, draft content and admin summarie
     await expect(insert(2)).rejects.toThrow()
     await expect(db.query('delete from reviews')).rejects.toThrow()
     await expect(db.query('select admin_stats()')).rejects.toThrow()
+    await db.query(
+      `insert into subscriptions(endpoint,keys) values ('https://example.org/device','{"p256dh":"test","auth":"test"}')`,
+    )
+    await login(2)
+    expect((await db.query('select * from subscriptions')).rows).toHaveLength(0)
+    await db.exec('reset role; set role service_role')
+    expect((await db.query('select * from subscriptions')).rows).toHaveLength(1)
+    expect((await db.query('select * from notifications')).rows).toHaveLength(0)
     await login(2)
     expect((await db.query('select * from reviews')).rows).toHaveLength(0)
     const club =

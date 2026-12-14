@@ -1,16 +1,15 @@
 import { expect, it } from 'vitest'
 import { database, uid } from './postgres'
-import clubs from '../src/content/clubs.json'
+import { execFileSync } from 'node:child_process'
 it('locks membership, clocks, private keys, rankings and one server score per round', async () => {
   const { db, login } = await database()
   const scalar = async <T = string>(sql: string) =>
     (await db.query<{ v: T }>('select (select ' + sql + ') as v')).rows[0].v
   try {
-    for (const c of clubs.slice(0, 20))
-      await db.query('insert into clubs(id,data,published) values ($1,$2,true)', [
-        c.id,
-        JSON.stringify(c),
-      ])
+    const seed = execFileSync(process.execPath, ['scripts/seed.mjs'], { encoding: 'utf8' })
+    await db.exec(seed)
+    await db.exec(seed)
+    expect(await scalar('count(*)::int from clubs where published')).toBe(100)
     for (let i = 1; i <= 5; i++)
       await db.query('insert into profiles(id,username) values($1,$2)', [uid(i), 'user' + i])
     await login(1)
@@ -24,6 +23,26 @@ it('locks membership, clocks, private keys, rankings and one server score per ro
         "expires-created_at=interval '48 hours' from rooms where id='" + asyncId + "'",
       ),
     ).toBe(true)
+    await login(1)
+    await scalar("join_room('" + asyncId + "')")
+    const duel = await scalar("create_room('duel')")
+    const league = await scalar("create_room('league','Saudi Pro League')")
+    const speed = await scalar("create_room('speed')")
+    expect(
+      await scalar("expires-started=interval '60 seconds' from rooms where id='" + speed + "'"),
+    ).toBe(true)
+    await login(2)
+    await expect(scalar("join_room('" + speed + "')")).rejects.toThrow()
+    for (const room of [duel, league]) {
+      await scalar("join_room('" + room + "')")
+      expect(await scalar("started is not null from rooms where id='" + room + "'")).toBe(true)
+      const state = await scalar<{ prompt: { options: string[] }; total: number }>(
+        "room_state('" + room + "')",
+      )
+      expect(state.prompt.options.length).toBe(4)
+      expect(state.prompt).not.toHaveProperty('answer')
+      expect(state.total).toBe(room === league ? 5 : 10)
+    }
     await login(3)
     await expect(scalar("join_room('" + asyncId + "')")).rejects.toThrow()
     const rid = await scalar("create_room('private')")
