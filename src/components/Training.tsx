@@ -1,3 +1,4 @@
+import { GoalEditor, savedGoals } from './Goals'
 import { useEffect, useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import {
@@ -141,27 +142,38 @@ export function Training({ owner, clubs, cards, events, now }: StudyProps & { ow
   const [error, fail] = useState(false)
   const pool = useMemo(() => items(clubs, cards), [clubs, cards])
   const stats = report(events, now)
+  const [goals, setGoals] = useState(() => savedGoals(owner))
+  const [reviewed, count] = useState(0)
+  const paused = style !== 'facts' && goals.reviews > 0 && reviewed >= goals.reviews
   const fresh = daily(cards, now)
   const due = pool.filter((i) => cards.has(i.key) && +cards.get(i.key)!.card.due <= now).length
   const midnight = new Date(now)
   midnight.setHours(24, 0, 0, 0)
   const nextDue = Math.min(
-    style !== 'facts' && pool.some((i) => !cards.has(i.key)) ? +midnight : Infinity,
+    style !== 'facts' && goals.fresh > 0 && pool.some((i) => !cards.has(i.key))
+      ? +midnight
+      : Infinity,
     ...Array.from(cards.entries())
-      .filter(([k]) => k.includes(':') === (style === 'facts'))
+      .filter(
+        ([k, c]) =>
+          +c.card.due > now &&
+          (style === 'facts'
+            ? k.includes(':') && clubs.some((x) => x.id === k.split(':')[0])
+            : pool.some((x) => x.key === k)),
+      )
       .map(([, c]) => +c.card.due),
   )
   useEffect(() => {
-    if (q || drill) return
+    if (q || drill || paused) return
     const priority = JSON.parse(localStorage.getItem('placement-' + owner) ?? '[]')
     if (style === 'facts') {
       const task = factQueue(clubs, cards, now)[0]
       if (task) ask(question(task.item, task.mode, items(clubs, cards, true)))
     } else {
-      const item = schedule(pool, cards, now, priority)[0]
+      const item = schedule(pool, cards, now, priority, goals.fresh)[0]
       if (item) ask(question(item, style as Mode, pool, cards.get(item.key)))
     }
-  }, [q, drill, style, cards, now, pool, clubs, owner])
+  }, [q, drill, style, cards, now, pool, clubs, owner, paused, goals])
   const next = () => {
     ask(undefined)
     show(undefined)
@@ -173,6 +185,7 @@ export function Training({ owner, clubs, cards, events, now }: StudyProps & { ow
     const review = grade(q, answer, hints, Date.now())
     try {
       await record(owner, review)
+      if (style !== 'facts' && cards.has(q.item.key)) count((n) => n + 1)
       show({ answer, correct: review.correct, earned: xp(review) })
       fail(false)
     } catch {
@@ -229,6 +242,17 @@ export function Training({ owner, clubs, cards, events, now }: StudyProps & { ow
                 feedback={feedback}
                 exam={false}
               />
+            ) : paused ? (
+              <div className="stack centered">
+                <Check size={42} color="var(--green)" />
+                <h2>{i18n.language === 'ar' ? 'اكتملت جولة المراجعة' : 'Review round complete'}</h2>
+                <p>
+                  {t('due')} · {due}
+                </p>
+                <button className="primary" onClick={() => count(0)}>
+                  {t('resume')}
+                </button>
+              </div>
             ) : (
               <div className="stack centered">
                 <Check size={42} color="var(--green)" />
@@ -257,13 +281,29 @@ export function Training({ owner, clubs, cards, events, now }: StudyProps & { ow
               {t('daily')}
             </h3>
             <strong dir="ltr">
-              {fresh} / {rules.newPerDay}
+              {fresh} / {goals.fresh}
             </strong>
           </div>
           <div className="meter">
-            <div style={{ width: Math.min(100, (fresh / rules.newPerDay) * 100) + '%' }} />
+            <div
+              style={{
+                width: (goals.fresh ? Math.min(100, (fresh / goals.fresh) * 100) : 0) + '%',
+              }}
+            />
           </div>
-          <p className="muted text-sm">{t('goalNote')}</p>
+          <p className="muted text-sm">
+            {t('goalNote')} · {goals.reviews || (i18n.language === 'ar' ? 'الكل' : 'All')}
+          </p>
+          <GoalEditor
+            owner={owner}
+            goals={goals}
+            busy={busy || !!drill}
+            save={(g) => {
+              setGoals(g)
+              count(0)
+              if (!feedback) next()
+            }}
+          />
           <div className="row split">
             <span>
               <RefreshCw size={17} color="var(--blue)" />

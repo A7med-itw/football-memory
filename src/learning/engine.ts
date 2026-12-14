@@ -94,6 +94,7 @@ export function schedule(
   cards: Map<string, Memory>,
   now: number,
   priority: string[] = [],
+  newPerDay: number = rules.newPerDay,
 ) {
   const due = pool
     .filter((i) => cards.has(i.key) && +cards.get(i.key)!.card.due <= now)
@@ -101,7 +102,7 @@ export function schedule(
   const fresh = pool
     .filter((i) => !cards.has(i.key))
     .sort((a, b) => Number(priority.includes(b.key)) - Number(priority.includes(a.key)))
-  return [...due, ...fresh.slice(0, Math.max(0, rules.newPerDay - daily(cards, now)))]
+  return [...due, ...fresh.slice(0, Math.max(0, newPerDay - daily(cards, now)))]
 }
 export function shuffle<T>(arr: T[]) {
   const copy = [...arr]

@@ -30,7 +30,7 @@ const copy = {
   history: ['شعار تاريخي', 'Historical crest'],
   first: ['بداية الاسم', 'Starts with'],
   progress: ['تدريب اليوم', 'Daily training'],
-  daily: ['هدف اليوم', 'Daily goal'],
+  daily: ['الجديد اليوم', 'New today'],
   new: ['شعارًا جديدًا', 'new crests'],
   due: ['للمراجعة', 'Due'],
   mastered: ['متقن', 'Mastered'],
@@ -75,10 +75,7 @@ const copy = {
   days: ['أيام', 'days'],
   crestOnly: ['بشعار', 'With crest'],
   start: ['ابدأ', 'Start'],
-  goalNote: [
-    'تعلّم حتى ١٥ شعارًا يوميًا مع مراجعات مخصّصة',
-    'Learn up to 15 new crests a day with scheduled reviews',
-  ],
+  goalNote: ['المراجعات المستحقة في الجولة', 'Due reviews per round'],
   weak: ['ابدأ بالأندية التي أخطأت فيها', 'Start with the clubs you missed'],
   strong: ['جرّب الكتابة دون تلميحات', 'Try typing without hints'],
   notifications: ['الإشعارات', 'Notifications'],
@@ -86,12 +83,10 @@ const copy = {
 function dictionary(index: number) {
   return { translation: Object.fromEntries(Object.entries(copy).map(([k, v]) => [k, v[index]])) }
 }
-void i18n
-  .use(initReactI18next)
-  .init({
-    lng: localStorage.getItem('fm-lang') === 'en' ? 'en' : 'ar',
-    fallbackLng: 'ar',
-    resources: { ar: dictionary(0), en: dictionary(1) },
-    interpolation: { escapeValue: false },
-  })
+void i18n.use(initReactI18next).init({
+  lng: localStorage.getItem('fm-lang') === 'en' ? 'en' : 'ar',
+  fallbackLng: 'ar',
+  resources: { ar: dictionary(0), en: dictionary(1) },
+  interpolation: { escapeValue: false },
+})
 export default i18n

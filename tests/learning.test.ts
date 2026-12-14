@@ -70,3 +70,13 @@ it('grades both directions and does not award skipped responses', () => {
     accuracy: 100,
   })
 })
+it('allows reviews only, lower and higher daily limits without rescheduling due work', () => {
+  const cards = replay([review(0)])
+  const pool = items(
+    [club, ...Array.from({ length: 23 }, (_, n) => ({ ...club, id: 'x' + n }))],
+    cards,
+  )
+  expect(schedule(pool, cards, now, [], 3)).toHaveLength(2)
+  expect(schedule(pool, cards, now, [], 21)).toHaveLength(20)
+  expect(schedule(pool, cards, now + 86400000, [], 0).map((x) => x.key)).toEqual(['bvb'])
+})

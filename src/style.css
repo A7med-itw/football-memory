@@ -770,3 +770,16 @@ a {
     height: 58px;
   }
 }
+dialog.preferences {
+  margin: auto;
+  width: min(92vw, 460px);
+  color: inherit;
+}
+.preferences::backdrop {
+  background: #010812bd;
+  backdrop-filter: blur(5px);
+}
+.preferences input {
+  width: 5.75rem;
+  text-align: center;
+}
