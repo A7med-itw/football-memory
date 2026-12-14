@@ -10,3 +10,7 @@
 Database, learning, authentication, catalogue review, statistics, competition, administration, offline delivery, full tests and deployment.
 
 GitHub returned 404 for the requested repository. The in-app browser requires authentication. No remote publication has been confirmed.
+
+## Database
+
+Implemented RLS for profiles, approved content, private event logs, notifications and push subscriptions. Added aggregate-only administration and isolated PostgreSQL tests. Competition tables follow the learning milestone.
