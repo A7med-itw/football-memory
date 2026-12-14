@@ -1,3 +1,4 @@
+import { getInvitation, clearInvitation } from '../network/invites'
 import { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Copy, RefreshCw } from 'lucide-react'
@@ -18,7 +19,7 @@ type State = {
   prompt: null | { ar: string; en: string; options: string[] }
 }
 const db = api!
-const params = new URLSearchParams(location.search)
+
 const games = {
   duel: ['مبارزة مباشرة', 'Live Duel'],
   async: ['تحدٍّ خلال ٤٨ ساعة', 'Async Challenge · 48h'],
@@ -209,6 +210,10 @@ export default function Arena({ owner, clubs }: { owner: string; clubs: Club[] }
   const ar = i18n.language === 'ar'
   const [profile, identify] = useState<Profile | null>()
   const [username, name] = useState('')
+  const [params] = useState(() => getInvitation(location.search, Date.now()))
+  useEffect(() => {
+    clearInvitation()
+  }, [])
   const [handle, invite] = useState(params.get('friend') ?? '')
   const [code, enter] = useState(params.get('room') ?? '')
   const [friends, contacts] = useState<Contact[]>([])

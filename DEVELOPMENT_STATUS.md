@@ -10,7 +10,12 @@ Last reviewed 14 December 2026.
 - 100 sourced club records split 80/20. 28 current crests and two historical Bayern variants with source links, checksums and licensing metadata. [Content register](THIRD_PARTY.md).
 - Supabase migrations, Auth, explicit guest transfer, idempotent event batches and ordered synchronization. Friends, invitation links, server scoring, room membership, leaderboards, Realtime updates, inbox and optional Web Push. Competitive rounds quiz foundation years. Private rooms cap membership at four. Async rooms expire after 48 hours.
 - Dashboard for admin claims, aggregate usage, public player moderation, club data and assignment of reviewed artwork. JSON and CSV round trips. Workbox offline caching.
-- GitHub Pages source set to GitHub Actions. The workflow builds and tests before deployment. [Live workflow status](https://github.com/A7med-itw/football-memory/actions).
+- [GitHub Pages](https://a7med-itw.github.io/football-memory/) successfully deployed using GitHub Actions. The live Arabic training page, public assets and representative crest checksums were verified. The workflow builds and tests before deployment. [Live workflow status](https://github.com/A7med-itw/football-memory/actions).
+
+## Cloud configuration
+
+- Created a Supabase Free project in Mumbai. Applied the three migrations and seeded the production tables. The live database returned 100 clubs, 20 GCC clubs and 28 current images. RLS and explicit table grants are enabled.
+- Set the Pages URL as the Auth site and allowed redirect. Configured public Supabase variables in GitHub Actions. A production build checks the anonymous catalogue against Git before deployment.
 
 ## Local checks
 
@@ -20,6 +25,6 @@ Last reviewed 14 December 2026.
 
 ## Remaining and external dependencies
 
-- Without public Supabase configuration the hosted app provides guest learning. Provision the project and provider settings in [README.md](README.md). Verify real email and Google redirects, cross-device sync, Realtime rooms with separate accounts, administrator access and push delivery on supported devices. No production credentials are included.
+- Email Auth is enabled with the Supabase team-only sender. Public delivery needs custom SMTP. Google OAuth requires a client ID and secret. Google and device push controls are hidden until configured. Web Push needs VAPID keys, Edge Function deployment and the webhook. See [setup instructions](README.md). Verify real email and Google redirects, cross-device sync, Realtime rooms with separate accounts, administrator access and push delivery on supported devices. No production credentials are included.
 - 72 clubs have facts only. Obtain and document rights before adding those images. Expand the historical catalogue with separately reviewed variants. Recheck dynamic league and stadium records each season. The current evidence comes from linked reference pages and does not constitute independent legal clearance.
 - Test deployments under actual free-tier usage. Server grading validates each answer and deadline. It cannot prevent a person from looking up public facts elsewhere. Administrative writes currently require coordination if two editors work on one club.

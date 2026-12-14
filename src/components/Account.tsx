@@ -1,3 +1,4 @@
+import { rememberInvitation } from '../network/invites'
 import { supported, subscribed, enablePush, disablePush } from '../network/push'
 import { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -88,21 +89,35 @@ export function Account({ user }: { user: User | null }) {
         </>
       ) : (
         <>
-          <button
-            className="secondary"
-            disabled={busy}
-            onClick={() =>
-              act(() =>
-                api!.auth.signInWithOAuth({ provider: 'google', options: { redirectTo: home() } }),
-              )
-            }
-          >
-            {ar ? 'المتابعة عبر Google' : 'Continue with Google'}
-          </button>
+          {import.meta.env.VITE_GOOGLE_AUTH_ENABLED === 'true' && (
+            <button
+              className="secondary"
+              disabled={busy}
+              onClick={() =>
+                act(() => {
+                  rememberInvitation(location.search, Date.now())
+                  return api!.auth.signInWithOAuth({
+                    provider: 'google',
+                    options: { redirectTo: home() },
+                  })
+                })
+              }
+            >
+              {ar ? 'المتابعة عبر Google' : 'Continue with Google'}
+            </button>
+          )}
+          {import.meta.env.VITE_PUBLIC_EMAIL_ENABLED !== 'true' && (
+            <p className="muted">
+              {ar
+                ? 'روابط البريد متاحة حاليًا لفريق المشروع فقط. يمكنك مواصلة التدريب كضيف.'
+                : 'Email links are currently limited to project team members. You can keep practicing as a guest.'}
+            </p>
+          )}
           <form
             className="stack"
             onSubmit={(e) => {
               e.preventDefault()
+              rememberInvitation(location.search, Date.now())
               void act(
                 () => api!.auth.signInWithOtp({ email, options: { emailRedirectTo: home() } }),
                 ar ? 'افتح رابط الدخول في هذا المتصفح' : 'Open the sign-in link in this browser',

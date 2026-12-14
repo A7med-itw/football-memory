@@ -23,6 +23,7 @@ import { api, useIdentity, useSync } from './network/client'
 import { db, historyFor } from './storage/log'
 import type { User } from '@supabase/supabase-js'
 
+import { getInvitation } from './network/invites'
 const Admin = lazy(() => import('./components/Admin'))
 const Arena = lazy(() => import('./components/Arena'))
 function App() {
@@ -46,9 +47,10 @@ function Workspace({ user }: { user: User | null }) {
   const { t, i18n } = useTranslation()
   const ar = i18n.language === 'ar'
   const owner = user?.id ?? 'guest'
-  const [page, go] = useState(
-    api && /[?&](room|friend|inbox)=/.test(location.search) ? 'arena' : 'practice',
-  )
+  const [page, go] = useState(() => {
+    const link = getInvitation(location.search, Date.now())
+    return api && ['friend', 'room', 'inbox'].some((k) => link.has(k)) ? 'arena' : 'practice'
+  })
   const events = useLiveQuery(() => historyFor(owner), [owner])
   const overrides = useLiveQuery(() => db.content.toArray())
   const clubs = useMemo(() => mergeContent(overrides ?? []), [overrides])

@@ -760,3 +760,13 @@ a {
   margin-top: 8px;
   line-height: 1.85;
 }
+@media (max-width: 550px) {
+  nav:has(button:nth-child(4)) button {
+    flex-direction: column;
+    gap: 1px;
+    font-size: 0.76rem;
+  }
+  nav:has(button:nth-child(4)) {
+    height: 58px;
+  }
+}
