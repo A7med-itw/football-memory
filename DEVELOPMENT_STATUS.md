@@ -26,3 +26,7 @@ PKCE OAuth and email links are wired when configured. Guest import and lost ackn
 ## Practice integration
 
 Guest study, placement prioritization, timed solo practice, library, mistake history, XP, levels, streaks and achievement views are connected. Four production-preview Playwright scenarios passed across desktop and 375px mobile. Local practice needs no credentials.
+
+## Competition
+
+Added invitation links, friend codes, pending requests, leaderboards, room lifecycle, five game modes and Realtime subscriptions. Online rounds use verified foundation years. Ten tests including isolated PostgreSQL grading and membership checks passed. The hosted multi-client path still requires configured accounts.

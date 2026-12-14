@@ -1,8 +1,8 @@
-import {useEffect,useMemo,useState} from 'react'
+import {lazy,Suspense,useEffect,useMemo,useState} from 'react'
 import {createRoot} from 'react-dom/client'
 import {useTranslation} from 'react-i18next'
 import {useLiveQuery} from 'dexie-react-hooks'
-import {ChartNoAxesColumn,Globe2,GraduationCap,Shirt,UserRound,Zap,WifiOff} from 'lucide-react'
+import {Swords,ChartNoAxesColumn,Globe2,GraduationCap,Shirt,UserRound,Zap,WifiOff} from 'lucide-react'
 import './i18n'
 import './style.css'
 import {Training} from './components/Training'
@@ -14,6 +14,7 @@ import {api,useIdentity,useSync} from './network/client'
 import {db,historyFor} from './storage/log'
 import type {User} from '@supabase/supabase-js'
 
+const Arena=lazy(()=>import('./components/Arena'))
 function App(){
  const user=useIdentity()
  const {t,i18n}=useTranslation()
@@ -25,7 +26,7 @@ function Workspace({user}:{user:User|null}){
  const {t,i18n}=useTranslation()
  const ar=i18n.language==='ar'
  const owner=user?.id??'guest'
- const [page,go]=useState('practice')
+ const [page,go]=useState(api&&/[?&](room|friend)=/.test(location.search)?'arena':'practice')
  const events=useLiveQuery(()=>historyFor(owner),[owner])
  const overrides=useLiveQuery(()=>db.content.toArray())
  const clubs=useMemo(()=>mergeContent(overrides??[]),[overrides])
@@ -36,7 +37,7 @@ function Workspace({user}:{user:User|null}){
  if(!events||!overrides)return <div className="centered">{t('loading')}</div>
  const context={events,cards,clubs,now}
  const stats=report(events,now)
- const tabs=[['practice',GraduationCap],['clubs',Shirt],['stats',ChartNoAxesColumn]] as const
+ const tabs=[['practice',GraduationCap],['clubs',Shirt],['stats',ChartNoAxesColumn],...api?([['arena',Swords]] as const):[]] as const
  return <>
  <header><div className="wrap header">
  <button className="brand" onClick={()=>go('practice')}><img width="46" alt="" src={import.meta.env.BASE_URL+'mark.svg'}/><span dir="ltr">Football <em>Memory</em></span></button>
@@ -56,7 +57,8 @@ function Workspace({user}:{user:User|null}){
  <div hidden={page!=='practice'}>{page==='practice'&&<Training {...context} owner={owner}/>}</div>
  {page==='clubs'&&<Library {...context}/>}
  {page==='stats'&&<Stats {...context}/>}
- {page==='account'&&api&&<Account user={user}/>}
+ {page==='arena'&&user&&<Suspense fallback={t('loading')}><Arena owner={owner} clubs={clubs}/></Suspense>}
+ {(page==='account'||page==='arena'&&!user)&&api&&<Account user={user}/>}
  </main></>
 }
 createRoot(document.getElementById('root')!).render(<App/>)
