@@ -4,13 +4,17 @@
 
 [Open Football Memory](https://a7med-itw.github.io/football-memory/) · [Development status](DEVELOPMENT_STATUS.md) · [Content register](THIRD_PARTY.md)
 
-The catalogue includes 80 European and 20 Gulf clubs. Fact practice covers all 100. Crest practice uses 28 current images with provenance and two historic Bayern Munich variants. Club marks are excluded from the [MIT code license](LICENSE).
+The [2026–27 catalogue](SEASON_SOURCES.md) has 80 European top-flight clubs and 352 Gulf clubs. Saudi Arabia has 174 entries, the UAE 68, Oman 47, Bahrain 24, Qatar 20 and Kuwait 19. Fact practice uses available fields across all 432 records. Crest practice uses 38 current images with provenance and two historic Bayern Munich variants. Club marks are excluded from the [MIT code license](LICENSE).
 
 ## Practice
 
 Choose a name, type it, or match a name to a crest. Keys 1–4 select answers. Press Enter to advance. Facts have separate review schedules. A 20-question placement run prioritizes missed clubs on this device. Placement and solo speed drills do not grant XP or competitive points.
 
-FSRS targets 90% recall with up to 15 new crests daily. Mastery requires 30 days of stability plus unhinted typed and reverse recall on separate scheduled days. Practice in both modes to unlock history. An incorrect response resets independent evidence. Clearing site storage removes unsynced work.
+FSRS targets 90% recall. Under New today, select Adjust crest counts. New crests default to 15 per day. Set this to 0 for reviews only. Set due reviews per round to any number from 1 to 999, or 0 to continue through all due reviews. Starting another round preserves scheduled dates. Preferences are local to this account and device.
+
+Use the Clubs filters for a country or clubs with crests. Open a facts-only club to add a PNG, JPEG or WebP image you have permission to use. Device images stay in the local profile. Reviews can sync, but images are excluded from transfers, exports and cloud sync.
+
+Mastery requires 30 days of stability plus unhinted typed and reverse recall on separate scheduled days. Practice in both modes to unlock history. An incorrect response resets independent evidence. Clearing site storage removes unsynced work.
 
 ## Local development
 
@@ -35,11 +39,19 @@ pnpm dlx deno@2.9.9 check --no-lock --node-modules-dir=none supabase/functions/p
 
 With Chrome already installed, LOCAL_CHROME=1 pnpm e2e uses it directly. See [test coverage](TEST_PLAN.md) and [architecture](ARCHITECTURE.md).
 
+## Production sign-in
+
+The [Supabase provider settings](https://supabase.com/dashboard/project/fkxikgihmcgnqjvqrnws/auth/providers) require credentials created in the project owner’s developer accounts. Use the return URL `https://fkxikgihmcgnqjvqrnws.supabase.co/auth/v1/callback` for both providers. Auth redirects back to `https://a7med-itw.github.io/football-memory/`.
+
+- In [Google Auth Platform](https://console.cloud.google.com/auth/clients), configure the audience and OAuth branding. Create a Web application client. Add the callback as an authorized redirect URI. Configure the ID and secret in Supabase and enable Google. In testing mode add permitted testers before testing.
+- In [Apple Developer](https://developer.apple.com/account/resources/identifiers/list), associate a Services ID with a primary App ID enabled for Sign in with Apple. Configure the Supabase hostname and return URL for web authentication. Generate the signed client secret using a Sign in with Apple key in a trusted environment. Configure the Services ID and secret in Supabase and renew the secret before it expires, at least every six months. Keep the signing key private.
+- Keep provider secrets out of Pages, Git, logs and chat. Test sign-in on the production origin, confirm the account and username form open, then verify friend search and sign-out with separate accounts.
+
 ## Supabase setup
 
-1. Create or select a free Supabase project. From a trusted workstation link the Supabase CLI and run `supabase db push`, or apply the three SQL migrations in filename order in the SQL editor. Generate the initial catalogue with `node scripts/seed.mjs` and execute its SQL once as the database owner. The insert preserves existing overrides. Match creation requires these published club facts.
-2. Enable email magic links and Google in Auth. Set VITE_GOOGLE_AUTH_ENABLED=true only after configuring OAuth. Supabase's [default SMTP service](https://supabase.com/docs/guides/auth/auth-smtp) restricts delivery to the project team. Configure custom SMTP and test a real delivery before setting VITE_PUBLIC_EMAIL_ENABLED=true to remove the team-only notice. Register the Supabase callback shown by the provider screen in Google Cloud. Store the OAuth secret only in Auth. Allow the local Vite URL and the exact Pages URL above as redirects, including the trailing slash. PKCE email links must open in the initiating browser.
-3. Copy .env.example to .env.local. Set VITE_SUPABASE_URL and VITE_SUPABASE_PUBLISHABLE_KEY. Only public configuration belongs here. Sign in, transfer any guest history from Account, then choose a public username in Arena. The service retries pending events after reconnection.
+1. Create or select a free Supabase project. From a trusted workstation link the Supabase CLI and run `supabase db push`, or apply the four SQL migrations in filename order in the SQL editor. Generate the initial catalogue with `node scripts/seed.mjs` and execute its SQL once as the database owner. The insert preserves existing overrides. It also unpublishes the eight retired IDs in src/content/retired.json without deleting reviews. Match creation requires these published club facts.
+2. Enable email magic links and configure [Google](https://supabase.com/docs/guides/auth/social-login/auth-google) and [Apple](https://supabase.com/docs/guides/auth/social-login/auth-apple) under Auth → Sign In / Providers. The sign-in page reads enabled providers from the public Supabase Auth settings endpoint when opened. No rebuild is required after enabling a provider. Supabase's [default SMTP service](https://supabase.com/docs/guides/auth/auth-smtp) restricts delivery to the project team. Configure custom SMTP and test a real delivery before setting VITE_PUBLIC_EMAIL_ENABLED=true to remove the team-only notice. Register the Supabase callback shown by the provider screen in Google Cloud. Store the OAuth secret only in Auth. Allow the local Vite URL and the exact Pages URL above as redirects, including the trailing slash. PKCE email links must open in the initiating browser.
+3. Copy .env.example to .env.local. Set VITE_SUPABASE_URL and VITE_SUPABASE_PUBLISHABLE_KEY. Only public configuration belongs here. Sign in, transfer any guest history from Account, then choose or edit your username under Account. Use 3–24 Latin letters, digits or underscores. Friends can search by at least two leading characters, or use the invitation code or link. The service retries pending events after reconnection.
 4. Grant the first administrator an app_metadata role of admin using the Auth Admin API in a trusted environment. Refresh the session to expose Admin in Account. Do not set privileges in user_metadata. The dashboard manages public player profiles, competition suspension and aggregate statistics.
 5. Verify two different accounts can exchange a friend invitation and play a match. Timed matches use server time. Private rooms require the host to start with 2–4 players. League Battle draws from the selected league. Async opponents must be friends. Only competitive points affect the leaderboards.
 

@@ -20,3 +20,11 @@ Night pitch #101828, stands #19263d, floodlights #70c9ff, turf #51e394, medal #f
     [      answers in two columns         ]   [other drills]
 
 The crest needs the strongest contrast. Keep the stadium quiet near its center and place the lights at the edges. Avoid a marketing hero that delays the first answer.
+
+## Current catalogue and private images
+
+The season filter rejects retired records even in a stale IndexedDB cache. Only clubs from the supported European top divisions or the six Gulf countries pass validation. The seed unpublishes relegated clubs while keeping the old records and event history. Source links and the season register support subsequent audits.
+
+IndexedDB version 2 adds an image store keyed by local owner and club. The library validates raster signatures and decodes images before storing a bounded PNG. A local image can supply a missing current crest during study. The administrator gets the public catalogue only. Content imports and exports reject private artwork. Guest review transfer leaves private images in the guest namespace.
+
+An authenticated player can claim or rename one handle through a database function using the caller's Auth ID. Search returns only public names and treats underscores literally. Private codes and friend relationships remain attached to the unchanged profile ID.
