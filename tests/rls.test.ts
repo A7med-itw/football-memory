@@ -4,9 +4,11 @@ it('isolates immutable review events, profiles, draft content and admin summarie
  const {db,login}=await database()
  try{
  await login(1)
- const insert=(user:number)=>db.query("insert into reviews(owner,id,target,at,mode,correct,hints) values($1,$2,'bvb',now(),'write',true,0)",[uid(user),uid(4)])
+ const insert=(user:number)=>db.query("select append_reviews($1,$2)",[uid(user),JSON.stringify([{id:uid(4),target:'bvb',at:new Date().toISOString(),mode:'write',correct:true,hints:0}])])
  await insert(1)
- await expect(insert(1)).rejects.toThrow()
+ await insert(1)
+ expect((await db.query('select * from reviews')).rows).toHaveLength(1)
+ await expect(db.query("insert into reviews default values")).rejects.toThrow()
  await expect(insert(2)).rejects.toThrow()
  await expect(db.query('delete from reviews')).rejects.toThrow()
  await expect(db.query('select admin_stats()')).rejects.toThrow()
