@@ -2,7 +2,7 @@ export type Lang='ar'|'en'
 export interface Crest{
  file:string
  source:string
- license:'Public domain'
+ license:'Public domain'|'CC0'
  sha1:string
  era:string
 }

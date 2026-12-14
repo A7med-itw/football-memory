@@ -1,0 +1,1868 @@
+[
+  {
+    "id": "borussia-dortmund",
+    "en": "Borussia Dortmund",
+    "ar": "بوروسيا دورتموند",
+    "aliases": [
+      "دورتموند",
+      "Dortmund",
+      "BVB"
+    ],
+    "country": "DE",
+    "region": "EU",
+    "league": "Bundesliga",
+    "stadium": "Signal Iduna Park",
+    "founded": 1909,
+    "source": "https://en.wikipedia.org/wiki/Borussia_Dortmund",
+    "checked": "2026-12-14",
+    "crests": [
+      {
+        "file": "borussia-dortmund.svg",
+        "era": "current",
+        "source": "https://commons.wikimedia.org/wiki/File:Borussia_Dortmund_logo.svg",
+        "license": "Public domain",
+        "sha1": "748e8e883c5d5a35090db2883282c714b786a6d4"
+      }
+    ]
+  },
+  {
+    "id": "al-hilal-sfc",
+    "en": "Al Hilal SFC",
+    "ar": "الهلال السعودي",
+    "aliases": [
+      "الهلال",
+      "Al Hilal"
+    ],
+    "country": "SA",
+    "region": "GCC",
+    "league": "Saudi Pro League",
+    "stadium": "Kingdom Arena",
+    "founded": 1957,
+    "source": "https://en.wikipedia.org/wiki/Al_Hilal_SFC",
+    "checked": "2026-12-14",
+    "crests": [
+      {
+        "file": "al-hilal-sfc.svg",
+        "era": "current",
+        "source": "https://commons.wikimedia.org/wiki/File:Al_Hilal_SFC_Logo.svg",
+        "license": "Public domain",
+        "sha1": "e00c616e14ca62d3f0dae6bd3c466a03bb126768"
+      }
+    ]
+  },
+  {
+    "id": "ac-milan",
+    "en": "AC Milan",
+    "ar": "ميلان",
+    "aliases": [
+      "إيه سي ميلان",
+      "Milan"
+    ],
+    "country": "IT",
+    "region": "EU",
+    "league": "Serie A",
+    "stadium": "San Siro",
+    "founded": 1899,
+    "source": "https://en.wikipedia.org/wiki/AC_Milan",
+    "checked": "2026-12-14",
+    "crests": [
+      {
+        "file": "ac-milan.svg",
+        "era": "current",
+        "source": "https://commons.wikimedia.org/wiki/File:Logo_of_AC_Milan.svg",
+        "license": "Public domain",
+        "sha1": "3e1c0a2f366f23536fdc7284793a2130ee92f75c"
+      }
+    ]
+  },
+  {
+    "id": "fc-bayern-munich",
+    "en": "FC Bayern Munich",
+    "ar": "بايرن ميونخ",
+    "aliases": [
+      "بايرن",
+      "بايرن ميونيخ",
+      "Bayern Munich",
+      "Bayern München"
+    ],
+    "country": "DE",
+    "region": "EU",
+    "league": "Bundesliga",
+    "stadium": "Allianz Arena",
+    "founded": 1900,
+    "source": "https://en.wikipedia.org/wiki/FC_Bayern_Munich",
+    "checked": "2026-12-14",
+    "crests": [
+      {
+        "file": "fc-bayern-munich.svg",
+        "era": "current",
+        "source": "https://commons.wikimedia.org/wiki/File:FC_Bayern_M%C3%BCnchen_logo_(2024).svg",
+        "license": "Public domain",
+        "sha1": "3b0161cca44f666931f6dbe2bf2e51036216b37e"
+      },
+      {
+        "file": "fc-bayern-munich-1996-2002.svg",
+        "era": "1996-2002",
+        "source": "https://commons.wikimedia.org/wiki/File:Bayern_M%C3%BCnchen_Logo_(1996-2002).svg",
+        "license": "Public domain",
+        "sha1": "b1d3acc87979b534077b6185cc171c33ca13d6d3"
+      },
+      {
+        "file": "fc-bayern-munich-2002-2017.svg",
+        "era": "2002-2017",
+        "source": "https://commons.wikimedia.org/wiki/File:Logo_FC_Bayern_M%C3%BCnchen_(2002%E2%80%932017).svg",
+        "license": "Public domain",
+        "sha1": "bd1b31f14e3f0d685b3e1ef9c4e819ff695a0e13"
+      }
+    ]
+  },
+  {
+    "id": "inter-milan",
+    "en": "Inter Milan",
+    "ar": "إنتر ميلان",
+    "aliases": [
+      "إنتر",
+      "Inter",
+      "Internazionale"
+    ],
+    "country": "IT",
+    "region": "EU",
+    "league": "Serie A",
+    "stadium": "San Siro",
+    "founded": 1908,
+    "source": "https://en.wikipedia.org/wiki/Inter_Milan",
+    "checked": "2026-12-14",
+    "crests": [
+      {
+        "file": "inter-milan.svg",
+        "era": "current",
+        "source": "https://commons.wikimedia.org/wiki/File:FC_Internazionale_Milano_2021.svg",
+        "license": "Public domain",
+        "sha1": "c6b22cd28b44aab549f2ef96dd6e285d4e5f2e72"
+      }
+    ]
+  },
+  {
+    "id": "al-nassr-fc",
+    "en": "Al Nassr FC",
+    "ar": "النصر السعودي",
+    "aliases": [
+      "النصر",
+      "Al Nassr"
+    ],
+    "country": "SA",
+    "region": "GCC",
+    "league": "Saudi Pro League",
+    "stadium": "Al-Awwal Park",
+    "founded": 1955,
+    "source": "https://en.wikipedia.org/wiki/Al_Nassr_FC",
+    "checked": "2026-12-14",
+    "crests": [
+      {
+        "file": "al-nassr-fc.svg",
+        "era": "current",
+        "source": "https://commons.wikimedia.org/wiki/File:Nassr_FC_Logo.svg",
+        "license": "Public domain",
+        "sha1": "3a5032ca0bc23e54a1a1aae80f343b9e43780a70"
+      }
+    ]
+  },
+  {
+    "id": "galatasaray",
+    "en": "Galatasaray",
+    "ar": "غلطة سراي",
+    "aliases": [
+      "Galatasaray",
+      "Galatasaray S.K. (football)"
+    ],
+    "country": "TR",
+    "region": "EU",
+    "league": "Süper Lig",
+    "stadium": "Rams Park",
+    "founded": 1905,
+    "source": "https://en.wikipedia.org/wiki/Galatasaray_S.K._(football)",
+    "checked": "2026-12-14",
+    "crests": [
+      {
+        "file": "galatasaray.svg",
+        "era": "current",
+        "source": "https://commons.wikimedia.org/wiki/File:Galatasaray_S.K._Logo_2026_5-stars.svg",
+        "license": "CC0",
+        "sha1": "8898c9d3fed42f41e4e208d7bcc62d52909062bf"
+      }
+    ]
+  },
+  {
+    "id": "juventus-fc",
+    "en": "Juventus FC",
+    "ar": "يوفنتوس",
+    "aliases": [
+      "Juve",
+      "Juventus"
+    ],
+    "country": "IT",
+    "region": "EU",
+    "league": "Serie A",
+    "stadium": "Juventus Stadium",
+    "founded": 1897,
+    "source": "https://en.wikipedia.org/wiki/Juventus_FC",
+    "checked": "2026-12-14",
+    "crests": [
+      {
+        "file": "juventus-fc.svg",
+        "era": "current",
+        "source": "https://commons.wikimedia.org/wiki/File:Juventus_FC_-_logo_black_(Italy,_2020).svg",
+        "license": "Public domain",
+        "sha1": "b19cb5d048e77b478130035350b74d52b729273f"
+      }
+    ]
+  },
+  {
+    "id": "olympique-de-marseille",
+    "en": "Olympique de Marseille",
+    "ar": "أولمبيك مارسيليا",
+    "aliases": [
+      "مارسيليا",
+      "Marseille"
+    ],
+    "country": "FR",
+    "region": "EU",
+    "league": "Ligue 1",
+    "stadium": "Stade Vélodrome",
+    "founded": 1899,
+    "source": "https://en.wikipedia.org/wiki/Olympique_de_Marseille",
+    "checked": "2026-12-14",
+    "crests": [
+      {
+        "file": "olympique-de-marseille.svg",
+        "era": "current",
+        "source": "https://commons.wikimedia.org/wiki/File:Olympique_de_Marseille_2026_logo.svg",
+        "license": "Public domain",
+        "sha1": "05c781d33f26c3403df03c199874f3be300751dd"
+      }
+    ]
+  },
+  {
+    "id": "feyenoord",
+    "en": "Feyenoord",
+    "ar": "فينورد",
+    "aliases": [],
+    "country": "NL",
+    "region": "EU",
+    "league": "Eredivisie",
+    "stadium": "De Kuip",
+    "founded": 1908,
+    "source": "https://en.wikipedia.org/wiki/Feyenoord",
+    "checked": "2026-12-14",
+    "crests": [
+      {
+        "file": "feyenoord.svg",
+        "era": "current",
+        "source": "https://commons.wikimedia.org/wiki/File:Feyenoord_logo_since_2024.svg",
+        "license": "Public domain",
+        "sha1": "3e214d861f869d9048fcfb7aa1f65c8369ae474a"
+      }
+    ]
+  },
+  {
+    "id": "ssc-napoli",
+    "en": "SSC Napoli",
+    "ar": "نابولي",
+    "aliases": [
+      "Napoli"
+    ],
+    "country": "IT",
+    "region": "EU",
+    "league": "Serie A",
+    "stadium": "Stadio Diego Armando Maradona",
+    "founded": 1926,
+    "source": "https://en.wikipedia.org/wiki/SSC_Napoli",
+    "checked": "2026-12-14",
+    "crests": [
+      {
+        "file": "ssc-napoli.svg",
+        "era": "current",
+        "source": "https://commons.wikimedia.org/wiki/File:SSC_Napoli_2025_(white_and_azure).svg",
+        "license": "Public domain",
+        "sha1": "e5e0c531e5817388166f74dbf934284b897a6d7a"
+      }
+    ]
+  },
+  {
+    "id": "besiktas",
+    "en": "Beşiktaş",
+    "ar": "بشكتاش",
+    "aliases": [
+      "Beşiktaş",
+      "Beşiktaş J.K."
+    ],
+    "country": "TR",
+    "region": "EU",
+    "league": "Süper Lig",
+    "stadium": "Beşiktaş Stadium",
+    "founded": 1903,
+    "source": "https://en.wikipedia.org/wiki/Be%C5%9Fikta%C5%9F_J.K.",
+    "checked": "2026-12-14",
+    "crests": [
+      {
+        "file": "besiktas.svg",
+        "era": "current",
+        "source": "https://commons.wikimedia.org/wiki/File:BesiktasJK-Logo.svg",
+        "license": "Public domain",
+        "sha1": "13b1b790d190a0ae7914701a3fe2f44c5fd5d5b7"
+      }
+    ]
+  },
+  {
+    "id": "rb-leipzig",
+    "en": "RB Leipzig",
+    "ar": "لايبزيغ",
+    "aliases": [
+      "Leipzig"
+    ],
+    "country": "DE",
+    "region": "EU",
+    "league": "Bundesliga",
+    "stadium": "Red Bull Arena",
+    "founded": 2009,
+    "source": "https://en.wikipedia.org/wiki/RB_Leipzig",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "bayer-04-leverkusen",
+    "en": "Bayer 04 Leverkusen",
+    "ar": "باير ليفركوزن",
+    "aliases": [
+      "ليفركوزن",
+      "Bayer Leverkusen"
+    ],
+    "country": "DE",
+    "region": "EU",
+    "league": "Bundesliga",
+    "stadium": "BayArena",
+    "founded": 1904,
+    "source": "https://en.wikipedia.org/wiki/Bayer_04_Leverkusen",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "eintracht-frankfurt",
+    "en": "Eintracht Frankfurt",
+    "ar": "آينتراخت فرانكفورت",
+    "aliases": [],
+    "country": "DE",
+    "region": "EU",
+    "league": "Bundesliga",
+    "stadium": "Deutsche Bank Park",
+    "founded": 1899,
+    "source": "https://en.wikipedia.org/wiki/Eintracht_Frankfurt",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "vfb-stuttgart",
+    "en": "VfB Stuttgart",
+    "ar": "شتوتغارت",
+    "aliases": [
+      "Stuttgart"
+    ],
+    "country": "DE",
+    "region": "EU",
+    "league": "Bundesliga",
+    "stadium": "MHPArena",
+    "founded": 1893,
+    "source": "https://en.wikipedia.org/wiki/VfB_Stuttgart",
+    "checked": "2026-12-14",
+    "crests": [
+      {
+        "file": "vfb-stuttgart.svg",
+        "era": "current",
+        "source": "https://commons.wikimedia.org/wiki/File:VfB_Stuttgart_1893_Logo.svg",
+        "license": "Public domain",
+        "sha1": "0c45e83761279eef597c48e75022a43611165294"
+      }
+    ]
+  },
+  {
+    "id": "1-fc-union-berlin",
+    "en": "1. FC Union Berlin",
+    "ar": "يونيون برلين",
+    "aliases": [
+      "Union Berlin"
+    ],
+    "country": "DE",
+    "region": "EU",
+    "league": "Bundesliga",
+    "stadium": "Stadion An der Alten Försterei",
+    "founded": 1966,
+    "source": "https://en.wikipedia.org/wiki/1._FC_Union_Berlin",
+    "checked": "2026-12-14",
+    "crests": [
+      {
+        "file": "1-fc-union-berlin.svg",
+        "era": "current",
+        "source": "https://commons.wikimedia.org/wiki/File:1._FC_Union_Berlin_Logo.svg",
+        "license": "Public domain",
+        "sha1": "20a4139059822d71ff2249bd8cf1c68533b870e8"
+      }
+    ]
+  },
+  {
+    "id": "sc-freiburg",
+    "en": "SC Freiburg",
+    "ar": "فرايبورغ",
+    "aliases": [
+      "Freiburg"
+    ],
+    "country": "DE",
+    "region": "EU",
+    "league": "Bundesliga",
+    "stadium": "Europa-Park Stadion",
+    "founded": 1904,
+    "source": "https://en.wikipedia.org/wiki/SC_Freiburg",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "borussia-monchengladbach",
+    "en": "Borussia Mönchengladbach",
+    "ar": "بوروسيا مونشنغلادباخ",
+    "aliases": [],
+    "country": "DE",
+    "region": "EU",
+    "league": "Bundesliga",
+    "stadium": "Borussia-Park",
+    "founded": 1900,
+    "source": "https://en.wikipedia.org/wiki/Borussia_M%C3%B6nchengladbach",
+    "checked": "2026-12-14",
+    "crests": [
+      {
+        "file": "borussia-monchengladbach.svg",
+        "era": "current",
+        "source": "https://commons.wikimedia.org/wiki/File:Borussia_M%C3%B6nchengladbach_logo.svg",
+        "license": "Public domain",
+        "sha1": "b275f35ec52715f48923a31a4cf3bd17a5c21287"
+      }
+    ]
+  },
+  {
+    "id": "vfl-wolfsburg",
+    "en": "VfL Wolfsburg",
+    "ar": "فولفسبورغ",
+    "aliases": [
+      "Wolfsburg"
+    ],
+    "country": "DE",
+    "region": "EU",
+    "league": "2. Bundesliga",
+    "stadium": "Volkswagen Arena",
+    "founded": 1945,
+    "source": "https://en.wikipedia.org/wiki/VfL_Wolfsburg",
+    "checked": "2026-12-14",
+    "crests": [
+      {
+        "file": "vfl-wolfsburg.svg",
+        "era": "current",
+        "source": "https://commons.wikimedia.org/wiki/File:VfL_Wolfsburg_logo_2026.svg",
+        "license": "Public domain",
+        "sha1": "f54ccb30e68140e764c16b73399d02516a39f2ec"
+      }
+    ]
+  },
+  {
+    "id": "fc-schalke-04",
+    "en": "FC Schalke 04",
+    "ar": "شالكه",
+    "aliases": [
+      "Schalke",
+      "Schalke 04"
+    ],
+    "country": "DE",
+    "region": "EU",
+    "league": "Bundesliga",
+    "stadium": "Veltins-Arena",
+    "founded": 1904,
+    "source": "https://en.wikipedia.org/wiki/FC_Schalke_04",
+    "checked": "2026-12-14",
+    "crests": [
+      {
+        "file": "fc-schalke-04.svg",
+        "era": "current",
+        "source": "https://commons.wikimedia.org/wiki/File:FC_Schalke_04_Logo.svg",
+        "license": "Public domain",
+        "sha1": "8d79c23ca6d3a898b3f25ad59b4fe0debc408ba8"
+      }
+    ]
+  },
+  {
+    "id": "hamburger-sv",
+    "en": "Hamburger SV",
+    "ar": "هامبورغ",
+    "aliases": [
+      "Hamburg",
+      "HSV"
+    ],
+    "country": "DE",
+    "region": "EU",
+    "league": "Bundesliga",
+    "stadium": "Volksparkstadion",
+    "founded": 1887,
+    "source": "https://en.wikipedia.org/wiki/Hamburger_SV",
+    "checked": "2026-12-14",
+    "crests": [
+      {
+        "file": "hamburger-sv.svg",
+        "era": "current",
+        "source": "https://commons.wikimedia.org/wiki/File:Hamburger_SV_logo.svg",
+        "license": "Public domain",
+        "sha1": "7529fe8bee49f627f60ccb2c2845d794e93b96be"
+      }
+    ]
+  },
+  {
+    "id": "sv-werder-bremen",
+    "en": "SV Werder Bremen",
+    "ar": "فيردر بريمن",
+    "aliases": [
+      "Werder Bremen"
+    ],
+    "country": "DE",
+    "region": "EU",
+    "league": "Bundesliga",
+    "stadium": "Weserstadion",
+    "founded": 1899,
+    "source": "https://en.wikipedia.org/wiki/SV_Werder_Bremen",
+    "checked": "2026-12-14",
+    "crests": [
+      {
+        "file": "sv-werder-bremen.svg",
+        "era": "current",
+        "source": "https://commons.wikimedia.org/wiki/File:SV-Werder-Bremen-Logo.svg",
+        "license": "Public domain",
+        "sha1": "cd7ae9c599dc25406f3210162ec990689b931c99"
+      }
+    ]
+  },
+  {
+    "id": "1-fsv-mainz-05",
+    "en": "1. FSV Mainz 05",
+    "ar": "ماينتس",
+    "aliases": [
+      "Mainz 05"
+    ],
+    "country": "DE",
+    "region": "EU",
+    "league": "Bundesliga",
+    "stadium": "MEWA Arena",
+    "founded": 1905,
+    "source": "https://en.wikipedia.org/wiki/1._FSV_Mainz_05",
+    "checked": "2026-12-14",
+    "crests": [
+      {
+        "file": "1-fsv-mainz-05.svg",
+        "era": "current",
+        "source": "https://commons.wikimedia.org/wiki/File:1._FSV_Mainz_05_logo.svg",
+        "license": "Public domain",
+        "sha1": "fad2944075ebf71e5db24aed6b638d4794c34342"
+      }
+    ]
+  },
+  {
+    "id": "fc-augsburg",
+    "en": "FC Augsburg",
+    "ar": "أوغسبورغ",
+    "aliases": [
+      "Augsburg"
+    ],
+    "country": "DE",
+    "region": "EU",
+    "league": "Bundesliga",
+    "stadium": "WWK Arena",
+    "founded": 1907,
+    "source": "https://en.wikipedia.org/wiki/FC_Augsburg",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "tsg-1899-hoffenheim",
+    "en": "TSG 1899 Hoffenheim",
+    "ar": "هوفنهايم",
+    "aliases": [
+      "Hoffenheim"
+    ],
+    "country": "DE",
+    "region": "EU",
+    "league": "Bundesliga",
+    "stadium": "SNP Arena",
+    "founded": 1899,
+    "source": "https://en.wikipedia.org/wiki/TSG_1899_Hoffenheim",
+    "checked": "2026-12-14",
+    "crests": [
+      {
+        "file": "tsg-1899-hoffenheim.svg",
+        "era": "current",
+        "source": "https://commons.wikimedia.org/wiki/File:Logo_TSG_Hoffenheim.svg",
+        "license": "Public domain",
+        "sha1": "a3410e0468cdd05165dfcd5479d83ec54b79aab6"
+      }
+    ]
+  },
+  {
+    "id": "hertha-bsc",
+    "en": "Hertha BSC",
+    "ar": "هيرتا برلين",
+    "aliases": [],
+    "country": "DE",
+    "region": "EU",
+    "league": "2. Bundesliga",
+    "stadium": "Olympiastadion",
+    "founded": 1892,
+    "source": "https://en.wikipedia.org/wiki/Hertha_BSC",
+    "checked": "2026-12-14",
+    "crests": [
+      {
+        "file": "hertha-bsc.svg",
+        "era": "current",
+        "source": "https://commons.wikimedia.org/wiki/File:Hertha_BSC_Logo_2012.svg",
+        "license": "Public domain",
+        "sha1": "d16ed5321aac64d1712c40950a8e2a1795ada00d"
+      }
+    ]
+  },
+  {
+    "id": "vfl-bochum",
+    "en": "VfL Bochum",
+    "ar": "بوخوم",
+    "aliases": [
+      "Bochum"
+    ],
+    "country": "DE",
+    "region": "EU",
+    "league": "2. Bundesliga",
+    "stadium": "Vonovia Ruhrstadion",
+    "founded": 1848,
+    "source": "https://en.wikipedia.org/wiki/VfL_Bochum",
+    "checked": "2026-12-14",
+    "crests": [
+      {
+        "file": "vfl-bochum.svg",
+        "era": "current",
+        "source": "https://commons.wikimedia.org/wiki/File:VfL_Bochum_logo.svg",
+        "license": "Public domain",
+        "sha1": "35ccc39dcdabf72405e5c38a386a1c3a16e18dc7"
+      }
+    ]
+  },
+  {
+    "id": "fortuna-dusseldorf",
+    "en": "Fortuna Düsseldorf",
+    "ar": "فورتونا دوسلدورف",
+    "aliases": [],
+    "country": "DE",
+    "region": "EU",
+    "league": "3. Liga",
+    "stadium": "Merkur Spiel-Arena",
+    "founded": 1895,
+    "source": "https://en.wikipedia.org/wiki/Fortuna_D%C3%BCsseldorf",
+    "checked": "2026-12-14",
+    "crests": [
+      {
+        "file": "fortuna-dusseldorf.svg",
+        "era": "current",
+        "source": "https://commons.wikimedia.org/wiki/File:Fortuna_D%C3%BCsseldorf.svg",
+        "license": "Public domain",
+        "sha1": "15971c213e710120317cd3fcf2f49c44e23a1afe"
+      }
+    ]
+  },
+  {
+    "id": "1-fc-nurnberg",
+    "en": "1. FC Nürnberg",
+    "ar": "نورنبرغ",
+    "aliases": [
+      "Nürnberg"
+    ],
+    "country": "DE",
+    "region": "EU",
+    "league": "2. Bundesliga",
+    "stadium": "Max-Morlock-Stadion",
+    "founded": 1900,
+    "source": "https://en.wikipedia.org/wiki/1._FC_N%C3%BCrnberg",
+    "checked": "2026-12-14",
+    "crests": [
+      {
+        "file": "1-fc-nurnberg.svg",
+        "era": "current",
+        "source": "https://commons.wikimedia.org/wiki/File:1._FC_N%C3%BCrnberg_logo.svg",
+        "license": "Public domain",
+        "sha1": "2de45e3a3324a3a7d9bbcadb45bd0e7392f3381a"
+      }
+    ]
+  },
+  {
+    "id": "arsenal",
+    "en": "Arsenal",
+    "ar": "أرسنال",
+    "aliases": [
+      "آرسنال",
+      "Arsenal F.C."
+    ],
+    "country": "EN",
+    "region": "EU",
+    "league": "Premier League",
+    "stadium": "Emirates Stadium",
+    "founded": 1886,
+    "source": "https://en.wikipedia.org/wiki/Arsenal_F.C.",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "liverpool",
+    "en": "Liverpool",
+    "ar": "ليفربول",
+    "aliases": [
+      "Liverpool F.C."
+    ],
+    "country": "EN",
+    "region": "EU",
+    "league": "Premier League",
+    "stadium": "Anfield",
+    "founded": 1892,
+    "source": "https://en.wikipedia.org/wiki/Liverpool_F.C.",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "manchester-united",
+    "en": "Manchester United",
+    "ar": "مانشستر يونايتد",
+    "aliases": [
+      "Man United",
+      "Man Utd",
+      "Manchester United F.C."
+    ],
+    "country": "EN",
+    "region": "EU",
+    "league": "Premier League",
+    "stadium": "Old Trafford",
+    "founded": 1878,
+    "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C.",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "manchester-city",
+    "en": "Manchester City",
+    "ar": "مانشستر سيتي",
+    "aliases": [
+      "Man City",
+      "Manchester City F.C."
+    ],
+    "country": "EN",
+    "region": "EU",
+    "league": "Premier League",
+    "stadium": "Etihad Stadium",
+    "founded": 1880,
+    "source": "https://en.wikipedia.org/wiki/Manchester_City_F.C.",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "chelsea",
+    "en": "Chelsea",
+    "ar": "تشيلسي",
+    "aliases": [
+      "Chelsea F.C."
+    ],
+    "country": "EN",
+    "region": "EU",
+    "league": "Premier League",
+    "stadium": "Stamford Bridge",
+    "founded": 1905,
+    "source": "https://en.wikipedia.org/wiki/Chelsea_F.C.",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "tottenham-hotspur",
+    "en": "Tottenham Hotspur",
+    "ar": "توتنهام هوتسبير",
+    "aliases": [
+      "توتنهام",
+      "Spurs",
+      "Tottenham",
+      "Tottenham Hotspur F.C."
+    ],
+    "country": "EN",
+    "region": "EU",
+    "league": "Premier League",
+    "stadium": "Tottenham Hotspur Stadium",
+    "founded": 1882,
+    "source": "https://en.wikipedia.org/wiki/Tottenham_Hotspur_F.C.",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "aston-villa",
+    "en": "Aston Villa",
+    "ar": "أستون فيلا",
+    "aliases": [
+      "Aston Villa F.C."
+    ],
+    "country": "EN",
+    "region": "EU",
+    "league": "Premier League",
+    "stadium": "Villa Park",
+    "founded": 1874,
+    "source": "https://en.wikipedia.org/wiki/Aston_Villa_F.C.",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "newcastle-united",
+    "en": "Newcastle United",
+    "ar": "نيوكاسل يونايتد",
+    "aliases": [
+      "نيوكاسل",
+      "Newcastle United F.C."
+    ],
+    "country": "EN",
+    "region": "EU",
+    "league": "Premier League",
+    "stadium": "St James' Park",
+    "founded": 1892,
+    "source": "https://en.wikipedia.org/wiki/Newcastle_United_F.C.",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "nottingham-forest",
+    "en": "Nottingham Forest",
+    "ar": "نوتنغهام فورست",
+    "aliases": [
+      "Nottingham Forest F.C."
+    ],
+    "country": "EN",
+    "region": "EU",
+    "league": "Premier League",
+    "stadium": "City Ground",
+    "founded": 1865,
+    "source": "https://en.wikipedia.org/wiki/Nottingham_Forest_F.C.",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "everton",
+    "en": "Everton",
+    "ar": "إيفرتون",
+    "aliases": [
+      "Everton F.C."
+    ],
+    "country": "EN",
+    "region": "EU",
+    "league": "Premier League",
+    "stadium": "Hill Dickinson Stadium",
+    "founded": 1878,
+    "source": "https://en.wikipedia.org/wiki/Everton_F.C.",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "west-ham-united",
+    "en": "West Ham United",
+    "ar": "وست هام يونايتد",
+    "aliases": [
+      "West Ham United F.C."
+    ],
+    "country": "EN",
+    "region": "EU",
+    "league": "EFL Championship",
+    "stadium": "London Stadium",
+    "founded": 1895,
+    "source": "https://en.wikipedia.org/wiki/West_Ham_United_F.C.",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "crystal-palace",
+    "en": "Crystal Palace",
+    "ar": "كريستال بالاس",
+    "aliases": [
+      "Crystal Palace F.C."
+    ],
+    "country": "EN",
+    "region": "EU",
+    "league": "Premier League",
+    "stadium": "Selhurst Park",
+    "founded": 1905,
+    "source": "https://en.wikipedia.org/wiki/Crystal_Palace_F.C.",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "brighton-hove-albion",
+    "en": "Brighton & Hove Albion",
+    "ar": "برايتون",
+    "aliases": [
+      "Brighton & Hove Albion F.C."
+    ],
+    "country": "EN",
+    "region": "EU",
+    "league": "Premier League",
+    "stadium": "Falmer Stadium",
+    "founded": 1901,
+    "source": "https://en.wikipedia.org/wiki/Brighton_&_Hove_Albion_F.C.",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "fulham",
+    "en": "Fulham",
+    "ar": "فولهام",
+    "aliases": [
+      "Fulham F.C."
+    ],
+    "country": "EN",
+    "region": "EU",
+    "league": "Premier League",
+    "stadium": "Craven Cottage",
+    "founded": 1879,
+    "source": "https://en.wikipedia.org/wiki/Fulham_F.C.",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "wolverhampton-wanderers",
+    "en": "Wolverhampton Wanderers",
+    "ar": "وولفرهامبتون",
+    "aliases": [
+      "Wolves",
+      "Wolverhampton Wanderers F.C."
+    ],
+    "country": "EN",
+    "region": "EU",
+    "league": "EFL Championship",
+    "stadium": "Molineux Stadium",
+    "founded": 1877,
+    "source": "https://en.wikipedia.org/wiki/Wolverhampton_Wanderers_F.C.",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "brentford",
+    "en": "Brentford",
+    "ar": "برينتفورد",
+    "aliases": [
+      "Brentford F.C."
+    ],
+    "country": "EN",
+    "region": "EU",
+    "league": "Premier League",
+    "stadium": "Brentford Community Stadium",
+    "founded": 1889,
+    "source": "https://en.wikipedia.org/wiki/Brentford_F.C.",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "leeds-united",
+    "en": "Leeds United",
+    "ar": "ليدز يونايتد",
+    "aliases": [
+      "Leeds United F.C."
+    ],
+    "country": "EN",
+    "region": "EU",
+    "league": "Premier League",
+    "stadium": "Elland Road",
+    "founded": 1919,
+    "source": "https://en.wikipedia.org/wiki/Leeds_United_F.C.",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "afc-bournemouth",
+    "en": "AFC Bournemouth",
+    "ar": "بورنموث",
+    "aliases": [
+      "Bournemouth"
+    ],
+    "country": "EN",
+    "region": "EU",
+    "league": "Premier League",
+    "stadium": "Dean Court",
+    "founded": 1899,
+    "source": "https://en.wikipedia.org/wiki/AFC_Bournemouth",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "as-roma",
+    "en": "AS Roma",
+    "ar": "روما",
+    "aliases": [
+      "Roma"
+    ],
+    "country": "IT",
+    "region": "EU",
+    "league": "Serie A",
+    "stadium": "Stadio Olimpico",
+    "founded": 1927,
+    "source": "https://en.wikipedia.org/wiki/AS_Roma",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "ss-lazio",
+    "en": "SS Lazio",
+    "ar": "لاتسيو",
+    "aliases": [
+      "Lazio"
+    ],
+    "country": "IT",
+    "region": "EU",
+    "league": "Serie A",
+    "stadium": "Stadio Olimpico",
+    "founded": 1900,
+    "source": "https://en.wikipedia.org/wiki/SS_Lazio",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "acf-fiorentina",
+    "en": "ACF Fiorentina",
+    "ar": "فيورنتينا",
+    "aliases": [
+      "Fiorentina"
+    ],
+    "country": "IT",
+    "region": "EU",
+    "league": "Serie A",
+    "stadium": "Stadio Artemio Franchi",
+    "founded": 1926,
+    "source": "https://en.wikipedia.org/wiki/ACF_Fiorentina",
+    "checked": "2026-12-14",
+    "crests": [
+      {
+        "file": "acf-fiorentina.svg",
+        "era": "current",
+        "source": "https://commons.wikimedia.org/wiki/File:ACF_Fiorentina_-_logo_(Italy,_2022).svg",
+        "license": "Public domain",
+        "sha1": "a07e1b95c721dc8496a3dd52723df1912441fa65"
+      }
+    ]
+  },
+  {
+    "id": "atalanta-bc",
+    "en": "Atalanta BC",
+    "ar": "أتالانتا",
+    "aliases": [
+      "Atalanta"
+    ],
+    "country": "IT",
+    "region": "EU",
+    "league": "Serie A",
+    "stadium": "New Balance Arena",
+    "founded": 1907,
+    "source": "https://en.wikipedia.org/wiki/Atalanta_BC",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "bologna-fc-1909",
+    "en": "Bologna FC 1909",
+    "ar": "بولونيا",
+    "aliases": [
+      "Bologna"
+    ],
+    "country": "IT",
+    "region": "EU",
+    "league": "Serie A",
+    "stadium": "Stadio Renato Dall'Ara",
+    "founded": 1909,
+    "source": "https://en.wikipedia.org/wiki/Bologna_FC_1909",
+    "checked": "2026-12-14",
+    "crests": [
+      {
+        "file": "bologna-fc-1909.svg",
+        "era": "current",
+        "source": "https://commons.wikimedia.org/wiki/File:Bologna_F.C._1909_logo.svg",
+        "license": "Public domain",
+        "sha1": "c7071f5b3de2632a1f6801c0aabc0272a0202567"
+      }
+    ]
+  },
+  {
+    "id": "torino-fc",
+    "en": "Torino FC",
+    "ar": "تورينو",
+    "aliases": [
+      "Torino"
+    ],
+    "country": "IT",
+    "region": "EU",
+    "league": "Serie A",
+    "stadium": "Stadio Olimpico Grande Torino",
+    "founded": 1906,
+    "source": "https://en.wikipedia.org/wiki/Torino_FC",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "genoa-cfc",
+    "en": "Genoa CFC",
+    "ar": "جنوى",
+    "aliases": [
+      "Genoa"
+    ],
+    "country": "IT",
+    "region": "EU",
+    "league": "Serie A",
+    "stadium": "Stadio Luigi Ferraris",
+    "founded": 1893,
+    "source": "https://en.wikipedia.org/wiki/Genoa_CFC",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "udinese-calcio",
+    "en": "Udinese Calcio",
+    "ar": "أودينيزي",
+    "aliases": [
+      "Udinese"
+    ],
+    "country": "IT",
+    "region": "EU",
+    "league": "Serie A",
+    "stadium": "Bluenergy Stadium - Stadio Friuli",
+    "founded": 1896,
+    "source": "https://en.wikipedia.org/wiki/Udinese_Calcio",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "real-madrid-cf",
+    "en": "Real Madrid CF",
+    "ar": "ريال مدريد",
+    "aliases": [
+      "ريال",
+      "Real Madrid"
+    ],
+    "country": "ES",
+    "region": "EU",
+    "league": "La Liga",
+    "stadium": "Bernabéu",
+    "founded": 1902,
+    "source": "https://en.wikipedia.org/wiki/Real_Madrid_CF",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "fc-barcelona",
+    "en": "FC Barcelona",
+    "ar": "برشلونة",
+    "aliases": [
+      "برسا",
+      "Barça",
+      "Barca",
+      "Barcelona"
+    ],
+    "country": "ES",
+    "region": "EU",
+    "league": "La Liga",
+    "stadium": "Camp Nou",
+    "founded": 1899,
+    "source": "https://en.wikipedia.org/wiki/FC_Barcelona",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "atletico-madrid",
+    "en": "Atlético Madrid",
+    "ar": "أتلتيكو مدريد",
+    "aliases": [
+      "اتلتيكو مدريد"
+    ],
+    "country": "ES",
+    "region": "EU",
+    "league": "La Liga",
+    "stadium": "Estadio Riyadh Air Metropolitano",
+    "founded": 1903,
+    "source": "https://en.wikipedia.org/wiki/Atl%C3%A9tico_Madrid",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "sevilla-fc",
+    "en": "Sevilla FC",
+    "ar": "إشبيلية",
+    "aliases": [
+      "Sevilla"
+    ],
+    "country": "ES",
+    "region": "EU",
+    "league": "La Liga",
+    "stadium": "Estadio Ramón Sánchez-Pizjuán",
+    "founded": 1890,
+    "source": "https://en.wikipedia.org/wiki/Sevilla_FC",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "valencia-cf",
+    "en": "Valencia CF",
+    "ar": "فالنسيا",
+    "aliases": [
+      "Valencia"
+    ],
+    "country": "ES",
+    "region": "EU",
+    "league": "La Liga",
+    "stadium": "Mestalla",
+    "founded": 1919,
+    "source": "https://en.wikipedia.org/wiki/Valencia_CF",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "villarreal-cf",
+    "en": "Villarreal CF",
+    "ar": "فياريال",
+    "aliases": [
+      "Villarreal"
+    ],
+    "country": "ES",
+    "region": "EU",
+    "league": "La Liga",
+    "stadium": "Estadio de la Cerámica",
+    "founded": 1923,
+    "source": "https://en.wikipedia.org/wiki/Villarreal_CF",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "real-betis",
+    "en": "Real Betis",
+    "ar": "ريال بيتيس",
+    "aliases": [],
+    "country": "ES",
+    "region": "EU",
+    "league": "La Liga",
+    "stadium": "Estadio La Cartuja",
+    "founded": 1907,
+    "source": "https://en.wikipedia.org/wiki/Real_Betis",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "real-sociedad",
+    "en": "Real Sociedad",
+    "ar": "ريال سوسيداد",
+    "aliases": [],
+    "country": "ES",
+    "region": "EU",
+    "league": "La Liga",
+    "stadium": "Reale Arena",
+    "founded": 1909,
+    "source": "https://en.wikipedia.org/wiki/Real_Sociedad",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "athletic-bilbao",
+    "en": "Athletic Bilbao",
+    "ar": "أتلتيك بلباو",
+    "aliases": [],
+    "country": "ES",
+    "region": "EU",
+    "league": "La Liga",
+    "stadium": "Estadio San Mamés",
+    "founded": 1898,
+    "source": "https://en.wikipedia.org/wiki/Athletic_Bilbao",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "girona-fc",
+    "en": "Girona FC",
+    "ar": "جيرونا",
+    "aliases": [
+      "Girona"
+    ],
+    "country": "ES",
+    "region": "EU",
+    "league": "Segunda División",
+    "stadium": "Estadi Montilivi",
+    "founded": 1930,
+    "source": "https://en.wikipedia.org/wiki/Girona_FC",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "ca-osasuna",
+    "en": "CA Osasuna",
+    "ar": "أوساسونا",
+    "aliases": [
+      "Osasuna"
+    ],
+    "country": "ES",
+    "region": "EU",
+    "league": "La Liga",
+    "stadium": "Estadio El Sadar",
+    "founded": 1920,
+    "source": "https://en.wikipedia.org/wiki/CA_Osasuna",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "rc-celta-de-vigo",
+    "en": "RC Celta de Vigo",
+    "ar": "سيلتا فيغو",
+    "aliases": [
+      "Celta Vigo"
+    ],
+    "country": "ES",
+    "region": "EU",
+    "league": "La Liga",
+    "stadium": "Balaídos",
+    "founded": 1923,
+    "source": "https://en.wikipedia.org/wiki/RC_Celta_de_Vigo",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "paris-saint-germain-fc",
+    "en": "Paris Saint-Germain FC",
+    "ar": "باريس سان جيرمان",
+    "aliases": [
+      "PSG",
+      "Paris Saint-Germain"
+    ],
+    "country": "FR",
+    "region": "EU",
+    "league": "Ligue 1",
+    "stadium": "Parc des Princes",
+    "founded": 1970,
+    "source": "https://en.wikipedia.org/wiki/Paris_Saint-Germain_FC",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "olympique-lyonnais",
+    "en": "Olympique Lyonnais",
+    "ar": "أولمبيك ليون",
+    "aliases": [
+      "ليون",
+      "Lyon"
+    ],
+    "country": "FR",
+    "region": "EU",
+    "league": "Ligue 1",
+    "stadium": "Parc Olympique Lyonnais",
+    "founded": 1950,
+    "source": "https://en.wikipedia.org/wiki/Olympique_Lyonnais",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "lille-osc",
+    "en": "Lille OSC",
+    "ar": "ليل",
+    "aliases": [
+      "Lille"
+    ],
+    "country": "FR",
+    "region": "EU",
+    "league": "Ligue 1",
+    "stadium": "Stade Pierre-Mauroy",
+    "founded": 1944,
+    "source": "https://en.wikipedia.org/wiki/Lille_OSC",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "ogc-nice",
+    "en": "OGC Nice",
+    "ar": "نيس",
+    "aliases": [
+      "Nice"
+    ],
+    "country": "FR",
+    "region": "EU",
+    "league": "Ligue 1",
+    "stadium": "Allianz Riviera",
+    "founded": 1904,
+    "source": "https://en.wikipedia.org/wiki/OGC_Nice",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "stade-rennais-fc",
+    "en": "Stade Rennais FC",
+    "ar": "رين",
+    "aliases": [
+      "Rennes",
+      "Stade Rennais"
+    ],
+    "country": "FR",
+    "region": "EU",
+    "league": "Ligue 1",
+    "stadium": "Roazhon Park",
+    "founded": 1901,
+    "source": "https://en.wikipedia.org/wiki/Stade_Rennais_FC",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "rc-lens",
+    "en": "RC Lens",
+    "ar": "لانس",
+    "aliases": [
+      "Lens"
+    ],
+    "country": "FR",
+    "region": "EU",
+    "league": "Ligue 1",
+    "stadium": "Stade Bollaert-Delelis",
+    "founded": 1906,
+    "source": "https://en.wikipedia.org/wiki/RC_Lens",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "sl-benfica",
+    "en": "SL Benfica",
+    "ar": "بنفيكا",
+    "aliases": [
+      "Benfica"
+    ],
+    "country": "PT",
+    "region": "EU",
+    "league": "Primeira Liga",
+    "stadium": "Estádio da Luz",
+    "founded": 1904,
+    "source": "https://en.wikipedia.org/wiki/SL_Benfica",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "fc-porto",
+    "en": "FC Porto",
+    "ar": "بورتو",
+    "aliases": [
+      "Porto"
+    ],
+    "country": "PT",
+    "region": "EU",
+    "league": "Primeira Liga",
+    "stadium": "Estádio do Dragão",
+    "founded": 1893,
+    "source": "https://en.wikipedia.org/wiki/FC_Porto",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "sporting-cp",
+    "en": "Sporting CP",
+    "ar": "سبورتينغ لشبونة",
+    "aliases": [
+      "Sporting Lisbon"
+    ],
+    "country": "PT",
+    "region": "EU",
+    "league": "Primeira Liga",
+    "stadium": "Estádio José Alvalade",
+    "founded": 1906,
+    "source": "https://en.wikipedia.org/wiki/Sporting_CP",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "afc-ajax",
+    "en": "AFC Ajax",
+    "ar": "أياكس",
+    "aliases": [
+      "Ajax",
+      "أياكس أمستردام"
+    ],
+    "country": "NL",
+    "region": "EU",
+    "league": "Eredivisie",
+    "stadium": "Johan Cruyff Arena",
+    "founded": 1900,
+    "source": "https://en.wikipedia.org/wiki/AFC_Ajax",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "psv-eindhoven",
+    "en": "PSV Eindhoven",
+    "ar": "آيندهوفن",
+    "aliases": [
+      "PSV"
+    ],
+    "country": "NL",
+    "region": "EU",
+    "league": "Eredivisie",
+    "stadium": "Philips Stadion",
+    "founded": 1913,
+    "source": "https://en.wikipedia.org/wiki/PSV_Eindhoven",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "fenerbahce",
+    "en": "Fenerbahçe",
+    "ar": "فنربخشة",
+    "aliases": [
+      "Fenerbahçe",
+      "Fenerbahçe S.K. (football)"
+    ],
+    "country": "TR",
+    "region": "EU",
+    "league": "Süper Lig",
+    "stadium": "Şükrü Saracoğlu Stadium",
+    "founded": 1907,
+    "source": "https://en.wikipedia.org/wiki/Fenerbah%C3%A7e_S.K._(football)",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "celtic",
+    "en": "Celtic",
+    "ar": "سلتيك",
+    "aliases": [
+      "Celtic F.C."
+    ],
+    "country": "SC",
+    "region": "EU",
+    "league": "Scottish Premiership",
+    "stadium": "Celtic Park",
+    "founded": 1887,
+    "source": "https://en.wikipedia.org/wiki/Celtic_F.C.",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "rangers",
+    "en": "Rangers",
+    "ar": "رينجرز",
+    "aliases": [
+      "Rangers F.C."
+    ],
+    "country": "SC",
+    "region": "EU",
+    "league": "Scottish Premiership",
+    "stadium": "Ibrox Stadium",
+    "founded": 1872,
+    "source": "https://en.wikipedia.org/wiki/Rangers_F.C.",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "al-ittihad-club",
+    "en": "Al-Ittihad Club",
+    "ar": "الاتحاد السعودي",
+    "aliases": [
+      "الاتحاد",
+      "Al Ittihad",
+      "Al-Ittihad Club (Jeddah)",
+      "Al-Ittihad"
+    ],
+    "country": "SA",
+    "region": "GCC",
+    "league": "Saudi Pro League",
+    "stadium": "King Abdullah Sports City Stadium",
+    "founded": 1927,
+    "source": "https://en.wikipedia.org/wiki/Al-Ittihad_Club_(Jeddah)",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "al-ahli-saudi-fc",
+    "en": "Al-Ahli Saudi FC",
+    "ar": "الأهلي السعودي",
+    "aliases": [
+      "الأهلي",
+      "Al Ahli",
+      "Al-Ahli Saudi"
+    ],
+    "country": "SA",
+    "region": "GCC",
+    "league": "Saudi Pro League",
+    "stadium": "King Abdullah Sports City",
+    "founded": 1937,
+    "source": "https://en.wikipedia.org/wiki/Al-Ahli_Saudi_FC",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "al-shabab-fc",
+    "en": "Al-Shabab FC",
+    "ar": "الشباب السعودي",
+    "aliases": [
+      "الشباب",
+      "Al Shabab",
+      "Al-Shabab FC (Riyadh)",
+      "Al-Shabab"
+    ],
+    "country": "SA",
+    "region": "GCC",
+    "league": "Saudi Pro League",
+    "stadium": "Al-Shabab Club Stadium",
+    "founded": 1947,
+    "source": "https://en.wikipedia.org/wiki/Al-Shabab_FC_(Riyadh)",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "al-ain-fc",
+    "en": "Al Ain FC",
+    "ar": "العين",
+    "aliases": [
+      "Al Ain"
+    ],
+    "country": "AE",
+    "region": "GCC",
+    "league": "UAE Pro League",
+    "stadium": "Hazza bin Zayed Stadium",
+    "founded": 1968,
+    "source": "https://en.wikipedia.org/wiki/Al_Ain_FC",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "shabab-al-ahli-club",
+    "en": "Shabab Al Ahli Club",
+    "ar": "شباب الأهلي",
+    "aliases": [
+      "Shabab Al Ahli"
+    ],
+    "country": "AE",
+    "region": "GCC",
+    "league": "UAE Pro League",
+    "stadium": "Rashid Stadium",
+    "founded": 2017,
+    "source": "https://en.wikipedia.org/wiki/Shabab_Al_Ahli_Club",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "al-wasl",
+    "en": "Al Wasl",
+    "ar": "الوصل",
+    "aliases": [
+      "Al Wasl F.C."
+    ],
+    "country": "AE",
+    "region": "GCC",
+    "league": "UAE Pro League",
+    "stadium": "Zabeel Stadium",
+    "founded": 1960,
+    "source": "https://en.wikipedia.org/wiki/Al_Wasl_F.C.",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "al-jazira-club",
+    "en": "Al Jazira Club",
+    "ar": "الجزيرة",
+    "aliases": [
+      "Al Jazira"
+    ],
+    "country": "AE",
+    "region": "GCC",
+    "league": "UAE Pro League",
+    "stadium": "Mohammed bin Zayed Stadium",
+    "founded": 1974,
+    "source": "https://en.wikipedia.org/wiki/Al_Jazira_Club",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "al-sadd-sc",
+    "en": "Al Sadd SC",
+    "ar": "السد",
+    "aliases": [
+      "Al Sadd"
+    ],
+    "country": "QA",
+    "region": "GCC",
+    "league": "Qatar Stars League",
+    "stadium": "Jassim bin Hamad Stadium",
+    "founded": 1969,
+    "source": "https://en.wikipedia.org/wiki/Al_Sadd_SC",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "al-duhail-sc",
+    "en": "Al-Duhail SC",
+    "ar": "الدحيل",
+    "aliases": [
+      "Al Duhail",
+      "Al-Duhail"
+    ],
+    "country": "QA",
+    "region": "GCC",
+    "league": "Qatar Stars League",
+    "stadium": "Abdullah bin Khalifa Stadium",
+    "founded": 2009,
+    "source": "https://en.wikipedia.org/wiki/Al-Duhail_SC",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "al-rayyan-sc",
+    "en": "Al-Rayyan SC",
+    "ar": "الريان",
+    "aliases": [
+      "Al Rayyan",
+      "Al-Rayyan"
+    ],
+    "country": "QA",
+    "region": "GCC",
+    "league": "Qatar Stars League",
+    "stadium": "Ahmad bin Ali Stadium",
+    "founded": 1967,
+    "source": "https://en.wikipedia.org/wiki/Al-Rayyan_SC",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "kuwait-sc",
+    "en": "Kuwait SC",
+    "ar": "الكويت",
+    "aliases": [
+      "Kuwait"
+    ],
+    "country": "KW",
+    "region": "GCC",
+    "league": "Kuwait Premier League",
+    "stadium": "Al Kuwait Sports Club Stadium",
+    "founded": 1960,
+    "source": "https://en.wikipedia.org/wiki/Kuwait_SC",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "qadsia-sc",
+    "en": "Qadsia SC",
+    "ar": "القادسية",
+    "aliases": [
+      "Qadsia"
+    ],
+    "country": "KW",
+    "region": "GCC",
+    "league": "Kuwait Premier League",
+    "stadium": "Mohammed Al-Hamad Stadium",
+    "founded": 1960,
+    "source": "https://en.wikipedia.org/wiki/Qadsia_SC",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "al-arabi-sc",
+    "en": "Al-Arabi SC",
+    "ar": "العربي الكويتي",
+    "aliases": [
+      "العربي",
+      "Al Arabi",
+      "Al-Arabi SC (Kuwait)",
+      "Al-Arabi"
+    ],
+    "country": "KW",
+    "region": "GCC",
+    "league": "Kuwait Premier League",
+    "stadium": "Sabah Al Salem Stadium",
+    "founded": 1960,
+    "source": "https://en.wikipedia.org/wiki/Al-Arabi_SC_(Kuwait)",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "dhofar-club",
+    "en": "Dhofar Club",
+    "ar": "ظفار",
+    "aliases": [
+      "Dhofar"
+    ],
+    "country": "OM",
+    "region": "GCC",
+    "league": "Oman Professional League",
+    "stadium": "Al-Saada Stadium",
+    "founded": 1972,
+    "source": "https://en.wikipedia.org/wiki/Dhofar_Club",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "al-seeb-club",
+    "en": "Al-Seeb Club",
+    "ar": "السيب",
+    "aliases": [
+      "Al Seeb",
+      "Al-Seeb"
+    ],
+    "country": "OM",
+    "region": "GCC",
+    "league": "Oman Professional League",
+    "stadium": "Al-Seeb Stadium",
+    "founded": 1972,
+    "source": "https://en.wikipedia.org/wiki/Al-Seeb_Club",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "al-nahda-club",
+    "en": "Al-Nahda Club",
+    "ar": "النهضة",
+    "aliases": [
+      "Al Nahda",
+      "Al-Nahda Club (Oman)",
+      "Al-Nahda"
+    ],
+    "country": "OM",
+    "region": "GCC",
+    "league": "Oman Professional League",
+    "stadium": "Al-Buraimi Sports Complex",
+    "founded": 2003,
+    "source": "https://en.wikipedia.org/wiki/Al-Nahda_Club_(Oman)",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "al-muharraq-sc",
+    "en": "Al-Muharraq SC",
+    "ar": "المحرق",
+    "aliases": [
+      "Al Muharraq",
+      "Al-Muharraq"
+    ],
+    "country": "BH",
+    "region": "GCC",
+    "league": "Bahraini Premier League",
+    "stadium": "Al Muharraq Stadium",
+    "founded": 1928,
+    "source": "https://en.wikipedia.org/wiki/Al-Muharraq_SC",
+    "checked": "2026-12-14",
+    "crests": []
+  },
+  {
+    "id": "riffa-sc",
+    "en": "Riffa SC",
+    "ar": "الرفاع",
+    "aliases": [
+      "Riffa"
+    ],
+    "country": "BH",
+    "region": "GCC",
+    "league": "Bahraini Premier League",
+    "stadium": "Bahrain National Stadium",
+    "founded": 1953,
+    "source": "https://en.wikipedia.org/wiki/Riffa_SC",
+    "checked": "2026-12-14",
+    "crests": []
+  }
+]

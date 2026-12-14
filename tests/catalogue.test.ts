@@ -1,0 +1,39 @@
+import {expect,it} from 'vitest'
+import {readFileSync,readdirSync} from 'node:fs'
+import {createHash} from 'node:crypto'
+import {catalogue,validate} from '../src/content/catalogue'
+import {names,normalize,items,question} from '../src/learning/engine'
+import {rules} from '../src/rules'
+it('checks the regional split, non-ambiguous aliases and every shipped file',()=>{
+ expect(catalogue.filter(c=>c.region==='EU')).toHaveLength(80)
+ expect(catalogue.filter(c=>c.region==='GCC')).toHaveLength(20)
+ expect(new Set(catalogue.map(c=>c.id)).size).toBe(100)
+ const ids=new Map<string,string>()
+ const files=[]
+ for(const club of catalogue){
+ expect(['BH','KW','OM','QA','SA','AE'].includes(club.country)).toBe(club.region==='GCC')
+ for(const s of names(club)){
+ const token=normalize(s)
+ if(ids.has(token))expect(ids.get(token),token).toBe(club.id)
+ ids.set(token,club.id)
+ }
+ for(const c of club.crests){
+ const svg=readFileSync('public/crests/'+c.file)
+ expect(createHash('sha1').update(svg).digest('hex')).toBe(c.sha1)
+ expect(svg.toString()).not.toMatch(/<script|<foreignObject|\son\w+=|(?:href|src)="(?!#)|@import|url\((?!#)/i)
+ expect(c.source).toMatch(/^https:\/\/commons.wikimedia.org\/wiki\/File:/)
+ files.push(c.file)
+ }
+ }
+ expect(files.sort()).toEqual(readdirSync('public/crests').filter(f=>!f.startsWith('.')).sort())
+})
+it('rejects remote substitutions and supplies 20 distinct placement prompts',()=>{
+ expect(()=>validate({...catalogue[0],crests:[{file:'https://unreviewed'}]})).toThrow()
+ const pool=items(catalogue,new Map())
+ expect(pool.length).toBeGreaterThanOrEqual(rules.placementSize)
+ for(const item of pool){
+ const q=question(item,'reverse',pool)
+ expect(new Set(q.options.map(o=>o.key)).size).toBe(4)
+ expect(q.options).toContain(item)
+ }
+})

@@ -18,3 +18,7 @@ Implemented RLS for profiles, approved content, private event logs, notification
 ## Learning
 
 Question components and the FSRS reducer pass six tests and a production build. Mastery requires successful unassisted typing and reverse selection on distinct scheduled days at 30+ days stability. Fact cards have independent schedules. Next integrate storage and the reviewed catalogue.
+
+## Identity and catalogue
+
+PKCE OAuth and email links are wired when configured. Guest import and lost acknowledgements passed simulated IndexedDB tests. Catalogue review covers 100 referenced fact records. The offline bundle has 27 current and two historical artwork files. Additional rights evidence is needed for 73 current crests. Nine tests and build passed.
