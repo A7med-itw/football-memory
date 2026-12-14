@@ -1,0 +1,5 @@
+project_id = "football-memory"
+
+[functions.push]
+# The database webhook authenticates with a separate shared secret.
+verify_jwt = false

@@ -1,4 +1,5 @@
-import {useState} from 'react'
+import {supported,subscribed,enablePush,disablePush} from '../network/push'
+import {useEffect,useState} from 'react'
 import {useTranslation} from 'react-i18next'
 import type {User} from '@supabase/supabase-js'
 import {useLiveQuery} from 'dexie-react-hooks'
@@ -11,6 +12,8 @@ export function Account({user}:{user:User|null}){
  const [email,setEmail]=useState('')
  const [status,setStatus]=useState('')
  const guest=useLiveQuery(()=>db.events.where('owner').equals('guest').count())
+ const [push,setPush]=useState(false)
+ useEffect(()=>{if(user&&supported())subscribed().then(setPush).catch(()=>setPush(false))},[user])
  const [busy,setBusy]=useState(false)
  async function act(task:()=>Promise<unknown>,message=''){
  setBusy(true)
@@ -24,7 +27,8 @@ export function Account({user}:{user:User|null}){
  return <section className="panel stack">
  <h2>{user?user.email:ar?'تسجيل الدخول':'Sign in'}</h2>
  {user?<>{!!guest&&<button className="primary" disabled={busy} onClick={()=>act(()=>migrate(user.id),ar?'نُقل التقدّم':'Progress transferred')}>{ar?'نقل مراجعات الضيف لهذا الحساب':'Move guest reviews to this account'} ({guest})</button>}
- <button className="secondary" onClick={()=>act(()=>api!.auth.signOut({scope:'local'}))}>{ar?'تسجيل الخروج':'Sign out'}</button></>:<>
+ {supported()&&<button disabled={busy} className="secondary" onClick={()=>act(async()=>{if(push)await disablePush();else await enablePush();setPush(!push)})}>{push?ar?'إيقاف إشعارات الجهاز':'Disable push':ar?'تفعيل إشعارات الجهاز':'Enable push'}</button>}
+ <button className="secondary" onClick={()=>act(async()=>{if(push)await disablePush().catch(()=>{});return api!.auth.signOut({scope:'local'})})}>{ar?'تسجيل الخروج':'Sign out'}</button></>:<>
  <button className="secondary" disabled={busy} onClick={()=>act(()=>api!.auth.signInWithOAuth({provider:'google',options:{redirectTo:home()}}))}>{ar?'المتابعة عبر Google':'Continue with Google'}</button>
  <form className="stack" onSubmit={e=>{e.preventDefault();void act(()=>api!.auth.signInWithOtp({email,options:{emailRedirectTo:home()}}),ar?'افتح رابط الدخول في هذا المتصفح':'Open the sign-in link in this browser')}}>
  <input type="email" autoComplete="email" required value={email} dir="ltr" placeholder="Email" aria-label="Email" onChange={e=>setEmail(e.target.value)}/>

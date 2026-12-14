@@ -30,3 +30,7 @@ Guest study, placement prioritization, timed solo practice, library, mistake his
 ## Competition
 
 Added invitation links, friend codes, pending requests, leaderboards, room lifecycle, five game modes and Realtime subscriptions. Online rounds use verified foundation years. Ten tests including isolated PostgreSQL grading and membership checks passed. The hosted multi-client path still requires configured accounts.
+
+## Offline testing
+
+Workbox guest study passed reload while offline on desktop and mobile. Added the Ajax crest after confirming its reinstatement. 28 current and two historical files now ship. The 12 Vitest tests, six Playwright scenarios, Deno check, static size budget and production dependency audit passed. Push delivery needs a project webhook and VAPID credentials.
