@@ -22,3 +22,7 @@ Question components and the FSRS reducer pass six tests and a production build. 
 ## Identity and catalogue
 
 PKCE OAuth and email links are wired when configured. Guest import and lost acknowledgements passed simulated IndexedDB tests. Catalogue review covers 100 referenced fact records. The offline bundle has 27 current and two historical artwork files. Additional rights evidence is needed for 73 current crests. Nine tests and build passed.
+
+## Practice integration
+
+Guest study, placement prioritization, timed solo practice, library, mistake history, XP, levels, streaks and achievement views are connected. Four production-preview Playwright scenarios passed across desktop and 375px mobile. Local practice needs no credentials.

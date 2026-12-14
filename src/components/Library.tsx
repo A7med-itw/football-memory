@@ -1,0 +1,45 @@
+import {useState} from 'react'
+import {useTranslation} from 'react-i18next'
+import {LockKeyhole,Search,ShieldCheck,Trophy} from 'lucide-react'
+import {country,imagePath,isFact,label,type Lang} from '../model'
+import {mastered,names,normalize,report} from '../learning/engine'
+import type {StudyProps} from './Training'
+export function Library({clubs,cards}:StudyProps){
+ const {t,i18n}=useTranslation()
+ const lang=i18n.language as Lang
+ const [query,search]=useState('')
+ const [region,filter]=useState('all')
+ const results=clubs.filter(c=>(region==='all'||(region==='crestOnly'?c.crests.length:c.region===region))&&names(c).some(n=>normalize(n).includes(normalize(query))))
+ return <div className="stack">
+ <div className="toolbar"><label><Search size={19}/><input type="search" aria-label={t('search')} value={query} placeholder={t('search')} onChange={e=>search(e.target.value)}/></label>
+ <div className="segmented">{['all','EU','GCC','crestOnly'].map(r=><button key={r} aria-pressed={r===region} onClick={()=>filter(r)}>{t(r)}</button>)}</div>
+ <strong>{results.length}</strong></div>
+ {!results.length&&<p>{t('noMatch')}</p>}
+ <div className="library">{results.map(c=><details key={c.id} className="panel">
+ <summary><span className="crest">{c.crests.length?<img alt="" src={imagePath(c.crests[0])}/>:<strong>{c.country}</strong>}</span>
+ <div className="grow"><h3>{c[lang]}</h3><small>{country(c.country,lang)} · <bdi>{c.league}</bdi></small></div>{mastered(cards.get(c.id))&&<ShieldCheck color="var(--green)"/>}</summary>
+ <div className="stack split">
+ <bdi>{c[lang==='ar'?'en':'ar']}</bdi>
+ <p><bdi>{c.founded}</bdi> · <bdi>{c.stadium}</bdi></p>
+ <a href={c.source} target="_blank" rel="noreferrer">{t('source')} · {c.checked}</a>
+ {c.crests.map((x,i)=>i&&!mastered(cards.get(c.id))?<small key={x.era}><LockKeyhole size={16} className="inline"/> {x.era} · {t('lock')}</small>:<a href={x.source} target="_blank" rel="noreferrer" key={x.era}>{i>0&&<img alt={x.era} src={imagePath(x)} width="60"/>}{t('rights')} · {x.license} {i>0&&x.era}</a>)}
+ </div></details>)}</div></div>
+}
+export function Stats({clubs,cards,events,now}:StudyProps){
+ const {t,i18n}=useTranslation()
+ const lang=i18n.language as Lang
+ const stats=report(events,now)
+ const masteredCount=Array.from(cards).filter(([k,c])=>!k.includes(':')&&mastered(c)).length
+ const mistakes=events.filter(e=>!e.correct).slice(-15).reverse()
+ return <div className="stack">
+ <div className="metrics">{Object.entries({reviews:events.length,accuracy:stats.accuracy+'%',mastered:masteredCount,streak:stats.streak,xp:stats.points,level:stats.level}).map(([k,v])=><div key={k}><bdi>{v}</bdi><small>{t(k)}</small></div>)}</div>
+ <div className="panel stack"><h2>{t('achievements')}</h2><div className="awards">{Object.entries({rookie:stats.correct>0,ten:stats.correct>=10,week:stats.streak>=7,expert:masteredCount>0}).map(([k,v])=><span key={k} className={v?'earned':''}><Trophy/>{t(k)}</span>)}</div></div>
+ <div className="panel stack"><h2>{t('mistakes')}</h2>
+ {!mistakes.length&&<p className="muted">{t('noMistakes')}</p>}
+ {mistakes.map(e=>{
+ const c=clubs.find(x=>x.id===e.target.split(/[:@]/)[0])
+ if(!c)return null
+ const other=clubs.find(x=>x.id===e.mistake)
+ return <div className="row split flex-wrap" key={e.id}><span>{c.crests[0]&&<img width="36" alt="" src={imagePath(c.crests.find(x=>e.target.endsWith('@'+x.era))??c.crests[0])}/>}{c[lang]} {isFact(e.mode)&&<bdi>· {label({club:c,key:c.id},e.mode,lang)}</bdi>}</span><small>{t('yourAnswer')} · <bdi>{other?label({club:other,key:other.id},e.mode,lang):e.mistake??t('skip')}</bdi></small></div>})}
+ </div></div>
+}
