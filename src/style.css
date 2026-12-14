@@ -1,1 +1,61 @@
 @import "tailwindcss";
+@import "@fontsource-variable/rubik";
+@import "@fontsource-variable/noto-sans-arabic";
+:root{color-scheme:dark;--bg:#0e1728;--panel:#17243a;--edge:#2b3c56;--muted:#a3b5ce;--green:#51e394;--gold:#ffbd45;--blue:#70c9ff;--red:#ff8e9a;font-family:'Rubik Variable','Noto Sans Arabic Variable',sans-serif;background:var(--bg);color:#f5f8ff;font-weight:500}
+body{margin:0;min-width:300px}
+button,a,input,select,textarea{outline-offset:4px}
+button,a{cursor:pointer;transition:background-color .16s,color .16s,transform .16s}
+button{display:inline-flex;gap:8px;align-items:center;justify-content:center;line-height:1.55;font-weight:650}
+button:disabled{cursor:default}
+button:focus-visible,a:focus-visible{outline:3px solid var(--blue)}
+button:active:not(:disabled){transform:translateY(2px)}
+svg{flex-shrink:0}
+[dir=rtl] .flip{transform:scaleX(-1)}
+input,select,textarea{min-width:0;padding:11px 14px;border-radius:12px;border:1px solid #415471;background:#0f1a2d}
+h1,h2,h3{font-weight:760;line-height:1.55}
+h1{font-size:1.65rem} h2{font-size:1.4rem} h3{font-size:1.08rem}
+small,.muted,.skip{color:var(--muted)}
+.primary,.secondary,.hint{font-size:.94rem;border-radius:12px;padding:10px 17px;white-space:nowrap}
+.primary{color:#073725;background:var(--green);box-shadow:0 3px #289966}
+.primary:disabled{opacity:.55}
+.secondary,.hint{border:1px solid var(--edge);background:#1e304b}
+.primary:hover:not(:disabled){background:#77edaa}
+.secondary:hover:not(:disabled){background:#28405e}
+.panel{background:var(--panel);border:1px solid var(--edge);border-radius:22px;padding:22px;min-width:0}
+.prompt-title{margin:17px 0;min-height:40px}
+.hint{color:var(--gold);padding:7px 14px;background:#322f2b;border-color:#665033}
+.hint:disabled{opacity:.65}
+.stadium{isolation:isolate;position:relative;overflow:hidden;border-radius:18px;border:1px solid #325579}
+.ground{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.on-field{display:flex;align-items:center;justify-content:center;height:clamp(200px,30vh,294px);padding:10px;text-align:center}
+.crest{display:inline-grid;place-items:center;width:48px;height:48px;flex:none}
+.crest img{width:100%;height:100%;object-fit:contain;min-height:0}
+.on-field .crest{height:72%;width:auto;aspect-ratio:1;filter:drop-shadow(0 8px 5px #06172f80) drop-shadow(0 0 12px #ffffff60);animation:enter .27s ease-out}
+.crest:has(img[src*="juventus"]){background:white;border-radius:12%;padding:4%}
+.mask1 img{clip-path:inset(14% 0 10%)}
+.mask2 img{clip-path:polygon(0 16%,100% 16%,100% 40%,0 40%,0 59%,100% 59%,100% 83%,0 83%)}
+.era{position:absolute;bottom:8px;background:#101828;color:white;padding:3px 8px;border-radius:6px}
+.club-name{font-size:clamp(1.5rem,4vw,2.5rem);font-weight:850;text-shadow:0 4px 9px #102037}
+.answers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:20px}
+.answer{position:relative;background:#20324f;border:1.5px solid #3c5170;border-radius:14px;box-shadow:0 4px #0b1629;padding:10px 43px;min-height:62px;font-size:1.04rem;overflow-wrap:anywhere}
+.answer:not(:disabled):hover{background:#284366;border-color:var(--blue);transform:translateY(-2px)}
+kbd{position:absolute;inset-inline-start:13px;border-radius:7px;border:1px solid #455a79;color:#b4c9e4;font:600 14px 'Rubik Variable';width:25px;height:25px;display:grid;place-items:center}
+kbd svg{width:17px}
+.right{color:var(--green);background:#153e39;border-color:#32ba77}
+.wrong{color:var(--red);background:#412536;border-color:#d46272}
+.clues,.feedback{display:flex;align-items:center;gap:12px;margin-top:16px;justify-content:space-between;flex-wrap:wrap}
+.clues{justify-content:center;color:var(--gold)}
+.feedback{border-radius:14px;padding:13px 15px}
+.feedback div{flex:1;min-width:150px}
+.feedback p{font-size:.84rem;color:#e1ebf5;line-height:1.8}
+.feedback p bdi+bdi:before{content:' · ';color:var(--muted)}
+.skip{display:flex;margin:19px auto 0;font-size:.92rem;border-bottom:1px dashed #69809d}
+.write-line{display:flex;gap:12px;margin-top:18px}.write-line input{flex:1}
+@keyframes enter{from{transform:scale(.88);opacity:.45}}
+@media(max-width:600px){
+ .panel{padding:14px;border-radius:17px}h1{font-size:1.38rem}h2{font-size:1.1rem}
+ .on-field{height:200px}.answer{padding:10px 6px;font-size:.92rem;min-height:60px}
+ .answers{gap:10px;margin-top:15px}kbd{display:none}.hint{font-size:.84rem;padding:6px 9px}
+ .prompt-title{margin:12px 0}.write-line input{font-size:16px;padding:8px}.write-line button{padding:9px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
