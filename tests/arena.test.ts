@@ -1,0 +1,40 @@
+import {expect,it} from 'vitest'
+import {database,uid} from './postgres'
+import clubs from '../src/content/clubs.json'
+it('locks membership, clocks, private keys, rankings and one server score per round',async()=>{
+ const {db,login}=await database()
+ const scalar=async<T=string>(sql:string)=>(await db.query<{v:T}>('select (select '+sql+') as v')).rows[0].v
+ try{
+ for(const c of clubs.slice(0,20))await db.query('insert into clubs(id,data,published) values ($1,$2,true)',[c.id,JSON.stringify(c)])
+ for(let i=1;i<=5;i++)await db.query('insert into profiles(id,username) values($1,$2)',[uid(i),'user'+i])
+ await login(1)
+ await scalar("connect_friend('user2')")
+ await expect(scalar("create_room('async',null,'user2')")).rejects.toThrow()
+ await login(2)
+ await scalar("connect_friend('user1')")
+ const asyncId=await scalar("create_room('async',null,'user1')")
+ expect(await scalar<boolean>("expires-created_at=interval '48 hours' from rooms where id='"+asyncId+"'")).toBe(true)
+ await login(3)
+ await expect(scalar("join_room('"+asyncId+"')")).rejects.toThrow()
+ const rid=await scalar("create_room('private')")
+ await expect(db.query('select * from private.rounds')).rejects.toThrow()
+ for(const i of [1,2,4]){await login(i);await scalar("join_room('"+rid+"')")}
+ await login(5)
+ await expect(scalar("join_room('"+rid+"')")).rejects.toThrow()
+ await expect(scalar("room_state('"+rid+"')")).rejects.toThrow()
+ await login(3)
+ await scalar("start_room('"+rid+"')")
+ await expect(db.query('update players set score=9999')).rejects.toThrow()
+ await db.exec('reset role')
+ const key=await scalar("answer from private.rounds where room='"+rid+"' and n=1")
+ await login(1)
+ const answer="answer_round('"+rid+"',1,'"+key+"')"
+ await expect(scalar("answer_round('"+rid+"',1,'invalid')")).rejects.toThrow()
+ expect(await scalar(answer)).toBe(10)
+ await expect(scalar(answer)).rejects.toThrow()
+ expect(await scalar("points::int from rankings(true) where username='user1'")).toBe(10)
+ await db.exec("reset role;update rooms set expires=now()-interval '1 second'")
+ await login(2)
+ await expect(scalar(answer)).rejects.toThrow()
+ }finally{await db.close()}
+})
