@@ -12,7 +12,7 @@ Choose a name, type it, or match a name to a crest. Keys 1–4 select answers. P
 
 FSRS targets 90% recall. Under New today, select Adjust crest counts. New crests default to 15 per day. Set this to 0 for reviews only. Set due reviews per round to any number from 1 to 999, or 0 to continue through all due reviews. Starting another round preserves scheduled dates. Preferences are local to this account and device.
 
-Use the Clubs filters for a country or clubs with crests. Open a facts-only club to add a PNG, JPEG or WebP image you have permission to use. Device images stay in the local profile. Reviews can sync, but images are excluded from transfers, exports and cloud sync.
+Use the Clubs filters to browse the catalogue by region or country. Open a club to see its sources. The game uses only reviewed, bundled artwork.
 
 Mastery requires 30 days of stability plus unhinted typed and reverse recall on separate scheduled days. Practice in both modes to unlock history. An incorrect response resets independent evidence. Clearing site storage removes unsynced work.
 

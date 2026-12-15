@@ -1,12 +1,10 @@
 import Dexie, { type EntityTable } from 'dexie'
 import type { Review, Club } from '../model'
 export type Stored = Review & { owner: string; pending: number }
-export type DeviceImage = { owner: string; club: string; png: string }
 type Cursor = { owner: string; seq: number }
 class MemoryDB extends Dexie {
   events!: EntityTable<Stored, 'id'>
   cursors!: EntityTable<Cursor, 'owner'>
-  images!: EntityTable<DeviceImage, 'club'>
   content!: EntityTable<Club, 'id'>
   constructor() {
     super('football-memory')
@@ -15,6 +13,7 @@ class MemoryDB extends Dexie {
       cursors: 'owner',
       content: 'id',
     })
+    // Keep the legacy store intact on upgrade. No app feature reads or writes it.
     this.version(2).stores({ images: '[owner+club],owner' })
   }
 }

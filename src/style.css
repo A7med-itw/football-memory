@@ -850,16 +850,6 @@ dialog.preferences {
   color: var(--muted);
   border: 1px dashed #49607e;
 }
-.library .add-image {
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-}
-.add-image:focus-within {
-  outline: 2px solid var(--blue);
-}
 .library details {
   content-visibility: auto;
   contain-intrinsic-size: auto 100px;

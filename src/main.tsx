@@ -1,4 +1,3 @@
-import { withDeviceImages } from './storage/artwork'
 import { authReturn } from './network/providers'
 import { lazy, Suspense, useEffect, useMemo, useState } from 'react'
 import { createRoot } from 'react-dom/client'
@@ -59,9 +58,7 @@ function Workspace({ user }: { user: User | null }) {
   })
   const events = useLiveQuery(() => historyFor(owner), [owner])
   const overrides = useLiveQuery(() => db.content.toArray())
-  const images = useLiveQuery(() => db.images.where('owner').equals(owner).toArray(), [owner])
-  const published = useMemo(() => mergeContent(overrides ?? []), [overrides])
-  const clubs = useMemo(() => withDeviceImages(published, images ?? []), [published, images])
+  const clubs = useMemo(() => mergeContent(overrides ?? []), [overrides])
   const cards = useMemo(() => replay(events ?? []), [events])
   const { state, retry } = useSync(owner, events?.filter((e) => e.pending).length ?? 0)
   const [now, tick] = useState(Date.now)
@@ -69,7 +66,7 @@ function Workspace({ user }: { user: User | null }) {
     const id = setInterval(() => tick(Date.now()), 10000)
     return () => clearInterval(id)
   }, [])
-  if (!events || !overrides || !images) return <div className="centered">{t('loading')}</div>
+  if (!events || !overrides) return <div className="centered">{t('loading')}</div>
   const context = { events, cards, clubs, now }
   const stats = report(events, now)
   const tabs = [
@@ -144,7 +141,7 @@ function Workspace({ user }: { user: User | null }) {
         <div hidden={page !== 'practice'}>
           {page === 'practice' && <Training {...context} owner={owner} />}
         </div>
-        {page === 'clubs' && <Library owner={owner} {...context} />}
+        {page === 'clubs' && <Library {...context} />}
         {page === 'stats' && <Stats {...context} />}
         {user?.app_metadata.role === 'admin' && page === 'account' && (
           <button className="secondary mb-4" onClick={() => go('admin')}>
@@ -153,7 +150,7 @@ function Workspace({ user }: { user: User | null }) {
         )}
         {page === 'admin' && user?.app_metadata.role === 'admin' && (
           <Suspense fallback={t('loading')}>
-            <Admin clubs={published} />
+            <Admin clubs={clubs} />
           </Suspense>
         )}
         {(page === 'arena' || page === 'friends') && user && (

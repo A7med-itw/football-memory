@@ -1,7 +1,6 @@
 import { expect, test } from '@playwright/test'
-test('filters the six Gulf countries, renders every published crest and practices with a private image offline', async ({
+test('filters the six Gulf countries, renders every published crest without image upload controls', async ({
   page,
-  context,
 }, info) => {
   await page.goto('./')
   await page.getByRole('button', { name: 'EN', exact: true }).click()
@@ -33,26 +32,5 @@ test('filters the six Gulf countries, renders every published crest and practice
   await page.getByRole('searchbox').fill('السيب')
   await page.locator('.library summary').click()
   await expect(page.locator('details')).toContainText('Facts only')
-  const upload = page.locator('input[type=file]')
-  await upload.setInputFiles({
-    name: 'invalid.png',
-    mimeType: 'image/png',
-    buffer: Buffer.from('<svg/>'),
-  })
-  await expect(page.getByRole('alert')).toBeVisible()
-  await upload.setInputFiles('public/icon-192.png')
-  await expect(page.locator('details')).toContainText('Device image')
-  await context.setOffline(true)
-  await page.reload()
-  await expect(page.locator('.on-field img')).toHaveAttribute('src', /^data:image\/png;base64,/)
-  await page.getByRole('button', { name: 'Type', exact: true }).click()
-  await page.getByRole('textbox').fill('السيب')
-  await page.getByRole('textbox').press('Enter')
-  await expect(page.getByRole('status')).toContainText('Correct!')
-  await page.getByRole('button', { name: 'Clubs', exact: true }).click()
-  await page.getByRole('searchbox').fill('السيب')
-  await page.locator('.library summary').click()
-  await page.getByText('Remove image').click()
-  await page.getByText('Confirm removal').click()
-  await expect(page.locator('details')).toContainText('Facts only')
+  await expect(page.locator('input[type=file]')).toHaveCount(0)
 })

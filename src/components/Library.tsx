@@ -1,4 +1,3 @@
-import { LocalImage } from './LocalImage'
 import { ImageOff } from 'lucide-react'
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -6,14 +5,13 @@ import { LockKeyhole, Search, ShieldCheck, Trophy } from 'lucide-react'
 import { country, imagePath, isFact, label, type Lang } from '../model'
 import { mastered, names, normalize, report } from '../learning/engine'
 import type { StudyProps } from './Training'
-export function Library({ clubs, cards, owner }: StudyProps & { owner: string }) {
+export function Library({ clubs, cards }: StudyProps) {
   const { t, i18n } = useTranslation()
   const lang = i18n.language as Lang
   const [query, search] = useState('')
   const [region, filter] = useState('all')
   const ar = lang === 'ar'
   const [nation, pick] = useState('')
-  const [opened, open] = useState('')
   const term = normalize(query)
   const scope = clubs.filter(
     (c) => region === 'all' || (region === 'crestOnly' ? c.crests.length : c.region === region),
@@ -80,14 +78,7 @@ export function Library({ clubs, cards, owner }: StudyProps & { owner: string })
       {!results.length && <p>{t('noMatch')}</p>}
       <div className="library">
         {results.map((c) => (
-          <details
-            key={c.id}
-            className="panel"
-            name="clubs"
-            onToggle={(e) => {
-              if (e.currentTarget.open) open(c.id)
-            }}
-          >
+          <details key={c.id} className="panel" name="clubs">
             <summary>
               <span className={c.crests.length ? 'crest' : 'crest empty'}>
                 {c.crests.length ? (
@@ -110,11 +101,6 @@ export function Library({ clubs, cards, owner }: StudyProps & { owner: string })
                 {!c.crests.length && (
                   <small className="block muted">{ar ? 'معلومات فقط' : 'Facts only'}</small>
                 )}
-                {c.crests[0]?.license === 'Device' && (
-                  <small className="block text-emerald-300">
-                    {ar ? 'صورة من الجهاز' : 'Device image'}
-                  </small>
-                )}
               </div>
               {mastered(cards.get(c.id)) && <ShieldCheck color="var(--green)" />}
             </summary>
@@ -123,26 +109,21 @@ export function Library({ clubs, cards, owner }: StudyProps & { owner: string })
               {(c.founded || c.stadium) && (
                 <bdi>{[c.founded, c.stadium].filter(Boolean).join(' · ')}</bdi>
               )}
-              {opened === c.id && (!c.crests.length || c.crests[0].license === 'Device') && (
-                <LocalImage owner={owner} id={c.id} added={!!c.crests.length} />
-              )}
               <a href={c.source} target="_blank" rel="noreferrer">
                 {t('source')} · {c.checked}
               </a>
-              {c.crests
-                .filter((x) => x.license !== 'Device')
-                .map((x, i) =>
-                  i && !mastered(cards.get(c.id)) ? (
-                    <small key={x.era}>
-                      <LockKeyhole size={16} className="inline" /> {x.era} · {t('lock')}
-                    </small>
-                  ) : (
-                    <a href={x.source} target="_blank" rel="noreferrer" key={x.era}>
-                      {i > 0 && <img alt={x.era} src={imagePath(x)} width="60" />}
-                      {t('rights')} · {x.license} {i > 0 && x.era}
-                    </a>
-                  ),
-                )}
+              {c.crests.map((x, i) =>
+                i && !mastered(cards.get(c.id)) ? (
+                  <small key={x.era}>
+                    <LockKeyhole size={16} className="inline" /> {x.era} · {t('lock')}
+                  </small>
+                ) : (
+                  <a href={x.source} target="_blank" rel="noreferrer" key={x.era}>
+                    {i > 0 && <img alt={x.era} src={imagePath(x)} width="60" />}
+                    {t('rights')} · {x.license} {i > 0 && x.era}
+                  </a>
+                ),
+              )}
             </div>
           </details>
         ))}
