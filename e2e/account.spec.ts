@@ -14,6 +14,11 @@ for (const provider of ['Google', 'Apple']) {
     test.skip(!(await signIn.count()), 'Guest-only build')
     await signIn.click()
     await expect(page.locator('.provider')).toHaveCount(1)
+    if (provider === 'Google')
+      await expect(page.locator('.account-card a')).toHaveAttribute(
+        'href',
+        '/football-memory/privacy.html#en',
+      )
     const redirect = page.waitForRequest('**/auth/v1/authorize?**')
     await page.getByRole('button', { name: 'Continue with ' + provider }).click()
     const params = new URL((await redirect).url()).searchParams

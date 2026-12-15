@@ -24,3 +24,21 @@ test('offline cold load, local grading, fact study and cached artwork', async ({
   await context.setOffline(false)
   await expect(page.locator('.summary')).not.toContainText('Offline')
 })
+test('the bilingual privacy notice opens as a standalone page offline', async ({
+  page,
+  context,
+}) => {
+  await page.goto('./')
+  await page.evaluate(async () => {
+    await navigator.serviceWorker.ready
+  })
+  await page.waitForFunction(() => navigator.serviceWorker.controller !== null)
+  const link = page.locator('footer a')
+  await expect(link).toHaveAttribute('href', '/football-memory/privacy.html')
+  await context.setOffline(true)
+  await page.goto('./privacy.html')
+  await expect(page.locator('#ar h1')).toHaveText('سياسة الخصوصية')
+  await page.getByText('English', { exact: true }).click()
+  await expect(page.locator('#en h1')).toHaveText('Privacy Policy')
+  await expect(page.locator('#en')).toHaveAttribute('dir', 'ltr')
+})

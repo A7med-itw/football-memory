@@ -165,6 +165,15 @@ function Workspace({ user }: { user: User | null }) {
           <Account user={user} practice={() => go('practice')} friends={() => go('friends')} />
         )}
       </main>
+      <footer className="wrap text-center text-sm py-6">
+        <a
+          href={import.meta.env.BASE_URL + 'privacy.html' + (ar ? '' : '#en')}
+          target="_blank"
+          rel="noreferrer"
+        >
+          {ar ? 'سياسة الخصوصية' : 'Privacy Policy'}
+        </a>
+      </footer>
     </>
   )
 }

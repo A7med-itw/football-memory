@@ -7,7 +7,11 @@ import { registerRoute, NavigationRoute } from 'workbox-routing'
 declare const self: ServiceWorkerGlobalScope
 cleanupOutdatedCaches()
 precacheAndRoute(self.__WB_MANIFEST)
-registerRoute(new NavigationRoute(createHandlerBoundToURL('index.html')))
+registerRoute(
+  new NavigationRoute(createHandlerBoundToURL('index.html'), {
+    denylist: [/\/privacy\.html(?:\?|$)/],
+  }),
+)
 self.addEventListener('activate', (e) => e.waitUntil(self.clients.claim()))
 self.addEventListener('push', (e) => {
   const payload = e.data?.json() as { ar: string; en: string } | undefined

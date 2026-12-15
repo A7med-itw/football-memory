@@ -157,6 +157,20 @@ export function Account({
                 : 'Sign-in was not completed. Try again in this browser.'}
             </p>
           )}
+          {providers.includes('google') && (
+            <p className="muted text-sm">
+              {ar
+                ? 'نستخدم معرّف Google وبريدك وبيانات ملفك الأساسية لربط تقدّمك بحسابك.'
+                : 'We use your Google ID, email and basic profile to connect your progress to your account.'}{' '}
+              <a
+                href={import.meta.env.BASE_URL + 'privacy.html' + (ar ? '' : '#en')}
+                target="_blank"
+                rel="noreferrer"
+              >
+                {ar ? 'سياسة الخصوصية' : 'Privacy Policy'}
+              </a>
+            </p>
+          )}
           {providers.map((provider) => (
             <button
               key={provider}
