@@ -1,4 +1,3 @@
-import { ImageOff } from 'lucide-react'
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { LockKeyhole, Search, ShieldCheck, Trophy } from 'lucide-react'
@@ -13,20 +12,15 @@ export function Library({ clubs, cards }: StudyProps) {
   const ar = lang === 'ar'
   const [nation, pick] = useState('')
   const term = normalize(query)
-  const scope = clubs.filter(
-    (c) => region === 'all' || (region === 'crestOnly' ? c.crests.length : c.region === region),
-  )
+  const scope = clubs.filter((c) => region === 'all' || c.region === region)
   const countries = [...new Set(scope.map((c) => c.country))].sort((a, b) =>
     country(a, lang).localeCompare(country(b, lang), lang),
   )
-  const results = scope
-    .filter(
-      (c) =>
-        (!nation || nation === c.country) &&
-        (!term || names(c).some((n) => normalize(n).includes(term))),
-    )
-    .sort((a, b) => Number(!!b.crests.length) - Number(!!a.crests.length))
-  const visible = results.filter((c) => c.crests.length).length
+  const results = scope.filter(
+    (c) =>
+      (!nation || nation === c.country) &&
+      (!term || names(c).some((n) => normalize(n).includes(term))),
+  )
   return (
     <div className="stack">
       <div className="toolbar">
@@ -41,7 +35,7 @@ export function Library({ clubs, cards }: StudyProps) {
           />
         </label>
         <div className="segmented">
-          {['all', 'EU', 'GCC', 'crestOnly'].map((r) => (
+          {['all', 'EU', 'GCC'].map((r) => (
             <button
               key={r}
               aria-pressed={r === region}
@@ -71,21 +65,14 @@ export function Library({ clubs, cards }: StudyProps) {
         <span>
           {ar ? 'عدد الأندية' : 'Clubs'} · <strong>{results.length}</strong>
         </span>
-        <span>
-          {t('crestOnly')} · {visible}
-        </span>
       </div>
       {!results.length && <p>{t('noMatch')}</p>}
       <div className="library">
         {results.map((c) => (
           <details key={c.id} className="panel" name="clubs">
             <summary>
-              <span className={c.crests.length ? 'crest' : 'crest empty'}>
-                {c.crests.length ? (
-                  <img alt="" src={imagePath(c.crests[0])} />
-                ) : (
-                  <ImageOff size={22} aria-hidden />
-                )}
+              <span className="crest">
+                <img alt="" src={imagePath(c.crests[0])} />
               </span>
               <div className="grow">
                 <h3>{c[lang]}</h3>
@@ -98,9 +85,6 @@ export function Library({ clubs, cards }: StudyProps) {
                     </>
                   )}
                 </small>
-                {!c.crests.length && (
-                  <small className="block muted">{ar ? 'معلومات فقط' : 'Facts only'}</small>
-                )}
               </div>
               {mastered(cards.get(c.id)) && <ShieldCheck color="var(--green)" />}
             </summary>
@@ -120,7 +104,7 @@ export function Library({ clubs, cards }: StudyProps) {
                 ) : (
                   <a href={x.source} target="_blank" rel="noreferrer" key={x.era}>
                     {i > 0 && <img alt={x.era} src={imagePath(x)} width="60" />}
-                    {t('rights')} · {x.license} {i > 0 && x.era}
+                    {t('rights')} · <bdi>{new URL(x.source).hostname}</bdi> {i > 0 && x.era}
                   </a>
                 ),
               )}

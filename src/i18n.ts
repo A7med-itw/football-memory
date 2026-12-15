@@ -75,7 +75,6 @@ const copy = {
   noMistakes: ['لا توجد أخطاء مسجّلة', 'No mistakes recorded'],
   loading: ['جارٍ التحميل…', 'Loading…'],
   days: ['أيام', 'days'],
-  crestOnly: ['بشعار', 'With crest'],
   start: ['ابدأ', 'Start'],
   goalNote: ['المراجعات المستحقة في الجولة', 'Due reviews per round'],
   weak: ['ابدأ بالأندية التي أخطأت فيها', 'Start with the clubs you missed'],

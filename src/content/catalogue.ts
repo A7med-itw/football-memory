@@ -32,7 +32,7 @@ export function validate(value: unknown): Club {
     throw Error('Invalid club fields')
   if (
     new Set(c.crests.map((x) => x.era)).size !== c.crests.length ||
-    (c.crests.length && c.crests[0].era !== 'current')
+    c.crests[0]?.era !== 'current'
   )
     throw Error('Invalid eras')
   for (const x of c.crests) {
@@ -41,7 +41,7 @@ export function validate(value: unknown): Club {
       !known ||
       known.club !== c.id ||
       !source(x.source) ||
-      !['Public domain', 'CC0'].includes(x.license) ||
+      !['Public domain', 'CC0', 'Non-commercial fan project'].includes(x.license) ||
       !(['source', 'license', 'era', 'sha1'] as (keyof Crest)[]).every((k) => known[k] === x[k])
     )
       throw Error('Unreviewed crest')
@@ -49,18 +49,27 @@ export function validate(value: unknown): Club {
   return c
 }
 export const catalogue: Club[] = raw.map(validate)
-export function mergeContent(overrides: Club[]) {
+// A prior installation can cache draft rows or a crest from an older release.
+// Preserve each safe fact override without letting one stale row break startup.
+function reviewedRows(rows: unknown[]): Club[] {
+  return rows.flatMap((row) => {
+    try {
+      return [validate(row)]
+    } catch {
+      return []
+    }
+  })
+}
+export function mergeContent(overrides: unknown[]) {
   const result = new Map(catalogue.map((c) => [c.id, c]))
-  for (const c of overrides) if (inSeason(c)) result.set(c.id, validate(c))
+  for (const c of reviewedRows(overrides)) result.set(c.id, c)
   return [...result.values()]
 }
 export async function refreshContent() {
   if (!api) return
   const { data, error } = await api.from('clubs').select('id,data').eq('published', true)
   if (error) throw error
-  const rows = data
-    .filter((r) => inSeason({ ...r.data, id: r.id }))
-    .map((r) => validate({ ...r.data, id: r.id }))
+  const rows = reviewedRows(data.map((r) => ({ ...r.data, id: r.id })))
   await db.transaction('rw', db.content, async () => {
     await db.content.clear()
     await db.content.bulkPut(rows)

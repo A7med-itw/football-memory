@@ -170,6 +170,21 @@ function Workspace({ user }: { user: User | null }) {
         >
           {ar ? 'سياسة الخصوصية' : 'Privacy Policy'}
         </a>
+        <p className="muted mt-2">
+          {ar ? 'مصدر الشعارات' : 'Crest sources'} ·{' '}
+          <a href="https://football-logos.cc/ar/" target="_blank" rel="noreferrer" dir="ltr">
+            football-logos.cc
+          </a>{' '}
+          ·{' '}
+          <a href="https://commons.wikimedia.org/" target="_blank" rel="noreferrer" dir="ltr">
+            Wikimedia Commons
+          </a>
+        </p>
+        <small className="muted">
+          {ar
+            ? 'مشروع تعليمي غير تجاري. الشعارات ملك لأصحابها ولا تمثّل اللعبة أي نادٍ.'
+            : 'A non-commercial learning project. Marks belong to their owners. No club affiliation.'}
+        </small>
       </footer>
     </>
   )

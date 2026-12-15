@@ -4,7 +4,9 @@
 
 [Open Football Memory](https://a7med-itw.github.io/football-memory/) · [Development status](DEVELOPMENT_STATUS.md) · [Content register](THIRD_PARTY.md)
 
-The [2026–27 catalogue](SEASON_SOURCES.md) has 80 European top-flight clubs and 352 Gulf clubs. Saudi Arabia has 174 entries, the UAE 68, Oman 47, Bahrain 24, Qatar 20 and Kuwait 19. Fact practice uses available fields across all 432 records. Crest practice uses 38 current images with provenance and two historic Bayern Munich variants. Club marks are excluded from the [MIT code license](LICENSE).
+All 149 playable clubs have an offline crest. The [season register](SEASON_SOURCES.md) covers 80 European top-flight clubs and 352 Gulf clubs. The published Gulf set has 30 Saudi, 20 Qatari, 17 Emirati, one Bahraini and one Kuwaiti club. Another [283 draft records](src/content/pending.json), including the 47 Omani clubs, await artwork. Two historical Bayern variants unlock after mastery.
+
+Crest sources include [football-logos.cc](https://football-logos.cc/ar/) and [Wikimedia Commons](https://commons.wikimedia.org/). Credit to football-logos.cc is required for its images. This is an independent, non-commercial fan project. All marks belong to their owners and are excluded from the [MIT code license](LICENSE). See [third-party terms](THIRD_PARTY.md) before reusing any material.
 
 ## Practice
 
@@ -49,7 +51,7 @@ The [Supabase provider settings](https://supabase.com/dashboard/project/fkxikgih
 
 ## Supabase setup
 
-1. Create or select a free Supabase project. From a trusted workstation link the Supabase CLI and run `supabase db push`, or apply the four SQL migrations in filename order in the SQL editor. Generate the initial catalogue with `node scripts/seed.mjs` and execute its SQL once as the database owner. The insert preserves existing overrides. It also unpublishes the eight retired IDs in src/content/retired.json without deleting reviews. Match creation requires these published club facts.
+1. Create or select a free Supabase project. From a trusted workstation link the Supabase CLI and run `supabase db push`, or apply the SQL migrations in filename order in the SQL editor. Run `node scripts/seed.mjs` and execute the resulting SQL as database owner before deploying each catalogue revision. This synchronizes the reviewed artwork register and publication status, retains existing fact edits and keeps drafts and retired IDs out of new matches. Reviews survive publication changes.
 2. Enable email magic links and configure [Google](https://supabase.com/docs/guides/auth/social-login/auth-google) and [Apple](https://supabase.com/docs/guides/auth/social-login/auth-apple) under Auth → Sign In / Providers. The sign-in page reads enabled providers from the public Supabase Auth settings endpoint when opened. No rebuild is required after enabling a provider. Supabase's [default SMTP service](https://supabase.com/docs/guides/auth/auth-smtp) restricts delivery to the project team. Configure custom SMTP and test a real delivery before setting VITE_PUBLIC_EMAIL_ENABLED=true to remove the team-only notice. Register the Supabase callback shown by the provider screen in Google Cloud. Store the OAuth secret only in Auth. Allow the local Vite URL and the exact Pages URL above as redirects, including the trailing slash. PKCE email links must open in the initiating browser.
 3. Copy .env.example to .env.local. Set VITE_SUPABASE_URL and VITE_SUPABASE_PUBLISHABLE_KEY. Only public configuration belongs here. Sign in, transfer any guest history from Account, then choose or edit your username under Account. Use 3–24 Latin letters, digits or underscores. Friends can search by at least two leading characters, or use the invitation code or link. The service retries pending events after reconnection.
 4. Grant the first administrator an app_metadata role of admin using the Auth Admin API in a trusted environment. Refresh the session to expose Admin in Account. Do not set privileges in user_metadata. The dashboard manages public player profiles, competition suspension and aggregate statistics.
@@ -65,7 +67,7 @@ Set VITE_VAPID_PUBLIC_KEY in the frontend environment. Test opt-in and opt-out f
 
 ## Content maintenance
 
-Review [the content policy](CONTENT_POLICY.md). Edit src/content/clubs.json and public/crests through Git. Include the source, era, license label and original SHA-1. Run the catalogue suite and inspect the new files. The dashboard imports JSON arrays and CSV with JSON-encoded aliases and crests. Use its export as a template. Only assets already reviewed in Git can be selected in the dashboard. Published database entries override bundled facts after refresh. To update both, import the reviewed JSON through Admin after publishing the Git release. Coordinate edits to the same club because the last admin save wins.
+Review [the content policy](CONTENT_POLICY.md). Keep clubs awaiting artwork in src/content/pending.json. To promote a club, move its record to src/content/clubs.json with the reviewed current image first. Add the local file to public/crests, its source URL, era, usage classification and shipped SHA-1. Update coverage tests, inspect the image and run the catalogue suite. Apply the seed before release. Admin CSV and JSON support edits to facts and sources within the Git-reviewed crest set. Published database facts override bundled facts after refresh. Coordinate concurrent edits as the last admin save wins.
 
 ## Pages
 

@@ -23,7 +23,7 @@ The crest needs the strongest contrast. Keep the stadium quiet near its center a
 
 ## Current catalogue and bundled artwork
 
-The season filter rejects retired records even in a stale IndexedDB cache. Only clubs from the supported European top divisions or the six Gulf countries pass validation. The seed unpublishes relegated clubs while keeping the old records and event history. Source links and the season register support subsequent audits.
+The public build includes clubs.json. Pending records in pending.json stay out of the app bundle and public queries. Git-reviewed crest arrays are associated with their own club ID in private.reviewed_crests. A database trigger rejects publication without the matching array. The release seed updates image metadata independently of edited facts. RLS hides drafts and retired clubs, preserving review history. Clients skip stale cached rows independently and use the bundled record when an override fails validation. All current and historic images are precached by Workbox. The offline limits are 1.5 MB for the app and 2.8 MB for artwork.
 
 The app reads crests exclusively from the reviewed catalogue. Older installations may retain an unused IndexedDB v2 image store. The game never reads, uploads or exports its contents.
 

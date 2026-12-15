@@ -12,7 +12,9 @@ export default defineConfig({
       srcDir: 'src',
       filename: 'sw.ts',
       injectRegister: 'script',
-      injectManifest: { globPatterns: ['**/*.{js,css,html,woff2,svg,png,jpg,webmanifest,txt}'] },
+      injectManifest: {
+        globPatterns: ['**/*.{js,css,html,woff2,svg,png,jpg,webp,webmanifest,txt}'],
+      },
       manifest: {
         name: 'Football Memory',
         short_name: 'Football',

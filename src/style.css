@@ -845,11 +845,6 @@ dialog.preferences {
   height: 1px;
   background: var(--edge);
 }
-.library .crest.empty {
-  background: #22334e;
-  color: var(--muted);
-  border: 1px dashed #49607e;
-}
 .library details {
   content-visibility: auto;
   contain-intrinsic-size: auto 100px;

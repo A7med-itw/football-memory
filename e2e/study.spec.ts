@@ -27,7 +27,7 @@ test('Arabic recall and English navigation share one durable event', async ({ pa
   await page.keyboard.press('1')
   await expect(page.locator('.feedback')).toBeVisible()
   await page.getByRole('button', { name: 'Clubs', exact: true }).click()
-  await page.getByRole('searchbox').fill('السيب')
+  await page.getByRole('searchbox').fill('برشلونة')
   await expect(page.locator('details')).toHaveCount(1)
 })
 test('placement runs 20 rounds without granting competitive points', async ({ page }) => {

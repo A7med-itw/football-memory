@@ -8,8 +8,26 @@ it('locks membership, clocks, private keys, rankings and one server score per ro
   try {
     const seed = execFileSync(process.execPath, ['scripts/seed.mjs'], { encoding: 'utf8' })
     await db.exec(seed)
+    await db.exec(
+      `update clubs set data=jsonb_set(data,'{stadium}','"Edited venue"') where id='arsenal'`,
+    )
     await db.exec(seed)
-    expect(await scalar('count(*)::int from clubs where published')).toBe(432)
+    expect(await scalar("data->>'stadium' from clubs where id='arsenal'")).toBe('Edited venue')
+    expect(await scalar('count(*)::int from clubs where not published')).toBe(283)
+    expect(await scalar('count(*)::int from clubs where published')).toBe(149)
+    await login(0)
+    expect(await scalar('count(*)::int from clubs')).toBe(149)
+    await expect(db.query('select * from private.reviewed_crests')).rejects.toThrow()
+    await login(6, true)
+    await expect(db.query('update clubs set published=true where not published')).rejects.toThrow(
+      /reviewed crests/,
+    )
+    await expect(
+      db.query(
+        `update clubs set data=jsonb_set(data,'{crests,0,file}','"wrong.png"') where id='arsenal'`,
+      ),
+    ).rejects.toThrow(/reviewed crests/)
+    await db.exec('reset role')
     for (let i = 1; i <= 5; i++)
       await db.query('insert into profiles(id,username) values($1,$2)', [uid(i), 'user' + i])
     await login(1)

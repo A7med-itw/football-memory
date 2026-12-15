@@ -16,5 +16,7 @@ if (url || key) {
     data.filter((c) => c.data.region === 'GCC').length,
     clubs.filter((c) => c.region === 'GCC').length,
   )
+  const expected = new Map(clubs.map((c) => [c.id, c.crests]))
+  for (const row of data) assert.deepEqual(row.data.crests, expected.get(row.id), row.id)
   console.log('Anonymous catalogue verified for', clubs.length, 'clubs')
 } else console.log('Guest build without Supabase')

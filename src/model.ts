@@ -2,7 +2,7 @@ export type Lang = 'ar' | 'en'
 export interface Crest {
   file: string
   source: string
-  license: 'Public domain' | 'CC0'
+  license: 'Public domain' | 'CC0' | 'Non-commercial fan project'
   sha1: string
   era: string
 }
@@ -18,7 +18,7 @@ export interface Club {
   league: string | null
   source: string
   checked: string
-  crests: Crest[]
+  crests: [Crest, ...Crest[]]
 }
 export const facts = ['country', 'league', 'founded', 'stadium'] as const
 export type Fact = (typeof facts)[number]

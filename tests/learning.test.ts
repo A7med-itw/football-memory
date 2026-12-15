@@ -11,6 +11,7 @@ import {
   schedule,
   report,
 } from '../src/learning/engine'
+import { catalogue } from '../src/content/catalogue'
 import type { Club, Review } from '../src/model'
 const now = Date.parse('2026-01-01T12:00:00Z')
 const review = (n: number): Review => ({
@@ -22,13 +23,14 @@ const review = (n: number): Review => ({
   correct: true,
   mistake: null,
 })
-const club = {
+const club: Club = {
+  ...catalogue[0],
   id: 'bvb',
   en: 'Borussia Dortmund',
   ar: 'بوروسيا دورتموند',
   aliases: ['BVB', 'دورتموند'],
-  crests: [{ era: 'current' }, { era: '1964' }],
-} as Club
+  crests: [catalogue[0].crests[0], { ...catalogue[0].crests[0], era: '1964' }],
+}
 it('normalizes accents, tatweel and diacritics but rejects fragments', () => {
   expect(normalize('إِشْـبِيلِيّة')).toBe(normalize('اشبيلية'))
   expect(normalize('MÜNCHEN ٠٩')).toBe('munchen09')

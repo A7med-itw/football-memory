@@ -327,7 +327,15 @@
     "founded": 2009,
     "source": "https://en.wikipedia.org/wiki/RB_Leipzig",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "rb-leipzig.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/germany/rb-leipzig/",
+        "license": "Non-commercial fan project",
+        "sha1": "ec5d7b6403a7743c1445fe3c7b4bb3cb702bb764"
+      }
+    ]
   },
   {
     "id": "bayer-04-leverkusen",
@@ -344,7 +352,15 @@
     "founded": 1904,
     "source": "https://en.wikipedia.org/wiki/Bayer_04_Leverkusen",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "bayer-04-leverkusen.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/germany/bayer-leverkusen/",
+        "license": "Non-commercial fan project",
+        "sha1": "f1a7688616e434380a8d09dc04521cfb1def511a"
+      }
+    ]
   },
   {
     "id": "eintracht-frankfurt",
@@ -358,7 +374,15 @@
     "founded": 1899,
     "source": "https://en.wikipedia.org/wiki/Eintracht_Frankfurt",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "eintracht-frankfurt.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/germany/eintracht-frankfurt/",
+        "license": "Non-commercial fan project",
+        "sha1": "f54e3a819f231d520b983fa4693a708477913b66"
+      }
+    ]
   },
   {
     "id": "vfb-stuttgart",
@@ -422,7 +446,15 @@
     "founded": 1904,
     "source": "https://en.wikipedia.org/wiki/SC_Freiburg",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "sc-freiburg.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/germany/freiburg/",
+        "license": "Non-commercial fan project",
+        "sha1": "20efa7bb94f85dc7bb31dc4568068da548cec83a"
+      }
+    ]
   },
   {
     "id": "borussia-monchengladbach",
@@ -558,7 +590,15 @@
     "founded": 1907,
     "source": "https://en.wikipedia.org/wiki/FC_Augsburg",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "fc-augsburg.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/germany/augsburg/",
+        "license": "Non-commercial fan project",
+        "sha1": "cd853a2658d0472c5db296a4bab2f8ed713e6f2d"
+      }
+    ]
   },
   {
     "id": "tsg-1899-hoffenheim",
@@ -599,7 +639,15 @@
     "founded": 1886,
     "source": "https://en.wikipedia.org/wiki/Arsenal_F.C.",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "arsenal.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/england/arsenal/",
+        "license": "Non-commercial fan project",
+        "sha1": "b300529d2d64356a66f33846466df043913fed77"
+      }
+    ]
   },
   {
     "id": "liverpool",
@@ -615,7 +663,15 @@
     "founded": 1892,
     "source": "https://en.wikipedia.org/wiki/Liverpool_F.C.",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "liverpool.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/england/liverpool/",
+        "license": "Non-commercial fan project",
+        "sha1": "de12bdd1088e4ab0e39a6522f47438ab11a99254"
+      }
+    ]
   },
   {
     "id": "manchester-united",
@@ -633,7 +689,15 @@
     "founded": 1878,
     "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C.",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "manchester-united.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/england/manchester-united/",
+        "license": "Non-commercial fan project",
+        "sha1": "3c88e35199794f181d8a18893ab1ac8966ca309f"
+      }
+    ]
   },
   {
     "id": "manchester-city",
@@ -650,7 +714,15 @@
     "founded": 1880,
     "source": "https://en.wikipedia.org/wiki/Manchester_City_F.C.",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "manchester-city.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/england/manchester-city/",
+        "license": "Non-commercial fan project",
+        "sha1": "709ab9cb77e21814717c4c5465ab0cb74b7b406d"
+      }
+    ]
   },
   {
     "id": "chelsea",
@@ -666,7 +738,15 @@
     "founded": 1905,
     "source": "https://en.wikipedia.org/wiki/Chelsea_F.C.",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "chelsea.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/england/chelsea/",
+        "license": "Non-commercial fan project",
+        "sha1": "52fac38745aed1729a543e6c5a4c7942cdf72f54"
+      }
+    ]
   },
   {
     "id": "tottenham-hotspur",
@@ -685,7 +765,15 @@
     "founded": 1882,
     "source": "https://en.wikipedia.org/wiki/Tottenham_Hotspur_F.C.",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "tottenham-hotspur.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/england/tottenham/",
+        "license": "Non-commercial fan project",
+        "sha1": "2d94fd01a2fe3f1351dc5d6f984321195267d7bc"
+      }
+    ]
   },
   {
     "id": "aston-villa",
@@ -701,7 +789,15 @@
     "founded": 1874,
     "source": "https://en.wikipedia.org/wiki/Aston_Villa_F.C.",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "aston-villa.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/england/aston-villa/",
+        "license": "Non-commercial fan project",
+        "sha1": "830cde35c3d6fec06be712c303d71a08359b8586"
+      }
+    ]
   },
   {
     "id": "newcastle-united",
@@ -718,7 +814,15 @@
     "founded": 1892,
     "source": "https://en.wikipedia.org/wiki/Newcastle_United_F.C.",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "newcastle-united.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/england/newcastle/",
+        "license": "Non-commercial fan project",
+        "sha1": "41f2262ef8bedadb3d31e321aa0a33bd1eafc98f"
+      }
+    ]
   },
   {
     "id": "nottingham-forest",
@@ -734,7 +838,15 @@
     "founded": 1865,
     "source": "https://en.wikipedia.org/wiki/Nottingham_Forest_F.C.",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "nottingham-forest.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/england/nottingham-forest/",
+        "license": "Non-commercial fan project",
+        "sha1": "7dc0b048ba3efe9b32e90a5f5d9204da1bee568d"
+      }
+    ]
   },
   {
     "id": "everton",
@@ -750,7 +862,15 @@
     "founded": 1878,
     "source": "https://en.wikipedia.org/wiki/Everton_F.C.",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "everton.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/england/everton/",
+        "license": "Non-commercial fan project",
+        "sha1": "d344c884873d5accb653cd4f4361ddbde5cefd51"
+      }
+    ]
   },
   {
     "id": "crystal-palace",
@@ -766,7 +886,15 @@
     "founded": 1905,
     "source": "https://en.wikipedia.org/wiki/Crystal_Palace_F.C.",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "crystal-palace.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/england/crystal-palace/",
+        "license": "Non-commercial fan project",
+        "sha1": "f3eeed51ce0fa8801719509998fd14a533abbd11"
+      }
+    ]
   },
   {
     "id": "brighton-hove-albion",
@@ -782,7 +910,15 @@
     "founded": 1901,
     "source": "https://en.wikipedia.org/wiki/Brighton_&_Hove_Albion_F.C.",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "brighton-hove-albion.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/england/brighton/",
+        "license": "Non-commercial fan project",
+        "sha1": "8f797c55200f282d76de9a33e26903ec1cd1666b"
+      }
+    ]
   },
   {
     "id": "fulham",
@@ -798,7 +934,15 @@
     "founded": 1879,
     "source": "https://en.wikipedia.org/wiki/Fulham_F.C.",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "fulham.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/england/fulham/",
+        "license": "Non-commercial fan project",
+        "sha1": "b05c5a82628e33da1df1deed8ec847d5aff02788"
+      }
+    ]
   },
   {
     "id": "brentford",
@@ -814,7 +958,15 @@
     "founded": 1889,
     "source": "https://en.wikipedia.org/wiki/Brentford_F.C.",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "brentford.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/england/brentford/",
+        "license": "Non-commercial fan project",
+        "sha1": "bc295b162eb1e400e76297ae1259b673da146398"
+      }
+    ]
   },
   {
     "id": "leeds-united",
@@ -830,7 +982,15 @@
     "founded": 1919,
     "source": "https://en.wikipedia.org/wiki/Leeds_United_F.C.",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "leeds-united.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/england/leeds-united/",
+        "license": "Non-commercial fan project",
+        "sha1": "ce3f51387a3cba7a8f23e906fedc7272ed6a76e0"
+      }
+    ]
   },
   {
     "id": "afc-bournemouth",
@@ -846,7 +1006,15 @@
     "founded": 1899,
     "source": "https://en.wikipedia.org/wiki/AFC_Bournemouth",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "afc-bournemouth.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/england/bournemouth/",
+        "license": "Non-commercial fan project",
+        "sha1": "372d47968d601cff3ed701bdb35f79ae31da5a5c"
+      }
+    ]
   },
   {
     "id": "as-roma",
@@ -862,7 +1030,15 @@
     "founded": 1927,
     "source": "https://en.wikipedia.org/wiki/AS_Roma",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "as-roma.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/italy/roma/",
+        "license": "Non-commercial fan project",
+        "sha1": "d771e74a4fe3cec2781ff2eb20836d663be26b9a"
+      }
+    ]
   },
   {
     "id": "ss-lazio",
@@ -878,7 +1054,15 @@
     "founded": 1900,
     "source": "https://en.wikipedia.org/wiki/SS_Lazio",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "ss-lazio.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/italy/lazio/",
+        "license": "Non-commercial fan project",
+        "sha1": "f9e759c2c23c405a6f07736d51065919e66dd9e1"
+      }
+    ]
   },
   {
     "id": "acf-fiorentina",
@@ -918,7 +1102,15 @@
     "founded": 1907,
     "source": "https://en.wikipedia.org/wiki/Atalanta_BC",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "atalanta-bc.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/italy/atalanta/",
+        "license": "Non-commercial fan project",
+        "sha1": "5fc94976f21422d4912109587c6dc4d4573bd97c"
+      }
+    ]
   },
   {
     "id": "bologna-fc-1909",
@@ -958,7 +1150,15 @@
     "founded": 1906,
     "source": "https://en.wikipedia.org/wiki/Torino_FC",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "torino-fc.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/italy/torino/",
+        "license": "Non-commercial fan project",
+        "sha1": "3b19abea7a59690f3904d28e82f9e1652403ae5a"
+      }
+    ]
   },
   {
     "id": "genoa-cfc",
@@ -974,7 +1174,15 @@
     "founded": 1893,
     "source": "https://en.wikipedia.org/wiki/Genoa_CFC",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "genoa-cfc.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/italy/genoa/",
+        "license": "Non-commercial fan project",
+        "sha1": "c23806c9ef31c320ec33359a7bbb56199a5c04bd"
+      }
+    ]
   },
   {
     "id": "udinese-calcio",
@@ -990,7 +1198,15 @@
     "founded": 1896,
     "source": "https://en.wikipedia.org/wiki/Udinese_Calcio",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "udinese-calcio.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/italy/udinese/",
+        "license": "Non-commercial fan project",
+        "sha1": "22e2b91245b815e6c12a5141ad1a20b25235da81"
+      }
+    ]
   },
   {
     "id": "real-madrid-cf",
@@ -1007,7 +1223,15 @@
     "founded": 1902,
     "source": "https://en.wikipedia.org/wiki/Real_Madrid_CF",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "real-madrid-cf.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/spain/real-madrid/",
+        "license": "Non-commercial fan project",
+        "sha1": "259910451b3792d41aa8798d3cf68db899d222a7"
+      }
+    ]
   },
   {
     "id": "fc-barcelona",
@@ -1026,7 +1250,15 @@
     "founded": 1899,
     "source": "https://en.wikipedia.org/wiki/FC_Barcelona",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "fc-barcelona.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/spain/barcelona/",
+        "license": "Non-commercial fan project",
+        "sha1": "e7d7607e24a85f7b47366fd4b660bbd61b06dde9"
+      }
+    ]
   },
   {
     "id": "atletico-madrid",
@@ -1042,7 +1274,15 @@
     "founded": 1903,
     "source": "https://en.wikipedia.org/wiki/Atl%C3%A9tico_Madrid",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "atletico-madrid.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/spain/atletico-madrid/",
+        "license": "Non-commercial fan project",
+        "sha1": "b6ab2478f028e9e91021095d9761322e574361fa"
+      }
+    ]
   },
   {
     "id": "sevilla-fc",
@@ -1058,7 +1298,15 @@
     "founded": 1890,
     "source": "https://en.wikipedia.org/wiki/Sevilla_FC",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "sevilla-fc.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/spain/sevilla/",
+        "license": "Non-commercial fan project",
+        "sha1": "8ddd7525629942edbbd0e437555eee493caad1c8"
+      }
+    ]
   },
   {
     "id": "valencia-cf",
@@ -1074,7 +1322,15 @@
     "founded": 1919,
     "source": "https://en.wikipedia.org/wiki/Valencia_CF",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "valencia-cf.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/spain/valencia/",
+        "license": "Non-commercial fan project",
+        "sha1": "20b8811c23328ed501fa96ae494dc63629ed1f20"
+      }
+    ]
   },
   {
     "id": "villarreal-cf",
@@ -1090,7 +1346,15 @@
     "founded": 1923,
     "source": "https://en.wikipedia.org/wiki/Villarreal_CF",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "villarreal-cf.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/spain/villarreal/",
+        "license": "Non-commercial fan project",
+        "sha1": "cd6a827d82bbc045a7db6c7e86f960acedc283d3"
+      }
+    ]
   },
   {
     "id": "real-betis",
@@ -1104,7 +1368,15 @@
     "founded": 1907,
     "source": "https://en.wikipedia.org/wiki/Real_Betis",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "real-betis.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/spain/real-betis/",
+        "license": "Non-commercial fan project",
+        "sha1": "12ada35b4c15ba868eb252d72f825a0e8bf396e3"
+      }
+    ]
   },
   {
     "id": "real-sociedad",
@@ -1118,7 +1390,15 @@
     "founded": 1909,
     "source": "https://en.wikipedia.org/wiki/Real_Sociedad",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "real-sociedad.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/spain/real-sociedad/",
+        "license": "Non-commercial fan project",
+        "sha1": "71c22e4cc20a24a73315828caafd441f46fe156c"
+      }
+    ]
   },
   {
     "id": "athletic-bilbao",
@@ -1132,7 +1412,15 @@
     "founded": 1898,
     "source": "https://en.wikipedia.org/wiki/Athletic_Bilbao",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "athletic-bilbao.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/spain/athletic-club/",
+        "license": "Non-commercial fan project",
+        "sha1": "5555cb308da0c27682165dded3b4dd370110ba7d"
+      }
+    ]
   },
   {
     "id": "ca-osasuna",
@@ -1148,7 +1436,15 @@
     "founded": 1920,
     "source": "https://en.wikipedia.org/wiki/CA_Osasuna",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "ca-osasuna.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/spain/osasuna/",
+        "license": "Non-commercial fan project",
+        "sha1": "ef5fd858a5bbfdedd20c3418f70513149c7cf975"
+      }
+    ]
   },
   {
     "id": "rc-celta-de-vigo",
@@ -1164,7 +1460,15 @@
     "founded": 1923,
     "source": "https://en.wikipedia.org/wiki/RC_Celta_de_Vigo",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "rc-celta-de-vigo.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/spain/celta/",
+        "license": "Non-commercial fan project",
+        "sha1": "4c17e57a3dfce200e9a7013059019f260777b3a4"
+      }
+    ]
   },
   {
     "id": "paris-saint-germain-fc",
@@ -1181,7 +1485,15 @@
     "founded": 1970,
     "source": "https://en.wikipedia.org/wiki/Paris_Saint-Germain_FC",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "paris-saint-germain-fc.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/france/paris-saint-germain/",
+        "license": "Non-commercial fan project",
+        "sha1": "376c6531aeb9bda11e511c15b6d74170cffc52b7"
+      }
+    ]
   },
   {
     "id": "olympique-lyonnais",
@@ -1198,7 +1510,15 @@
     "founded": 1950,
     "source": "https://en.wikipedia.org/wiki/Olympique_Lyonnais",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "olympique-lyonnais.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/france/lyon/",
+        "license": "Non-commercial fan project",
+        "sha1": "9c3a6edb538d11720bedbcaa3aed317ad32c8eab"
+      }
+    ]
   },
   {
     "id": "lille-osc",
@@ -1214,7 +1534,15 @@
     "founded": 1944,
     "source": "https://en.wikipedia.org/wiki/Lille_OSC",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "lille-osc.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/france/lille/",
+        "license": "Non-commercial fan project",
+        "sha1": "016b7ab30cc64b93e54f0fbc4d2af982bbbca5e6"
+      }
+    ]
   },
   {
     "id": "ogc-nice",
@@ -1230,7 +1558,15 @@
     "founded": 1904,
     "source": "https://en.wikipedia.org/wiki/OGC_Nice",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "ogc-nice.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/france/nice/",
+        "license": "Non-commercial fan project",
+        "sha1": "6836edff2ff5adedaa99dc06b90cb3403be308be"
+      }
+    ]
   },
   {
     "id": "stade-rennais-fc",
@@ -1247,7 +1583,15 @@
     "founded": 1901,
     "source": "https://en.wikipedia.org/wiki/Stade_Rennais_FC",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "stade-rennais-fc.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/france/rennes/",
+        "license": "Non-commercial fan project",
+        "sha1": "06f1e3940329adeb30b913a3a183cbb295183c62"
+      }
+    ]
   },
   {
     "id": "rc-lens",
@@ -1263,7 +1607,15 @@
     "founded": 1906,
     "source": "https://en.wikipedia.org/wiki/RC_Lens",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "rc-lens.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/france/rc-lens/",
+        "license": "Non-commercial fan project",
+        "sha1": "e579d8fb198a43259e055c7a0f389d435c20506e"
+      }
+    ]
   },
   {
     "id": "sl-benfica",
@@ -1279,7 +1631,15 @@
     "founded": 1904,
     "source": "https://en.wikipedia.org/wiki/SL_Benfica",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "sl-benfica.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/portugal/benfica/",
+        "license": "Non-commercial fan project",
+        "sha1": "cb099d1c487da5f44a40c591ca894d40ec67f268"
+      }
+    ]
   },
   {
     "id": "fc-porto",
@@ -1295,7 +1655,15 @@
     "founded": 1893,
     "source": "https://en.wikipedia.org/wiki/FC_Porto",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "fc-porto.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/portugal/fc-porto/",
+        "license": "Non-commercial fan project",
+        "sha1": "dcce90b13045e1f2375166678d0379d2d0490ce0"
+      }
+    ]
   },
   {
     "id": "sporting-cp",
@@ -1311,7 +1679,15 @@
     "founded": 1906,
     "source": "https://en.wikipedia.org/wiki/Sporting_CP",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "sporting-cp.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/portugal/sporting-cp/",
+        "license": "Non-commercial fan project",
+        "sha1": "5e29b99b4b616d9ceaa4d02d5ac31939548bc322"
+      }
+    ]
   },
   {
     "id": "afc-ajax",
@@ -1352,7 +1728,15 @@
     "founded": 1913,
     "source": "https://en.wikipedia.org/wiki/PSV_Eindhoven",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "psv-eindhoven.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/netherlands/psv/",
+        "license": "Non-commercial fan project",
+        "sha1": "8d86733bc2466c6b48053f3fee5279ddd276d7ed"
+      }
+    ]
   },
   {
     "id": "fenerbahce",
@@ -1369,7 +1753,15 @@
     "founded": 1907,
     "source": "https://en.wikipedia.org/wiki/Fenerbah%C3%A7e_S.K._(football)",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "fenerbahce.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/turkey/fenerbahce/",
+        "license": "Non-commercial fan project",
+        "sha1": "96606eb4998c441a05727150e07877d1bfb43530"
+      }
+    ]
   },
   {
     "id": "celtic",
@@ -1385,7 +1777,15 @@
     "founded": 1887,
     "source": "https://en.wikipedia.org/wiki/Celtic_F.C.",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "celtic.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/scotland/celtic/",
+        "license": "Non-commercial fan project",
+        "sha1": "02954dd4732e1222e9c6ee90624341defbd58b39"
+      }
+    ]
   },
   {
     "id": "rangers",
@@ -1401,7 +1801,15 @@
     "founded": 1872,
     "source": "https://en.wikipedia.org/wiki/Rangers_F.C.",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "rangers.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/scotland/rangers/",
+        "license": "Non-commercial fan project",
+        "sha1": "25aa85f3b058c842c7cc4c55ed085d45766bcc32"
+      }
+    ]
   },
   {
     "id": "al-ittihad-club",
@@ -1420,7 +1828,15 @@
     "founded": 1927,
     "source": "https://en.wikipedia.org/wiki/Al-Ittihad_Club_(Jeddah)",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "al-ittihad-club.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/saudi-arabia/al-ittihad/",
+        "license": "Non-commercial fan project",
+        "sha1": "57d9c0e69ae96dcee3820c207063b24bba5c563f"
+      }
+    ]
   },
   {
     "id": "al-ahli-saudi-fc",
@@ -1438,7 +1854,15 @@
     "founded": 1937,
     "source": "https://en.wikipedia.org/wiki/Al-Ahli_Saudi_FC",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "al-ahli-saudi-fc.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/saudi-arabia/al-ahli/",
+        "license": "Non-commercial fan project",
+        "sha1": "e25a91a7a6bbb766becc1d03d1c91c3ed5e482c1"
+      }
+    ]
   },
   {
     "id": "al-shabab-fc",
@@ -1457,7 +1881,15 @@
     "founded": 1947,
     "source": "https://en.wikipedia.org/wiki/Al-Shabab_FC_(Riyadh)",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "al-shabab-fc.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/saudi-arabia/al-shabab/",
+        "license": "Non-commercial fan project",
+        "sha1": "40603db43861255592f027ccf7062c9812b6840f"
+      }
+    ]
   },
   {
     "id": "al-ain-fc",
@@ -1473,7 +1905,15 @@
     "founded": 1968,
     "source": "https://en.wikipedia.org/wiki/Al_Ain_FC",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "al-ain-fc.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/uae/al-ain/",
+        "license": "Non-commercial fan project",
+        "sha1": "2b89c4135ab445d71f4dfa8233cc7f6da0c1d522"
+      }
+    ]
   },
   {
     "id": "shabab-al-ahli-club",
@@ -1489,7 +1929,15 @@
     "founded": 2017,
     "source": "https://en.wikipedia.org/wiki/Shabab_Al_Ahli_Club",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "shabab-al-ahli-club.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/uae/shabab-al-ahli/",
+        "license": "Non-commercial fan project",
+        "sha1": "bd72caf0f434e8ebec53687f56fc7c702067229f"
+      }
+    ]
   },
   {
     "id": "al-wasl",
@@ -1505,7 +1953,15 @@
     "founded": 1960,
     "source": "https://en.wikipedia.org/wiki/Al_Wasl_F.C.",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "al-wasl.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/uae/al-wasl/",
+        "license": "Non-commercial fan project",
+        "sha1": "b7fb7b98097724909864a5b28660eea074742e3a"
+      }
+    ]
   },
   {
     "id": "al-jazira-club",
@@ -1521,7 +1977,15 @@
     "founded": 1974,
     "source": "https://en.wikipedia.org/wiki/Al_Jazira_Club",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "al-jazira-club.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/uae/al-jazira/",
+        "license": "Non-commercial fan project",
+        "sha1": "c5ee17444b6d9a5de17b283a687700b9dd1a06dd"
+      }
+    ]
   },
   {
     "id": "al-sadd-sc",
@@ -1537,7 +2001,15 @@
     "founded": 1969,
     "source": "https://en.wikipedia.org/wiki/Al_Sadd_SC",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "al-sadd-sc.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/qatar/al-sadd/",
+        "license": "Non-commercial fan project",
+        "sha1": "6115d1eb26a71e874c0f592464208bcaf5148e26"
+      }
+    ]
   },
   {
     "id": "al-duhail-sc",
@@ -1554,7 +2026,15 @@
     "founded": 2009,
     "source": "https://en.wikipedia.org/wiki/Al-Duhail_SC",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "al-duhail-sc.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/qatar/al-duhail/",
+        "license": "Non-commercial fan project",
+        "sha1": "dc35d4ac2450d8921c6acc679bbc8092bc198e47"
+      }
+    ]
   },
   {
     "id": "al-rayyan-sc",
@@ -1571,142 +2051,15 @@
     "founded": 1967,
     "source": "https://en.wikipedia.org/wiki/Al-Rayyan_SC",
     "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "kuwait-sc",
-    "en": "Kuwait SC",
-    "ar": "الكويت",
-    "aliases": [
-      "Kuwait"
-    ],
-    "country": "KW",
-    "region": "GCC",
-    "league": "Kuwait Premier League",
-    "stadium": "Al Kuwait Sports Club Stadium",
-    "founded": 1960,
-    "source": "https://en.wikipedia.org/wiki/Kuwait_SC",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "qadsia-sc",
-    "en": "Qadsia SC",
-    "ar": "القادسية",
-    "aliases": [
-      "Qadsia"
-    ],
-    "country": "KW",
-    "region": "GCC",
-    "league": "Kuwait Premier League",
-    "stadium": "Mohammed Al-Hamad Stadium",
-    "founded": 1960,
-    "source": "https://en.wikipedia.org/wiki/Qadsia_SC",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "al-arabi-sc",
-    "en": "Al-Arabi SC",
-    "ar": "العربي الكويتي",
-    "aliases": [
-      "العربي",
-      "Al Arabi",
-      "Al-Arabi SC (Kuwait)",
-      "Al-Arabi"
-    ],
-    "country": "KW",
-    "region": "GCC",
-    "league": "Kuwait Premier League",
-    "stadium": "Sabah Al Salem Stadium",
-    "founded": 1960,
-    "source": "https://en.wikipedia.org/wiki/Al-Arabi_SC_(Kuwait)",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "dhofar-club",
-    "en": "Dhofar Club",
-    "ar": "ظفار",
-    "aliases": [
-      "Dhofar"
-    ],
-    "country": "OM",
-    "region": "GCC",
-    "league": "Oman Professional League",
-    "stadium": "Al-Saada Stadium",
-    "founded": 1972,
-    "source": "https://en.wikipedia.org/wiki/Dhofar_Club",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "al-seeb-club",
-    "en": "Al-Seeb Club",
-    "ar": "السيب",
-    "aliases": [
-      "Al Seeb",
-      "Al-Seeb"
-    ],
-    "country": "OM",
-    "region": "GCC",
-    "league": "Oman Professional League",
-    "stadium": "Al-Seeb Stadium",
-    "founded": 1972,
-    "source": "https://en.wikipedia.org/wiki/Al-Seeb_Club",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "al-nahda-club",
-    "en": "Al-Nahda Club",
-    "ar": "النهضة",
-    "aliases": [
-      "Al Nahda",
-      "Al-Nahda Club (Oman)",
-      "Al-Nahda"
-    ],
-    "country": "OM",
-    "region": "GCC",
-    "league": "Oman Professional League",
-    "stadium": "Al-Buraimi Sports Complex",
-    "founded": 2003,
-    "source": "https://en.wikipedia.org/wiki/Al-Nahda_Club_(Oman)",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "al-muharraq-sc",
-    "en": "Al-Muharraq SC",
-    "ar": "المحرق",
-    "aliases": [
-      "Al Muharraq",
-      "Al-Muharraq"
-    ],
-    "country": "BH",
-    "region": "GCC",
-    "league": "Bahraini Premier League",
-    "stadium": "Al Muharraq Stadium",
-    "founded": 1928,
-    "source": "https://en.wikipedia.org/wiki/Al-Muharraq_SC",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "riffa-sc",
-    "en": "Riffa SC",
-    "ar": "الرفاع",
-    "aliases": [
-      "Riffa"
-    ],
-    "country": "BH",
-    "region": "GCC",
-    "league": "Bahraini Premier League",
-    "stadium": "Bahrain National Stadium",
-    "founded": 1953,
-    "source": "https://en.wikipedia.org/wiki/Riffa_SC",
-    "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "al-rayyan-sc.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/qatar/al-rayyan/",
+        "license": "Non-commercial fan project",
+        "sha1": "abc06da546cf034bc11002a8c33fa4537b26d7ad"
+      }
+    ]
   },
   {
     "id": "sv-elversberg",
@@ -1912,7 +2265,15 @@
     "founded": 1966,
     "source": "https://saff.com.sa/teams.php?id=1&season=26",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "sa-abha.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/saudi-arabia/abha/",
+        "license": "Non-commercial fan project",
+        "sha1": "763d83c1d960b52c7a5588f3810ba586b07822b5"
+      }
+    ]
   },
   {
     "id": "sa-al-ettifaq",
@@ -1926,7 +2287,15 @@
     "founded": 1945,
     "source": "https://saff.com.sa/teams.php?id=1&season=26",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "sa-al-ettifaq.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/saudi-arabia/al-ettifaq/",
+        "license": "Non-commercial fan project",
+        "sha1": "1805d17a03951559795d2e80ce635f0ab66b1291"
+      }
+    ]
   },
   {
     "id": "sa-al-taawoun",
@@ -1940,7 +2309,15 @@
     "founded": 1956,
     "source": "https://saff.com.sa/teams.php?id=1&season=26",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "sa-al-taawoun.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/saudi-arabia/al-taawoun/",
+        "license": "Non-commercial fan project",
+        "sha1": "029c13bd6afeb313bf92a749ca6d68270b329040"
+      }
+    ]
   },
   {
     "id": "sa-al-hazem",
@@ -1954,7 +2331,15 @@
     "founded": 1957,
     "source": "https://saff.com.sa/teams.php?id=1&season=26",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "sa-al-hazem.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/saudi-arabia/al-hazem/",
+        "license": "Non-commercial fan project",
+        "sha1": "21fc191b9002cc5e8bb78710e453ea30dfb08823"
+      }
+    ]
   },
   {
     "id": "sa-al-kholood",
@@ -1968,7 +2353,15 @@
     "founded": 1970,
     "source": "https://saff.com.sa/teams.php?id=1&season=26",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "sa-al-kholood.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/saudi-arabia/al-kholood/",
+        "license": "Non-commercial fan project",
+        "sha1": "fb9ca90625d7d6b286e954a4235aac20c0f6a712"
+      }
+    ]
   },
   {
     "id": "sa-al-khaleej",
@@ -1982,7 +2375,15 @@
     "founded": 1945,
     "source": "https://saff.com.sa/teams.php?id=1&season=26",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "sa-al-khaleej.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/saudi-arabia/al-khaleej/",
+        "license": "Non-commercial fan project",
+        "sha1": "cf8843be1c07b2105eac81a3a243da29423ae605"
+      }
+    ]
   },
   {
     "id": "sa-al-diriyah",
@@ -1996,7 +2397,15 @@
     "founded": 1976,
     "source": "https://saff.com.sa/teams.php?id=1&season=26",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "sa-al-diriyah.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/saudi-arabia/diriyah-club/",
+        "license": "Non-commercial fan project",
+        "sha1": "d4d41f94db7a6be42dd964b895ca2ad507d7e57a"
+      }
+    ]
   },
   {
     "id": "sa-al-riyadh",
@@ -2010,7 +2419,15 @@
     "founded": 1953,
     "source": "https://saff.com.sa/teams.php?id=1&season=26",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "sa-al-riyadh.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/saudi-arabia/al-riyadh/",
+        "license": "Non-commercial fan project",
+        "sha1": "a29eb05d3e3a8e15581b58dadae4bf9e504ea282"
+      }
+    ]
   },
   {
     "id": "sa-al-fateh-sc",
@@ -2049,7 +2466,15 @@
     "founded": 1953,
     "source": "https://saff.com.sa/teams.php?id=1&season=26",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "sa-al-fayha.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/saudi-arabia/al-fayha/",
+        "license": "Non-commercial fan project",
+        "sha1": "dc4a0f374d80af4a8f5fc47c6456f42134fe2df2"
+      }
+    ]
   },
   {
     "id": "sa-al-faisaly",
@@ -2063,7 +2488,15 @@
     "founded": 1954,
     "source": "https://saff.com.sa/teams.php?id=1&season=26",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "sa-al-faisaly.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/saudi-arabia/al-faisaly-fc/",
+        "license": "Non-commercial fan project",
+        "sha1": "1131c4214045601f8581e47f3a0f93ec32e658be"
+      }
+    ]
   },
   {
     "id": "sa-al-qadsiah-fc",
@@ -2102,7 +2535,15 @@
     "founded": 1965,
     "source": "https://saff.com.sa/teams.php?id=1&season=26",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "sa-neom.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/saudi-arabia/neom/",
+        "license": "Non-commercial fan project",
+        "sha1": "a4ad3d0fbdc50645f9df6a904f1a5fd845d1f514"
+      }
+    ]
   },
   {
     "id": "sa-al-ula",
@@ -2116,7 +2557,15 @@
     "founded": null,
     "source": "https://ajel.sa/sports/league/yelo-league",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "sa-al-ula.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/saudi-arabia/al-ula/",
+        "license": "Non-commercial fan project",
+        "sha1": "cff3f7240c1039c4895803dc57a104aa85547a14"
+      }
+    ]
   },
   {
     "id": "sa-al-jabalain",
@@ -2130,21 +2579,15 @@
     "founded": null,
     "source": "https://ajel.sa/sports/league/yelo-league",
     "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-zulfi",
-    "en": "Al Zulfi",
-    "ar": "الزلفي",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi First Division League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://ajel.sa/sports/league/yelo-league",
-    "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "sa-al-jabalain.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/saudi-arabia/al-jabalain/",
+        "license": "Non-commercial fan project",
+        "sha1": "fac7825685a6c2520179d805d67db6a2c159aeff"
+      }
+    ]
   },
   {
     "id": "sa-al-wehda",
@@ -2158,7 +2601,15 @@
     "founded": null,
     "source": "https://ajel.sa/sports/league/yelo-league",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "sa-al-wehda.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/saudi-arabia/al-wehda/",
+        "license": "Non-commercial fan project",
+        "sha1": "bbe3c40cb0017210ebbfcf19db8b08e5c995a29b"
+      }
+    ]
   },
   {
     "id": "sa-al-najma",
@@ -2185,20 +2636,6 @@
     ]
   },
   {
-    "id": "sa-al-anwar",
-    "en": "Al Anwar",
-    "ar": "الأنوار",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi First Division League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://ajel.sa/sports/league/yelo-league",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
     "id": "sa-damac",
     "en": "Damac",
     "ar": "ضمك",
@@ -2210,7 +2647,15 @@
     "founded": null,
     "source": "https://ajel.sa/sports/league/yelo-league",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "sa-damac.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/saudi-arabia/damac/",
+        "license": "Non-commercial fan project",
+        "sha1": "595e05927e1a6200e3b7bf81f2d279ea135edc37"
+      }
+    ]
   },
   {
     "id": "sa-al-orobah",
@@ -2248,35 +2693,15 @@
     "founded": null,
     "source": "https://ajel.sa/sports/league/yelo-league",
     "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-tai",
-    "en": "Al Tai",
-    "ar": "الطائي",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi First Division League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://ajel.sa/sports/league/yelo-league",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-adalah",
-    "en": "Al Adalah",
-    "ar": "العدالة",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi First Division League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://ajel.sa/sports/league/yelo-league",
-    "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "sa-al-raed.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/saudi-arabia/al-raed/",
+        "license": "Non-commercial fan project",
+        "sha1": "82b40fc4b9c54aaaef0115264bbbe4fcc04462f3"
+      }
+    ]
   },
   {
     "id": "sa-al-akhdoud",
@@ -2290,63 +2715,15 @@
     "founded": null,
     "source": "https://ajel.sa/sports/league/yelo-league",
     "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-saqer",
-    "en": "Al Saqer",
-    "ar": "الصقر",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi First Division League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://ajel.sa/sports/league/yelo-league",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-hajer",
-    "en": "Hajer",
-    "ar": "هجر",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi First Division League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://ajel.sa/sports/league/yelo-league",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-jeddah",
-    "en": "Jeddah",
-    "ar": "جدة",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi First Division League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://ajel.sa/sports/league/yelo-league",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-jeel",
-    "en": "Al Jeel",
-    "ar": "الجيل",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi First Division League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://ajel.sa/sports/league/yelo-league",
-    "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "sa-al-akhdoud.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/saudi-arabia/al-okhdood/",
+        "license": "Non-commercial fan project",
+        "sha1": "3f074cf024e9eef175bfc082a8bd1decd4fd9f47"
+      }
+    ]
   },
   {
     "id": "sa-al-jandal",
@@ -2360,7 +2737,15 @@
     "founded": null,
     "source": "https://ajel.sa/sports/league/yelo-league",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "sa-al-jandal.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/saudi-arabia/al-jandal/",
+        "license": "Non-commercial fan project",
+        "sha1": "8b4f30aa1ce876f77c26f4cfe61a1da72f5d5f46"
+      }
+    ]
   },
   {
     "id": "sa-al-bukiryah",
@@ -2374,21 +2759,15 @@
     "founded": null,
     "source": "https://ajel.sa/sports/league/yelo-league",
     "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-entesar",
-    "en": "Al Entesar",
-    "ar": "الانتصار",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Second Division",
-    "stadium": null,
-    "founded": 1978,
-    "source": "https://saff.com.sa/teams.php?id=3&season=26",
-    "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "sa-al-bukiryah.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/saudi-arabia/al-bukayriyah/",
+        "license": "Non-commercial fan project",
+        "sha1": "096091904cf8ae5c195d17dadb3b9e2c6522a0fa"
+      }
+    ]
   },
   {
     "id": "sa-al-batin",
@@ -2402,119 +2781,15 @@
     "founded": 1979,
     "source": "https://saff.com.sa/teams.php?id=3&season=26",
     "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-taraji",
-    "en": "Al Taraji",
-    "ar": "الترجي",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Second Division",
-    "stadium": null,
-    "founded": 1981,
-    "source": "https://saff.com.sa/teams.php?id=3&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-jubail",
-    "en": "Al Jubail",
-    "ar": "الجبيل",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Second Division",
-    "stadium": null,
-    "founded": 1965,
-    "source": "https://saff.com.sa/teams.php?id=3&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-rawdah",
-    "en": "Al Rawdah",
-    "ar": "الروضة",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Second Division",
-    "stadium": null,
-    "founded": 1976,
-    "source": "https://saff.com.sa/teams.php?id=3&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-rayyan",
-    "en": "Al Rayyan (SA)",
-    "ar": "الريان السعودي",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Second Division",
-    "stadium": null,
-    "founded": 1980,
-    "source": "https://saff.com.sa/teams.php?id=3&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-sahel",
-    "en": "Al Sahel (SA)",
-    "ar": "الساحل السعودي",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Second Division",
-    "stadium": null,
-    "founded": 1979,
-    "source": "https://saff.com.sa/teams.php?id=3&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-sharq",
-    "en": "Al Sharq",
-    "ar": "الشرق",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Second Division",
-    "stadium": null,
-    "founded": 1962,
-    "source": "https://saff.com.sa/teams.php?id=3&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-shoulla",
-    "en": "Al Shoulla",
-    "ar": "الشعلة",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Second Division",
-    "stadium": null,
-    "founded": 1963,
-    "source": "https://saff.com.sa/teams.php?id=3&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-safa",
-    "en": "Al Safa",
-    "ar": "الصفا",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Second Division",
-    "stadium": null,
-    "founded": 1948,
-    "source": "https://saff.com.sa/teams.php?id=3&season=26",
-    "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "sa-al-batin.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/saudi-arabia/al-batin/",
+        "license": "Non-commercial fan project",
+        "sha1": "20044fef77bd1ff24658405e8bb990942fe2cc99"
+      }
+    ]
   },
   {
     "id": "sa-al-arabi",
@@ -2528,2429 +2803,15 @@
     "founded": 1958,
     "source": "https://saff.com.sa/teams.php?id=3&season=26",
     "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-ain",
-    "en": "Al Ain (SA)",
-    "ar": "العين السعودي",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Second Division",
-    "stadium": null,
-    "founded": 1978,
-    "source": "https://saff.com.sa/teams.php?id=3&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-ghouta",
-    "en": "Al Ghouta",
-    "ar": "الغوطة",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Second Division",
-    "stadium": null,
-    "founded": null,
-    "source": "https://saff.com.sa/teams.php?id=3&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-qalah",
-    "en": "Al Qalah",
-    "ar": "القلعة",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Second Division",
-    "stadium": null,
-    "founded": 1974,
-    "source": "https://saff.com.sa/teams.php?id=3&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-qawarah",
-    "en": "Al Qawarah",
-    "ar": "القوارة",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Second Division",
-    "stadium": null,
-    "founded": 2014,
-    "source": "https://saff.com.sa/teams.php?id=3&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-qous",
-    "en": "Al Qous",
-    "ar": "القوس",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Second Division",
-    "stadium": null,
-    "founded": 1984,
-    "source": "https://saff.com.sa/teams.php?id=3&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-kawkab",
-    "en": "Al Kawkab",
-    "ar": "الكوكب",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Second Division",
-    "stadium": null,
-    "founded": 1968,
-    "source": "https://saff.com.sa/teams.php?id=3&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-lewaa",
-    "en": "Al Lewaa",
-    "ar": "اللواء",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Second Division",
-    "stadium": null,
-    "founded": 1976,
-    "source": "https://saff.com.sa/teams.php?id=3&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-nojoom",
-    "en": "Al Nojoom",
-    "ar": "النجوم",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Second Division",
-    "stadium": null,
-    "founded": 1976,
-    "source": "https://saff.com.sa/teams.php?id=3&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-nairyah",
-    "en": "Al Nairyah",
-    "ar": "النعيرية",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Second Division",
-    "stadium": null,
-    "founded": null,
-    "source": "https://saff.com.sa/teams.php?id=3&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-huda",
-    "en": "Al Huda",
-    "ar": "الهدى",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Second Division",
-    "stadium": null,
-    "founded": null,
-    "source": "https://saff.com.sa/teams.php?id=3&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-washm",
-    "en": "Al Washm",
-    "ar": "الوشم",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Second Division",
-    "stadium": null,
-    "founded": 1967,
-    "source": "https://saff.com.sa/teams.php?id=3&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-baish",
-    "en": "Baish",
-    "ar": "بيش",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Second Division",
-    "stadium": null,
-    "founded": 1964,
-    "source": "https://saff.com.sa/teams.php?id=3&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-jubbah",
-    "en": "Jubbah",
-    "ar": "جبة",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Second Division",
-    "stadium": null,
-    "founded": 1978,
-    "source": "https://saff.com.sa/teams.php?id=3&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-jerash",
-    "en": "Jerash",
-    "ar": "جرش",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Second Division",
-    "stadium": null,
-    "founded": null,
-    "source": "https://saff.com.sa/teams.php?id=3&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-hottain",
-    "en": "Hottain",
-    "ar": "حطين",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Second Division",
-    "stadium": null,
-    "founded": 1976,
-    "source": "https://saff.com.sa/teams.php?id=3&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-arar",
-    "en": "Arar",
-    "ar": "عرعر",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Second Division",
-    "stadium": null,
-    "founded": 1976,
-    "source": "https://saff.com.sa/teams.php?id=3&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-afif",
-    "en": "Afif",
-    "ar": "عفيف",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Second Division",
-    "stadium": null,
-    "founded": 1976,
-    "source": "https://saff.com.sa/teams.php?id=3&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-qilwah",
-    "en": "Qilwah",
-    "ar": "قلوة",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Second Division",
-    "stadium": null,
-    "founded": 2015,
-    "source": "https://saff.com.sa/teams.php?id=3&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-mudhar",
-    "en": "Mudhar",
-    "ar": "مضر",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Second Division",
-    "stadium": null,
-    "founded": 1969,
-    "source": "https://saff.com.sa/teams.php?id=3&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-najran",
-    "en": "Najran",
-    "ar": "نجران",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Second Division",
-    "stadium": null,
-    "founded": 1980,
-    "source": "https://saff.com.sa/teams.php?id=3&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-wej",
-    "en": "Wej",
-    "ar": "وج",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Second Division",
-    "stadium": null,
-    "founded": 1976,
-    "source": "https://saff.com.sa/teams.php?id=3&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-ohod",
-    "en": "Ohod",
-    "ar": "أحد",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Third Division",
-    "stadium": null,
-    "founded": 1936,
-    "source": "https://saff.com.sa/teams.php?id=4&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-asyah",
-    "en": "Al Asyah",
-    "ar": "الأسياح",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Third Division",
-    "stadium": null,
-    "founded": 1979,
-    "source": "https://saff.com.sa/teams.php?id=4&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-ansar",
-    "en": "Al Ansar",
-    "ar": "الأنصار",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Third Division",
-    "stadium": null,
-    "founded": 1953,
-    "source": "https://saff.com.sa/teams.php?id=4&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-etemad",
-    "en": "Al Etemad",
-    "ar": "الإعتماد",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Third Division",
-    "stadium": null,
-    "founded": 1981,
-    "source": "https://saff.com.sa/teams.php?id=4&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-buteen",
-    "en": "Al Buteen",
-    "ar": "البطين",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Third Division",
-    "stadium": null,
-    "founded": 1981,
-    "source": "https://saff.com.sa/teams.php?id=4&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-taqadom",
-    "en": "Al Taqadom",
-    "ar": "التقدم",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Third Division",
-    "stadium": null,
-    "founded": 1972,
-    "source": "https://saff.com.sa/teams.php?id=4&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-hawra",
-    "en": "Al Hawra",
-    "ar": "الحوراء",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Third Division",
-    "stadium": null,
-    "founded": 1975,
-    "source": "https://saff.com.sa/teams.php?id=4&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-khaldi",
-    "en": "Al Khaldi",
-    "ar": "الخالدي",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Third Division",
-    "stadium": null,
-    "founded": 1976,
-    "source": "https://saff.com.sa/teams.php?id=4&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-dera",
-    "en": "Al Dera",
-    "ar": "الدرع",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Third Division",
-    "stadium": null,
-    "founded": 1976,
-    "source": "https://saff.com.sa/teams.php?id=4&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-dhahab",
-    "en": "Al Dhahab",
-    "ar": "الذهب",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Third Division",
-    "stadium": null,
-    "founded": 2014,
-    "source": "https://saff.com.sa/teams.php?id=4&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-sadd",
-    "en": "Al Sadd (SA)",
-    "ar": "السد السعودي",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Third Division",
-    "stadium": null,
-    "founded": 1979,
-    "source": "https://saff.com.sa/teams.php?id=4&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-salam",
-    "en": "Al Salam (SA)",
-    "ar": "السلام السعودي",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Third Division",
-    "stadium": null,
-    "founded": 1963,
-    "source": "https://saff.com.sa/teams.php?id=4&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-sulaymiyah",
-    "en": "Al Sulaymiyah",
-    "ar": "السلمية",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Third Division",
-    "stadium": null,
-    "founded": 1979,
-    "source": "https://saff.com.sa/teams.php?id=4&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-alamein",
-    "en": "Al Alamein",
-    "ar": "العلمين",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Third Division",
-    "stadium": null,
-    "founded": 1968,
-    "source": "https://saff.com.sa/teams.php?id=4&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-omran",
-    "en": "Al Omran",
-    "ar": "العمران",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Third Division",
-    "stadium": null,
-    "founded": 1964,
-    "source": "https://saff.com.sa/teams.php?id=4&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-oyoon",
-    "en": "Al Oyoon",
-    "ar": "العيون",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Third Division",
-    "stadium": null,
-    "founded": 1977,
-    "source": "https://saff.com.sa/teams.php?id=4&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-ghazwah",
-    "en": "Al Ghazwah",
-    "ar": "الغزوة",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Third Division",
-    "stadium": null,
-    "founded": null,
-    "source": "https://saff.com.sa/teams.php?id=4&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-faw",
-    "en": "Al Faw",
-    "ar": "الفاو",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Third Division",
-    "stadium": null,
-    "founded": 2015,
-    "source": "https://saff.com.sa/teams.php?id=4&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-fadl",
-    "en": "Al Fadl",
-    "ar": "الفضل",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Third Division",
-    "stadium": null,
-    "founded": 1975,
-    "source": "https://saff.com.sa/teams.php?id=4&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-qaisumah",
-    "en": "Al Qaisumah",
-    "ar": "القيصومة",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Third Division",
-    "stadium": null,
-    "founded": 1970,
-    "source": "https://saff.com.sa/teams.php?id=4&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-majd",
-    "en": "Al Majd",
-    "ar": "المجد",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Third Division",
-    "stadium": null,
-    "founded": 1957,
-    "source": "https://saff.com.sa/teams.php?id=4&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-mahmal",
-    "en": "Al Mahmal",
-    "ar": "المحمل",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Third Division",
-    "stadium": null,
-    "founded": null,
-    "source": "https://saff.com.sa/teams.php?id=4&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-maseef",
-    "en": "Al Maseef",
-    "ar": "المصيف",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Third Division",
-    "stadium": null,
-    "founded": 1984,
-    "source": "https://saff.com.sa/teams.php?id=4&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-najm-al-azraq",
-    "en": "Al Najm Al Azraq",
-    "ar": "النجم الأزرق",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Third Division",
-    "stadium": null,
-    "founded": 2022,
-    "source": "https://saff.com.sa/teams.php?id=4&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-nakheel",
-    "en": "Al Nakheel",
-    "ar": "النخل",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Third Division",
-    "stadium": null,
-    "founded": 1985,
-    "source": "https://saff.com.sa/teams.php?id=4&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-nahda",
-    "en": "Al Nahda (SA)",
-    "ar": "النهضة السعودي",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Third Division",
-    "stadium": null,
-    "founded": 1949,
-    "source": "https://saff.com.sa/teams.php?id=4&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-noor",
-    "en": "Al Noor",
-    "ar": "النور",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Third Division",
-    "stadium": null,
-    "founded": null,
-    "source": "https://saff.com.sa/teams.php?id=4&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-hilaliyah",
-    "en": "Al Hilaliyah",
-    "ar": "الهلالية",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Third Division",
-    "stadium": null,
-    "founded": 1981,
-    "source": "https://saff.com.sa/teams.php?id=4&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-watan",
-    "en": "Al Watan",
-    "ar": "الوطن",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Third Division",
-    "stadium": null,
-    "founded": 2014,
-    "source": "https://saff.com.sa/teams.php?id=4&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-watani",
-    "en": "Al Watani",
-    "ar": "الوطني",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Third Division",
-    "stadium": null,
-    "founded": null,
-    "source": "https://saff.com.sa/teams.php?id=4&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-yarmouk",
-    "en": "Al Yarmouk (SA)",
-    "ar": "اليرموك السعودي",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Third Division",
-    "stadium": null,
-    "founded": 1970,
-    "source": "https://saff.com.sa/teams.php?id=4&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-bisha",
-    "en": "Bisha",
-    "ar": "بيشة",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Third Division",
-    "stadium": null,
-    "founded": 1960,
-    "source": "https://saff.com.sa/teams.php?id=4&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-huraymila",
-    "en": "Huraymila",
-    "ar": "حريملاء",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Third Division",
-    "stadium": null,
-    "founded": 1978,
-    "source": "https://saff.com.sa/teams.php?id=4&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-radwa",
-    "en": "Radwa",
-    "ar": "رضوى",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Third Division",
-    "stadium": null,
-    "founded": 1966,
-    "source": "https://saff.com.sa/teams.php?id=4&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-sajir",
-    "en": "Sajir",
-    "ar": "ساجر",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Third Division",
-    "stadium": null,
-    "founded": 1974,
-    "source": "https://saff.com.sa/teams.php?id=4&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-sharurah",
-    "en": "Sharurah",
-    "ar": "شرورة",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Third Division",
-    "stadium": null,
-    "founded": 1976,
-    "source": "https://saff.com.sa/teams.php?id=4&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-tuwaiq",
-    "en": "Tuwaiq",
-    "ar": "طويق",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Third Division",
-    "stadium": null,
-    "founded": null,
-    "source": "https://saff.com.sa/teams.php?id=4&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-qaryat-al-ulya",
-    "en": "Qaryat Al Ulya",
-    "ar": "قرية العليا",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Third Division",
-    "stadium": null,
-    "founded": 1977,
-    "source": "https://saff.com.sa/teams.php?id=4&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-muhayil",
-    "en": "Muhayil",
-    "ar": "محايل",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Third Division",
-    "stadium": null,
-    "founded": 1979,
-    "source": "https://saff.com.sa/teams.php?id=4&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-muneef",
-    "en": "Muneef",
-    "ar": "منيف",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Third Division",
-    "stadium": null,
-    "founded": 1963,
-    "source": "https://saff.com.sa/teams.php?id=4&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-ushaiqer",
-    "en": "Ushaiqer",
-    "ar": "أشيقر",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 1982,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-alma",
-    "en": "Alma",
-    "ar": "ألمع",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 2014,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-artawi",
-    "en": "Al Artawi",
-    "ar": "الأرطاوي",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 1976,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-aghar",
-    "en": "Al Aghar",
-    "ar": "الأغر",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 1978,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-amjad",
-    "en": "Al Amjad",
-    "ar": "الأمجاد",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 1974,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-ibtisam",
-    "en": "Al Ibtisam",
-    "ar": "الإبتسام",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 1968,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-intilaq",
-    "en": "Al Intilaq",
-    "ar": "الإنطلاق",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 1984,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-baha",
-    "en": "Al Baha",
-    "ar": "الباحة",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 1976,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-bajadiyah",
-    "en": "Al Bajadiyah",
-    "ar": "البجادية",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 2015,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-badayea",
-    "en": "Al Badayea",
-    "ar": "البدائع",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 1965,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-bashaer",
-    "en": "Al Bashaer (SA)",
-    "ar": "البشائر السعودي",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 2022,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-tadhamon",
-    "en": "Al Tadhamon",
-    "ar": "التضامن السعودي",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 1976,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-tuhami",
-    "en": "Al Tuhami",
-    "ar": "التهامي",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 1948,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-tobad",
-    "en": "Al Tobad",
-    "ar": "التوباد",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 1977,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-thuqbah",
-    "en": "Al Thuqbah",
-    "ar": "الثقبة",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 1973,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-jazira",
-    "en": "Al Jazira (SA)",
-    "ar": "الجزيرة السعودي",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 1966,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-hait",
-    "en": "Al Hait",
-    "ar": "الحائط",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 1976,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-hijaz",
-    "en": "Al Hijaz",
-    "ar": "الحجاز",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 1980,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-hariq",
-    "en": "Al Hariq",
-    "ar": "الحريق",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 1976,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-hamada",
-    "en": "Al Hamada",
-    "ar": "الحمادة",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 1971,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-khabra",
-    "en": "Al Khabra",
-    "ar": "الخبراء",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 1982,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-khuwaildiyah",
-    "en": "Al Khuwaildiyah",
-    "ar": "الخويلدية",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 1978,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-zaytoon",
-    "en": "Al Zaytoon",
-    "ar": "الزيتون",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 1975,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-sir",
-    "en": "Al Sir",
-    "ar": "السر",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 1977,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-sarawat",
-    "en": "Al Sarawat",
-    "ar": "السروات",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 1976,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-shorouq",
-    "en": "Al Shorouq",
-    "ar": "الشروق",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 1981,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-shubah",
-    "en": "Al Shubah",
-    "ar": "الشعبة",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 2024,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-sahari",
-    "en": "Al Sahari",
-    "ar": "الصحاري",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 1981,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-sawari",
-    "en": "Al Sawari",
-    "ar": "الصواري",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 1980,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-taraf",
-    "en": "Al Taraf",
-    "ar": "الطرف",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 1984,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-ardh",
-    "en": "Al Ardh",
-    "ar": "العرض",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 1971,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-areen",
-    "en": "Al Areen",
-    "ar": "العرين",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 1976,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-farooq",
-    "en": "Al Farooq",
-    "ar": "الفاروق",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 2014,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-fursan",
-    "en": "Al Fursan",
-    "ar": "الفرسان",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 1981,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-qarah",
-    "en": "Al Qarah",
-    "ar": "القارة",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 1976,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-qurayyat",
-    "en": "Al Qurayyat",
-    "ar": "القريات",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 1975,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-qunfudhah",
-    "en": "Al Qunfudhah",
-    "ar": "القنفذة",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 1976,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-laith",
-    "en": "Al Laith",
-    "ar": "الليث",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 1984,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-mujazzal",
-    "en": "Al Mujazzal",
-    "ar": "المجزل",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 1975,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-muheet",
-    "en": "Al Muheet",
-    "ar": "المحيط",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 1977,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-muzahmiyah",
-    "en": "Al Muzahmiyah",
-    "ar": "المزاحمية",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": null,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-hidayah",
-    "en": "Al Hidayah",
-    "ar": "الهداية",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 1956,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-wadi",
-    "en": "Al Wadi",
-    "ar": "الوادي",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": null,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-waseel",
-    "en": "Al Waseel",
-    "ar": "الوصيل",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 1978,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-al-waad",
-    "en": "Al Waad",
-    "ar": "الوعد",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 1976,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-buqayq",
-    "en": "Buqayq",
-    "ar": "بقيق",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 2015,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-tayma",
-    "en": "Tayma",
-    "ar": "تيماء",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 1984,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-thahlan",
-    "en": "Thahlan",
-    "ar": "ثهلان",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 1979,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-habuna",
-    "en": "Habuna",
-    "ar": "حبونا",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 2015,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-hira",
-    "en": "Hira",
-    "ar": "حراء",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 1968,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-haql",
-    "en": "Haql",
-    "ar": "حقل",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 2015,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-khaybar",
-    "en": "Khaybar",
-    "ar": "خيبر",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 2015,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-ras-tanura",
-    "en": "Ras Tanura",
-    "ar": "رأس تنورة",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": null,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-riyadh-al-khabra",
-    "en": "Riyadh Al Khabra",
-    "ar": "رياض الخبراء",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 1974,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-sdoos",
-    "en": "Sdoos",
-    "ar": "سدوس",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 1982,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-sudair",
-    "en": "Sudair",
-    "ar": "سدير",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": null,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-sumaira",
-    "en": "Sumaira",
-    "ar": "سميراء",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 2015,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-duba",
-    "en": "Duba",
-    "ar": "ضباء",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": null,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-tabarjal",
-    "en": "Tabarjal",
-    "ar": "طبرجل",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 2014,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-okaz",
-    "en": "Okaz",
-    "ar": "عكاظ",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 1968,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-fayd",
-    "en": "Fayd",
-    "ar": "فيد",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": null,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-fayfa",
-    "en": "Fayfa",
-    "ar": "فيفا",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 2015,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-qifar",
-    "en": "Qifar",
-    "ar": "قفار",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 1986,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-kumait",
-    "en": "Kumait",
-    "ar": "كميت",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 1978,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-masadah",
-    "en": "Masadah",
-    "ar": "مصدة",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": 1978,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "sa-najd",
-    "en": "Najd",
-    "ar": "نجد",
-    "aliases": [],
-    "country": "SA",
-    "region": "GCC",
-    "league": "Saudi Fourth Division",
-    "stadium": null,
-    "founded": null,
-    "source": "https://saff.com.sa/teams.php?id=5&season=26",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "om-bahla-club",
-    "en": "Bahla Club",
-    "ar": "بهلاء",
-    "aliases": [],
-    "country": "OM",
-    "region": "GCC",
-    "league": "Oman Professional League",
-    "stadium": "Nizwa Sport Complex",
-    "founded": 1971,
-    "source": "https://en.wikipedia.org/wiki/Bahla_Club",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "om-al-nasr-sc-salalah",
-    "en": "Al-Nasr SC (Salalah)",
-    "ar": "النصر العماني",
-    "aliases": [],
-    "country": "OM",
-    "region": "GCC",
-    "league": "Oman Professional League",
-    "stadium": null,
-    "founded": 1970,
-    "source": "https://en.wikipedia.org/wiki/Al-Nasr_SC_(Salalah)",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "om-al-shabab-sc-seeb",
-    "en": "Al-Shabab SC (Seeb)",
-    "ar": "الشباب العماني",
-    "aliases": [],
-    "country": "OM",
-    "region": "GCC",
-    "league": "Oman Professional League",
-    "stadium": null,
-    "founded": 2003,
-    "source": "https://en.wikipedia.org/wiki/Al-Shabab_SC_(Seeb)",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "om-saham-club",
-    "en": "Saham Club",
-    "ar": "صحم",
-    "aliases": [],
-    "country": "OM",
-    "region": "GCC",
-    "league": "Oman Professional League",
-    "stadium": null,
-    "founded": 1972,
-    "source": "https://en.wikipedia.org/wiki/Saham_Club",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "om-fanja",
-    "en": "Fanja",
-    "ar": "فنجاء",
-    "aliases": [],
-    "country": "OM",
-    "region": "GCC",
-    "league": "Oman Professional League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/jindal-league-2026-2027/81232",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "om-ibri",
-    "en": "Ibri",
-    "ar": "عبري",
-    "aliases": [],
-    "country": "OM",
-    "region": "GCC",
-    "league": "Oman Professional League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/jindal-league-2026-2027/81232",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "om-oman-club",
-    "en": "Oman Club",
-    "ar": "عمان",
-    "aliases": [],
-    "country": "OM",
-    "region": "GCC",
-    "league": "Oman Professional League",
-    "stadium": null,
-    "founded": 1942,
-    "source": "https://en.wikipedia.org/wiki/Oman_Club",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "om-al-mussanah",
-    "en": "Al Mussanah",
-    "ar": "المصنعة",
-    "aliases": [],
-    "country": "OM",
-    "region": "GCC",
-    "league": "Oman Professional League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/jindal-league-2026-2027/81232",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "om-sur-sc",
-    "en": "Sur SC",
-    "ar": "صور",
-    "aliases": [],
-    "country": "OM",
-    "region": "GCC",
-    "league": "Oman Professional League",
-    "stadium": null,
-    "founded": 1969,
-    "source": "https://en.wikipedia.org/wiki/Sur_SC",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "om-sohar-sc",
-    "en": "Sohar SC",
-    "ar": "صحار",
-    "aliases": [],
-    "country": "OM",
-    "region": "GCC",
-    "league": "Oman Professional League",
-    "stadium": null,
-    "founded": 1972,
-    "source": "https://en.wikipedia.org/wiki/Sohar_SC",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "om-samail",
-    "en": "Samail",
-    "ar": "سمائل",
-    "aliases": [],
-    "country": "OM",
-    "region": "GCC",
-    "league": "Oman Professional League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/jindal-league-2026-2027/81232",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "om-bidiyah",
-    "en": "Bidiyah",
-    "ar": "بدية",
-    "aliases": [],
-    "country": "OM",
-    "region": "GCC",
-    "league": "Oman First Division League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/first-division-league-2026-2027/81600",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "om-al-tali-aa",
-    "en": "Al Tali'aa",
-    "ar": "الطليعة",
-    "aliases": [],
-    "country": "OM",
-    "region": "GCC",
-    "league": "Oman First Division League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/first-division-league-2026-2027/81600",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "om-al-suwaiq",
-    "en": "Al Suwaiq",
-    "ar": "السويق",
-    "aliases": [],
-    "country": "OM",
-    "region": "GCC",
-    "league": "Oman First Division League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/first-division-league-2026-2027/81600",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "om-al-mudhaibi",
-    "en": "Al Mudhaibi",
-    "ar": "المضيبي",
-    "aliases": [],
-    "country": "OM",
-    "region": "GCC",
-    "league": "Oman First Division League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/first-division-league-2026-2027/81600",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "om-majees",
-    "en": "Majees",
-    "ar": "مجيس",
-    "aliases": [],
-    "country": "OM",
-    "region": "GCC",
-    "league": "Oman First Division League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/first-division-league-2026-2027/81600",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "om-muscat",
-    "en": "Muscat",
-    "ar": "مسقط",
-    "aliases": [],
-    "country": "OM",
-    "region": "GCC",
-    "league": "Oman First Division League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/first-division-league-2026-2027/81600",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "om-nizwa",
-    "en": "Nizwa",
-    "ar": "نزوى",
-    "aliases": [],
-    "country": "OM",
-    "region": "GCC",
-    "league": "Oman First Division League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/first-division-league-2026-2027/81600",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "om-al-wahda",
-    "en": "Al Wahda",
-    "ar": "الوحدة العماني",
-    "aliases": [],
-    "country": "OM",
-    "region": "GCC",
-    "league": "Oman First Division League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/first-division-league-2026-2027/81600",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "om-al-oruba",
-    "en": "Al Oruba",
-    "ar": "العروبة العماني",
-    "aliases": [],
-    "country": "OM",
-    "region": "GCC",
-    "league": "Oman First Division League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/first-division-league-2026-2027/81600",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "om-izki",
-    "en": "Izki",
-    "ar": "إزكي",
-    "aliases": [],
-    "country": "OM",
-    "region": "GCC",
-    "league": null,
-    "stadium": null,
-    "founded": null,
-    "source": "https://www.mcsy.gov.om/clubs",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "om-dhank",
-    "en": "Dhank",
-    "ar": "ضنك",
-    "aliases": [],
-    "country": "OM",
-    "region": "GCC",
-    "league": null,
-    "stadium": null,
-    "founded": null,
-    "source": "https://www.mcsy.gov.om/clubs",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "om-al-amerat",
-    "en": "Al Amerat",
-    "ar": "العامرات",
-    "aliases": [],
-    "country": "OM",
-    "region": "GCC",
-    "league": null,
-    "stadium": null,
-    "founded": null,
-    "source": "https://www.mcsy.gov.om/clubs",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "om-madha",
-    "en": "Madha",
-    "ar": "مدحاء",
-    "aliases": [],
-    "country": "OM",
-    "region": "GCC",
-    "league": null,
-    "stadium": null,
-    "founded": null,
-    "source": "https://www.mcsy.gov.om/clubs",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "om-dibba",
-    "en": "Dibba",
-    "ar": "دبا",
-    "aliases": [],
-    "country": "OM",
-    "region": "GCC",
-    "league": null,
-    "stadium": null,
-    "founded": null,
-    "source": "https://www.mcsy.gov.om/clubs",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "om-khasab",
-    "en": "Khasab",
-    "ar": "خصب",
-    "aliases": [],
-    "country": "OM",
-    "region": "GCC",
-    "league": null,
-    "stadium": null,
-    "founded": null,
-    "source": "https://www.mcsy.gov.om/clubs",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "om-bukha",
-    "en": "Bukha",
-    "ar": "بخاء",
-    "aliases": [],
-    "country": "OM",
-    "region": "GCC",
-    "league": null,
-    "stadium": null,
-    "founded": null,
-    "source": "https://www.mcsy.gov.om/clubs",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "om-qurayyat",
-    "en": "Qurayyat",
-    "ar": "قريات",
-    "aliases": [],
-    "country": "OM",
-    "region": "GCC",
-    "league": null,
-    "stadium": null,
-    "founded": null,
-    "source": "https://www.mcsy.gov.om/clubs",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "om-boushar",
-    "en": "Boushar",
-    "ar": "بوشر",
-    "aliases": [],
-    "country": "OM",
-    "region": "GCC",
-    "league": null,
-    "stadium": null,
-    "founded": null,
-    "source": "https://www.mcsy.gov.om/clubs",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "om-ahli-sidab",
-    "en": "Ahli Sidab",
-    "ar": "أهلي سداب",
-    "aliases": [],
-    "country": "OM",
-    "region": "GCC",
-    "league": null,
-    "stadium": null,
-    "founded": null,
-    "source": "https://www.mcsy.gov.om/clubs",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "om-mirbat",
-    "en": "Mirbat",
-    "ar": "مرباط",
-    "aliases": [],
-    "country": "OM",
-    "region": "GCC",
-    "league": null,
-    "stadium": null,
-    "founded": null,
-    "source": "https://www.mcsy.gov.om/clubs",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "om-salalah",
-    "en": "Salalah",
-    "ar": "صلالة",
-    "aliases": [],
-    "country": "OM",
-    "region": "GCC",
-    "league": null,
-    "stadium": null,
-    "founded": null,
-    "source": "https://www.mcsy.gov.om/clubs",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "om-al-ittihad",
-    "en": "Al Ittihad (OM)",
-    "ar": "الاتحاد العماني",
-    "aliases": [],
-    "country": "OM",
-    "region": "GCC",
-    "league": null,
-    "stadium": null,
-    "founded": null,
-    "source": "https://www.mcsy.gov.om/clubs",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "om-al-salam",
-    "en": "Al Salam (OM)",
-    "ar": "السلام العماني",
-    "aliases": [],
-    "country": "OM",
-    "region": "GCC",
-    "league": null,
-    "stadium": null,
-    "founded": null,
-    "source": "https://www.mcsy.gov.om/clubs",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "om-al-khaburah-club",
-    "en": "Al-Khaburah Club",
-    "ar": "الخابورة",
-    "aliases": [],
-    "country": "OM",
-    "region": "GCC",
-    "league": null,
-    "stadium": null,
-    "founded": 1972,
-    "source": "https://en.wikipedia.org/wiki/Al-Khaburah_Club",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "om-masirah",
-    "en": "Masirah",
-    "ar": "مصيرة",
-    "aliases": [],
-    "country": "OM",
-    "region": "GCC",
-    "league": null,
-    "stadium": null,
-    "founded": null,
-    "source": "https://www.mcsy.gov.om/clubs",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "om-jaalan",
-    "en": "Jaalan",
-    "ar": "جعلان",
-    "aliases": [],
-    "country": "OM",
-    "region": "GCC",
-    "league": null,
-    "stadium": null,
-    "founded": null,
-    "source": "https://www.mcsy.gov.om/clubs",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "om-al-kamel-and-al-wafi",
-    "en": "Al Kamel and Al Wafi",
-    "ar": "الكامل والوافي",
-    "aliases": [],
-    "country": "OM",
-    "region": "GCC",
-    "league": null,
-    "stadium": null,
-    "founded": null,
-    "source": "https://www.mcsy.gov.om/clubs",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "om-al-hamra",
-    "en": "Al Hamra",
-    "ar": "الحمراء",
-    "aliases": [],
-    "country": "OM",
-    "region": "GCC",
-    "league": null,
-    "stadium": null,
-    "founded": null,
-    "source": "https://www.mcsy.gov.om/clubs",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "om-al-wusta",
-    "en": "Al Wusta",
-    "ar": "الوسطى",
-    "aliases": [],
-    "country": "OM",
-    "region": "GCC",
-    "league": null,
-    "stadium": null,
-    "founded": null,
-    "source": "https://www.mcsy.gov.om/clubs",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "om-yanqul",
-    "en": "Yanqul",
-    "ar": "ينقل",
-    "aliases": [],
-    "country": "OM",
-    "region": "GCC",
-    "league": null,
-    "stadium": null,
-    "founded": null,
-    "source": "https://www.mcsy.gov.om/clubs",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "om-al-bashaer",
-    "en": "Al Bashaer (OM)",
-    "ar": "البشائر العماني",
-    "aliases": [],
-    "country": "OM",
-    "region": "GCC",
-    "league": null,
-    "stadium": null,
-    "founded": null,
-    "source": "https://www.mcsy.gov.om/clubs",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "om-al-ettifaq",
-    "en": "Al Ettifaq (OM)",
-    "ar": "الاتفاق العماني",
-    "aliases": [],
-    "country": "OM",
-    "region": "GCC",
-    "league": null,
-    "stadium": null,
-    "founded": null,
-    "source": "https://www.mcsy.gov.om/clubs",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "om-al-rustaq-club",
-    "en": "Al Rustaq Club",
-    "ar": "الرستاق",
-    "aliases": [],
-    "country": "OM",
-    "region": "GCC",
-    "league": null,
-    "stadium": null,
-    "founded": 1986,
-    "source": "https://en.wikipedia.org/wiki/Al_Rustaq_Club",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "kw-al-fahaheel-sc",
-    "en": "Al-Fahaheel SC",
-    "ar": "الفحيحيل",
-    "aliases": [],
-    "country": "KW",
-    "region": "GCC",
-    "league": "Kuwait Premier League",
-    "stadium": null,
-    "founded": 1964,
-    "source": "https://en.wikipedia.org/wiki/Al-Fahaheel_SC",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "kw-al-jahra",
-    "en": "Al Jahra",
-    "ar": "الجهراء",
-    "aliases": [],
-    "country": "KW",
-    "region": "GCC",
-    "league": "Kuwait Premier League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/zain-league-2026-2027/81301",
-    "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "sa-al-arabi.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/saudi-arabia/al-arabi/",
+        "license": "Non-commercial fan project",
+        "sha1": "3a8bb3b1afec7a5fe5f83c57655765a59597cd49"
+      }
+    ]
   },
   {
     "id": "kw-kazma",
@@ -4964,191 +2825,15 @@
     "founded": null,
     "source": "https://globalsportsarchive.com/en/soccer/competition/zain-league-2026-2027/81301",
     "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "kw-al-nasr-sc-kuwait",
-    "en": "Al-Nasr SC (Kuwait)",
-    "ar": "النصر الكويتي",
-    "aliases": [],
-    "country": "KW",
-    "region": "GCC",
-    "league": "Kuwait Premier League",
-    "stadium": "Ali Sabah Al-Salem Stadium",
-    "founded": 1965,
-    "source": "https://en.wikipedia.org/wiki/Al-Nasr_SC_(Kuwait)",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "kw-al-sahel",
-    "en": "Al Sahel (KW)",
-    "ar": "الساحل الكويتي",
-    "aliases": [],
-    "country": "KW",
-    "region": "GCC",
-    "league": "Kuwait Premier League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/zain-league-2026-2027/81301",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "kw-al-salmiya-club",
-    "en": "Al Salmiya Club",
-    "ar": "السالمية",
-    "aliases": [],
-    "country": "KW",
-    "region": "GCC",
-    "league": "Kuwait Premier League",
-    "stadium": null,
-    "founded": 1964,
-    "source": "https://en.wikipedia.org/wiki/Al_Salmiya_Club",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "kw-al-shabab",
-    "en": "Al Shabab (KW)",
-    "ar": "الشباب الكويتي",
-    "aliases": [],
-    "country": "KW",
-    "region": "GCC",
-    "league": "Kuwait Premier League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/zain-league-2026-2027/81301",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "kw-sulaibikhat-sc",
-    "en": "Sulaibikhat SC",
-    "ar": "الصليبيخات",
-    "aliases": [],
-    "country": "KW",
-    "region": "GCC",
-    "league": "Kuwait Premier League",
-    "stadium": null,
-    "founded": 1972,
-    "source": "https://en.wikipedia.org/wiki/Sulaibikhat_SC",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "kw-al-tadhamon-sc",
-    "en": "Al Tadhamon SC",
-    "ar": "التضامن الكويتي",
-    "aliases": [],
-    "country": "KW",
-    "region": "GCC",
-    "league": "Kuwait Premier League",
-    "stadium": null,
-    "founded": 1931,
-    "source": "https://en.wikipedia.org/wiki/Al_Tadhamon_SC",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "kw-burgan-sc",
-    "en": "Burgan SC",
-    "ar": "برقان",
-    "aliases": [],
-    "country": "KW",
-    "region": "GCC",
-    "league": "Kuwaiti Division One",
-    "stadium": null,
-    "founded": 2007,
-    "source": "https://en.wikipedia.org/wiki/Burgan_SC",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "kw-ittihad-al-shorta-sc",
-    "en": "Ittihad Al-Shorta SC",
-    "ar": "اتحاد الشرطة",
-    "aliases": [
-      "Al Ittihad Kuwait"
-    ],
-    "country": "KW",
-    "region": "GCC",
-    "league": "Kuwaiti Division One",
-    "stadium": null,
-    "founded": 2026,
-    "source": "https://en.wikipedia.org/wiki/Ittihad_Al-Shorta_SC",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "kw-al-jazeera-fc",
-    "en": "Al-Jazeera FC",
-    "ar": "الجزيرة الكويتي",
-    "aliases": [],
-    "country": "KW",
-    "region": "GCC",
-    "league": "Kuwaiti Division One",
-    "stadium": "Al-Ahmadi Stadium",
-    "founded": 2025,
-    "source": "https://en.wikipedia.org/wiki/Al-Jazeera_FC",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "kw-khaitan-sporting-club",
-    "en": "Khaitan Sporting Club",
-    "ar": "خيطان",
-    "aliases": [],
-    "country": "KW",
-    "region": "GCC",
-    "league": "Kuwaiti Division One",
-    "stadium": null,
-    "founded": 1965,
-    "source": "https://en.wikipedia.org/wiki/Khaitan_Sporting_Club",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "kw-al-shamiya-fc",
-    "en": "Al-Shamiya FC",
-    "ar": "الشامية",
-    "aliases": [],
-    "country": "KW",
-    "region": "GCC",
-    "league": "Kuwaiti Division One",
-    "stadium": null,
-    "founded": 2025,
-    "source": "https://en.wikipedia.org/wiki/Al-Shamiya_FC",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "kw-sporty-fc",
-    "en": "Sporty FC",
-    "ar": "سبورتي",
-    "aliases": [],
-    "country": "KW",
-    "region": "GCC",
-    "league": "Kuwaiti Division One",
-    "stadium": null,
-    "founded": 2024,
-    "source": "https://en.wikipedia.org/wiki/Sporty_FC",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "kw-al-yarmouk",
-    "en": "Al Yarmouk (KW)",
-    "ar": "اليرموك الكويتي",
-    "aliases": [],
-    "country": "KW",
-    "region": "GCC",
-    "league": "Kuwaiti Division One",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/zain-first-division-2026-2027/81880",
-    "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "kw-kazma.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/kuwait/kazma-sc/",
+        "license": "Non-commercial fan project",
+        "sha1": "e83b2cb19f7985c792332c8cde32ded8e4cac652"
+      }
+    ]
   },
   {
     "id": "qa-al-ahli-sc-doha",
@@ -5162,7 +2847,15 @@
     "founded": 1950,
     "source": "https://en.wikipedia.org/wiki/Al_Ahli_SC_(Doha)",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "qa-al-ahli-sc-doha.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/qatar/al-ahli/",
+        "license": "Non-commercial fan project",
+        "sha1": "51cb0e46756783d369a58fce94ed99d1caba23a5"
+      }
+    ]
   },
   {
     "id": "qa-al-arabi-sc-qatar",
@@ -5176,7 +2869,15 @@
     "founded": 1952,
     "source": "https://en.wikipedia.org/wiki/Al-Arabi_SC_(Qatar)",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "qa-al-arabi-sc-qatar.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/qatar/al-arabi/",
+        "license": "Non-commercial fan project",
+        "sha1": "aa4a4d48b95270f5edfd1746c5ea3c834b5c7692"
+      }
+    ]
   },
   {
     "id": "qa-al-gharafa-sc",
@@ -5190,7 +2891,15 @@
     "founded": 1979,
     "source": "https://en.wikipedia.org/wiki/Al-Gharafa_SC",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "qa-al-gharafa-sc.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/qatar/al-gharafa/",
+        "license": "Non-commercial fan project",
+        "sha1": "0f6be3ad09bb89ac766788d929862a40fd945d17"
+      }
+    ]
   },
   {
     "id": "qa-al-sailiya-sc",
@@ -5204,7 +2913,15 @@
     "founded": 1995,
     "source": "https://en.wikipedia.org/wiki/Al-Sailiya_SC",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "qa-al-sailiya-sc.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/qatar/al-sailiya/",
+        "license": "Non-commercial fan project",
+        "sha1": "ec123cadc0d57a0fbf1d94bd82a05d6fdf8a2740"
+      }
+    ]
   },
   {
     "id": "qa-al-shahaniya-sc",
@@ -5218,7 +2935,15 @@
     "founded": 1996,
     "source": "https://en.wikipedia.org/wiki/Al_Shahaniya_SC",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "qa-al-shahaniya-sc.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/qatar/al-shahania/",
+        "license": "Non-commercial fan project",
+        "sha1": "6bd700fe9021cf39943c21a1dc97176efffc3c07"
+      }
+    ]
   },
   {
     "id": "qa-al-shamal-sc",
@@ -5232,7 +2957,15 @@
     "founded": 1980,
     "source": "https://en.wikipedia.org/wiki/Al-Shamal_SC",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "qa-al-shamal-sc.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/qatar/al-shamal/",
+        "license": "Non-commercial fan project",
+        "sha1": "56c8f3da9ae942c514c662c70a7138e1970cc460"
+      }
+    ]
   },
   {
     "id": "qa-al-wakrah-sc",
@@ -5246,7 +2979,15 @@
     "founded": 1959,
     "source": "https://en.wikipedia.org/wiki/Al-Wakrah_SC",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "qa-al-wakrah-sc.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/qatar/al-wakrah/",
+        "license": "Non-commercial fan project",
+        "sha1": "b252d89c4a2cf4f7eacede7b3419bc5b6ad041cd"
+      }
+    ]
   },
   {
     "id": "qa-qatar-sc",
@@ -5284,7 +3025,15 @@
     "founded": 2014,
     "source": "https://en.wikipedia.org/wiki/Lusail_SC",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "qa-lusail-sc.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/qatar/lusail/",
+        "license": "Non-commercial fan project",
+        "sha1": "9a51e43bb12a05e0255cb35fe509c4718b9b64c9"
+      }
+    ]
   },
   {
     "id": "qa-al-khor-sports-club",
@@ -5298,7 +3047,15 @@
     "founded": 1961,
     "source": "https://en.wikipedia.org/wiki/Al-Khor_Sports_Club",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "qa-al-khor-sports-club.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/qatar/al-khor/",
+        "license": "Non-commercial fan project",
+        "sha1": "2a8d20ddf87dd1c82c0bf7fd1c723f0f65bfa87a"
+      }
+    ]
   },
   {
     "id": "qa-al-markhiya-sports-club",
@@ -5312,7 +3069,15 @@
     "founded": 1995,
     "source": "https://en.wikipedia.org/wiki/Al-Markhiya_Sports_Club",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "qa-al-markhiya-sports-club.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/qatar/al-markhiya/",
+        "license": "Non-commercial fan project",
+        "sha1": "095510981b273576acde0187f216eaf5364f2ba9"
+      }
+    ]
   },
   {
     "id": "qa-al-bidda-sc",
@@ -5326,7 +3091,15 @@
     "founded": 2015,
     "source": "https://en.wikipedia.org/wiki/Al_Bidda_SC",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "qa-al-bidda-sc.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/qatar/al-bidda/",
+        "license": "Non-commercial fan project",
+        "sha1": "1062a1ffe81369627b2e0ee94c77755cc7a94a94"
+      }
+    ]
   },
   {
     "id": "qa-al-mesaimeer-sports-club",
@@ -5340,7 +3113,15 @@
     "founded": 1996,
     "source": "https://en.wikipedia.org/wiki/Al-Mesaimeer_Sports_Club",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "qa-al-mesaimeer-sports-club.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/qatar/mesaimeer/",
+        "license": "Non-commercial fan project",
+        "sha1": "655271bf90e751b98885c7f6438e92d0d2665dbe"
+      }
+    ]
   },
   {
     "id": "qa-al-mu-aidar-sports-club",
@@ -5354,7 +3135,15 @@
     "founded": 1996,
     "source": "https://en.wikipedia.org/wiki/Al-Mu'aidar_Sports_Club",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "qa-al-mu-aidar-sports-club.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/qatar/al-muaidar/",
+        "license": "Non-commercial fan project",
+        "sha1": "11c1f873c62ece12d5b28b38768b7de05c97b5e2"
+      }
+    ]
   },
   {
     "id": "qa-al-kharaitiyat-sc",
@@ -5368,7 +3157,15 @@
     "founded": 1996,
     "source": "https://en.wikipedia.org/wiki/Al_Kharaitiyat_SC",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "qa-al-kharaitiyat-sc.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/qatar/al-khuraitiat/",
+        "license": "Non-commercial fan project",
+        "sha1": "39debf929459551f31997ec2b583380767f0c4ca"
+      }
+    ]
   },
   {
     "id": "qa-umm-salal-sport-club",
@@ -5382,7 +3179,15 @@
     "founded": 1979,
     "source": "https://en.wikipedia.org/wiki/Umm_Salal_Sport_Club",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "qa-umm-salal-sport-club.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/qatar/umm-salal/",
+        "license": "Non-commercial fan project",
+        "sha1": "955832d34add389f5dfdb8cf5e2530916e93a118"
+      }
+    ]
   },
   {
     "id": "qa-al-waab",
@@ -5396,77 +3201,15 @@
     "founded": null,
     "source": "https://www.qsl.qa/en/news/qatar-stars-league-announces-qsl-2-league-schedule-2026-2027-season",
     "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "bh-a-ali",
-    "en": "A'Ali",
-    "ar": "عالي",
-    "aliases": [],
-    "country": "BH",
-    "region": "GCC",
-    "league": "Bahraini Premier League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/nasser-bin-hamad-premier-league-2026-2027/81309",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "bh-al-ahli",
-    "en": "Al Ahli (BH)",
-    "ar": "الأهلي البحريني",
-    "aliases": [],
-    "country": "BH",
-    "region": "GCC",
-    "league": "Bahraini Premier League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/nasser-bin-hamad-premier-league-2026-2027/81309",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "bh-al-hadd-club",
-    "en": "Al Hadd Club",
-    "ar": "الحد",
-    "aliases": [],
-    "country": "BH",
-    "region": "GCC",
-    "league": "Bahraini Premier League",
-    "stadium": null,
-    "founded": 1945,
-    "source": "https://en.wikipedia.org/wiki/Al_Hadd_Club",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "bh-al-ittifaq",
-    "en": "Al Ittifaq",
-    "ar": "الاتفاق البحريني",
-    "aliases": [],
-    "country": "BH",
-    "region": "GCC",
-    "league": "Bahraini Premier League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/nasser-bin-hamad-premier-league-2026-2027/81309",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "bh-al-khaldiya-sc",
-    "en": "Al-Khaldiya SC",
-    "ar": "الخالدية",
-    "aliases": [],
-    "country": "BH",
-    "region": "GCC",
-    "league": "Bahraini Premier League",
-    "stadium": null,
-    "founded": 2020,
-    "source": "https://en.wikipedia.org/wiki/Al-Khaldiya_SC",
-    "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "qa-al-waab.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/qatar/al-waab/",
+        "license": "Non-commercial fan project",
+        "sha1": "2978d9b66bb219669f8b33a05560c1c8a7374810"
+      }
+    ]
   },
   {
     "id": "bh-al-najma-club",
@@ -5480,231 +3223,15 @@
     "founded": 1946,
     "source": "https://en.wikipedia.org/wiki/Al_Najma_Club",
     "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "bh-east-riffa-club",
-    "en": "East Riffa Club",
-    "ar": "الرفاع الشرقي",
-    "aliases": [],
-    "country": "BH",
-    "region": "GCC",
-    "league": "Bahraini Premier League",
-    "stadium": "Bahrain National Stadium",
-    "founded": 1958,
-    "source": "https://en.wikipedia.org/wiki/East_Riffa_Club",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "bh-malkiya-club",
-    "en": "Malkiya Club",
-    "ar": "المالكية",
-    "aliases": [],
-    "country": "BH",
-    "region": "GCC",
-    "league": "Bahraini Premier League",
-    "stadium": "Madinat 'Isa Stadium",
-    "founded": 1968,
-    "source": "https://en.wikipedia.org/wiki/Malkiya_Club",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "bh-manama-club-football",
-    "en": "Manama Club",
-    "ar": "المنامة",
-    "aliases": [],
-    "country": "BH",
-    "region": "GCC",
-    "league": "Bahraini Premier League",
-    "stadium": "Bahrain National Stadium",
-    "founded": 1946,
-    "source": "https://en.wikipedia.org/wiki/Manama_Club_(football)",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "bh-sitra-club",
-    "en": "Sitra Club",
-    "ar": "سترة",
-    "aliases": [],
-    "country": "BH",
-    "region": "GCC",
-    "league": "Bahraini Premier League",
-    "stadium": null,
-    "founded": 1957,
-    "source": "https://en.wikipedia.org/wiki/Sitra_Club",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "bh-al-hala-club",
-    "en": "Al Hala Club",
-    "ar": "الحالة",
-    "aliases": [],
-    "country": "BH",
-    "region": "GCC",
-    "league": "Bahraini Second Division",
-    "stadium": "Al Muharraq Stadium",
-    "founded": 1955,
-    "source": "https://en.wikipedia.org/wiki/Al_Hala_Club",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "bh-al-ittihad-club-bahrain",
-    "en": "Al-Ittihad Club (Bahrain)",
-    "ar": "الاتحاد البحريني",
-    "aliases": [],
-    "country": "BH",
-    "region": "GCC",
-    "league": "Bahraini Second Division",
-    "stadium": "Bahrain National Stadium",
-    "founded": 1952,
-    "source": "https://en.wikipedia.org/wiki/Al-Ittihad_Club_(Bahrain)",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "bh-al-shabab",
-    "en": "Al Shabab (BH)",
-    "ar": "الشباب البحريني",
-    "aliases": [],
-    "country": "BH",
-    "region": "GCC",
-    "league": "Bahraini Second Division",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/second-division-league-2026-2027/81632",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "bh-al-tadhamun",
-    "en": "Al Tadhamun",
-    "ar": "التضامن البحريني",
-    "aliases": [],
-    "country": "BH",
-    "region": "GCC",
-    "league": "Bahraini Second Division",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/second-division-league-2026-2027/81632",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "bh-bahrain-club",
-    "en": "Bahrain Club",
-    "ar": "البحرين",
-    "aliases": [],
-    "country": "BH",
-    "region": "GCC",
-    "league": "Bahraini Second Division",
-    "stadium": null,
-    "founded": 1936,
-    "source": "https://en.wikipedia.org/wiki/Bahrain_Club",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "bh-bouri-sc",
-    "en": "Bouri SC",
-    "ar": "بوري",
-    "aliases": [],
-    "country": "BH",
-    "region": "GCC",
-    "league": "Bahraini Second Division",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/second-division-league-2026-2027/81632",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "bh-budaiya",
-    "en": "Budaiya",
-    "ar": "البديع",
-    "aliases": [],
-    "country": "BH",
-    "region": "GCC",
-    "league": "Bahraini Second Division",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/second-division-league-2026-2027/81632",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "bh-busaiteen-club",
-    "en": "Busaiteen Club",
-    "ar": "البسيتين",
-    "aliases": [],
-    "country": "BH",
-    "region": "GCC",
-    "league": "Bahraini Second Division",
-    "stadium": "Busaiteen Stadium",
-    "founded": 1945,
-    "source": "https://en.wikipedia.org/wiki/Busaiteen_Club",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "bh-etehad-al-reef",
-    "en": "Etehad Al Reef",
-    "ar": "اتحاد الريف",
-    "aliases": [],
-    "country": "BH",
-    "region": "GCC",
-    "league": "Bahraini Second Division",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/second-division-league-2026-2027/81632",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "bh-galali",
-    "en": "Galali",
-    "ar": "قلالي",
-    "aliases": [],
-    "country": "BH",
-    "region": "GCC",
-    "league": "Bahraini Second Division",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/second-division-league-2026-2027/81632",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "bh-isa-town",
-    "en": "Isa Town",
-    "ar": "مدينة عيسى",
-    "aliases": [],
-    "country": "BH",
-    "region": "GCC",
-    "league": "Bahraini Second Division",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/second-division-league-2026-2027/81632",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "bh-umm-al-hassam",
-    "en": "Umm Al Hassam",
-    "ar": "أم الحصم",
-    "aliases": [],
-    "country": "BH",
-    "region": "GCC",
-    "league": "Bahraini Second Division",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/second-division-league-2026-2027/81632",
-    "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "bh-al-najma-club.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/bahrain/al-najma/",
+        "license": "Non-commercial fan project",
+        "sha1": "ec2884ffac23daa153b2e2a2787d968ea143bde2"
+      }
+    ]
   },
   {
     "id": "ae-ajman-club",
@@ -5718,7 +3245,15 @@
     "founded": 1974,
     "source": "https://en.wikipedia.org/wiki/Ajman_Club",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "ae-ajman-club.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/uae/ajman/",
+        "license": "Non-commercial fan project",
+        "sha1": "54aecc2a86bcfab85cf15906025b441f03ae2b42"
+      }
+    ]
   },
   {
     "id": "ae-al-dhafra-fc",
@@ -5732,7 +3267,15 @@
     "founded": 2000,
     "source": "https://en.wikipedia.org/wiki/Al_Dhafra_FC",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "ae-al-dhafra-fc.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/uae/al-dhafra/",
+        "license": "Non-commercial fan project",
+        "sha1": "21276b3f8a996bc4b389024431c2e99aaa81b33b"
+      }
+    ]
   },
   {
     "id": "ae-al-nasr-sc-dubai",
@@ -5746,7 +3289,15 @@
     "founded": 1945,
     "source": "https://en.wikipedia.org/wiki/Al-Nasr_SC_(Dubai)",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "ae-al-nasr-sc-dubai.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/uae/al-nasr/",
+        "license": "Non-commercial fan project",
+        "sha1": "7f90c6db1203bd61e593662e4d3c9976a734564c"
+      }
+    ]
   },
   {
     "id": "ae-al-wahda-fc",
@@ -5760,7 +3311,15 @@
     "founded": 1984,
     "source": "https://en.wikipedia.org/wiki/Al_Wahda_FC",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "ae-al-wahda-fc.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/uae/al-wahda/",
+        "license": "Non-commercial fan project",
+        "sha1": "5b70206fb735fc3ea01daf33217795afa7413b5d"
+      }
+    ]
   },
   {
     "id": "ae-baniyas-club",
@@ -5774,7 +3333,15 @@
     "founded": 1982,
     "source": "https://en.wikipedia.org/wiki/Baniyas_Club",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "ae-baniyas-club.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/uae/baniyas/",
+        "license": "Non-commercial fan project",
+        "sha1": "6f351c519ba01f93e8efcff261f3aa366c2139f1"
+      }
+    ]
   },
   {
     "id": "ae-hatta-club",
@@ -5788,7 +3355,15 @@
     "founded": 1981,
     "source": "https://en.wikipedia.org/wiki/Hatta_Club",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "ae-hatta-club.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/uae/hatta/",
+        "license": "Non-commercial fan project",
+        "sha1": "39b950fd0ac6bc80a6b1eaff5bdd89706b631adc"
+      }
+    ]
   },
   {
     "id": "ae-kalba-fc",
@@ -5802,7 +3377,15 @@
     "founded": 1972,
     "source": "https://en.wikipedia.org/wiki/Kalba_FC",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "ae-kalba-fc.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/uae/al-ittihad-kalba/",
+        "license": "Non-commercial fan project",
+        "sha1": "fd91e288f6953e034a0ba151a2ecf24606125feb"
+      }
+    ]
   },
   {
     "id": "ae-khor-fakkan-club",
@@ -5816,7 +3399,15 @@
     "founded": 1981,
     "source": "https://en.wikipedia.org/wiki/Khor_Fakkan_Club",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "ae-khor-fakkan-club.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/uae/khorfakkan/",
+        "license": "Non-commercial fan project",
+        "sha1": "f819ef62a674964f6b8858a8aa718e1bf3494b7e"
+      }
+    ]
   },
   {
     "id": "ae-sharjah-fc",
@@ -5830,7 +3421,15 @@
     "founded": 1966,
     "source": "https://en.wikipedia.org/wiki/Sharjah_FC",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "ae-sharjah-fc.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/uae/sharjah/",
+        "license": "Non-commercial fan project",
+        "sha1": "283fc517e965e6360e398d2a6325226a21e07d24"
+      }
+    ]
   },
   {
     "id": "ae-united-fc-dubai",
@@ -5857,132 +3456,6 @@
     ]
   },
   {
-    "id": "ae-al-arabi-sc-uae",
-    "en": "Al-Arabi SC (UAE)",
-    "ar": "العربي الإماراتي",
-    "aliases": [],
-    "country": "AE",
-    "region": "GCC",
-    "league": "UAE First Division League",
-    "stadium": "Umm al Quwain Stadium",
-    "founded": 1972,
-    "source": "https://en.wikipedia.org/wiki/Al-Arabi_SC_(UAE)",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "ae-emirates-club",
-    "en": "Emirates Club",
-    "ar": "الإمارات",
-    "aliases": [],
-    "country": "AE",
-    "region": "GCC",
-    "league": "UAE First Division League",
-    "stadium": "Emirates Club Stadium",
-    "founded": 1969,
-    "source": "https://en.wikipedia.org/wiki/Emirates_Club",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "ae-forte-virtus-fc",
-    "en": "Forte Virtus FC",
-    "ar": "فورتي فيرتوس",
-    "aliases": [],
-    "country": "AE",
-    "region": "GCC",
-    "league": "UAE First Division League",
-    "stadium": null,
-    "founded": 2020,
-    "source": "https://en.wikipedia.org/wiki/Forte_Virtus_FC",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "ae-fc-palm-city",
-    "en": "FC Palm City",
-    "ar": "بالم سيتي",
-    "aliases": [],
-    "country": "AE",
-    "region": "GCC",
-    "league": "UAE First Division League",
-    "stadium": null,
-    "founded": 2023,
-    "source": "https://en.wikipedia.org/wiki/FC_Palm_City",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "ae-al-orooba-club",
-    "en": "Al Orooba Club",
-    "ar": "العروبة الإماراتي",
-    "aliases": [],
-    "country": "AE",
-    "region": "GCC",
-    "league": "UAE First Division League",
-    "stadium": "Al Sharqi Stadium",
-    "founded": 1972,
-    "source": "https://en.wikipedia.org/wiki/Al_Orooba_Club",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "ae-dibba-al-hisn-sc",
-    "en": "Dibba Al-Hisn SC",
-    "ar": "دبا الحصن",
-    "aliases": [],
-    "country": "AE",
-    "region": "GCC",
-    "league": "UAE First Division League",
-    "stadium": "Dibba Stadium",
-    "founded": 1980,
-    "source": "https://en.wikipedia.org/wiki/Dibba_Al-Hisn_SC",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "ae-fujairah-fc",
-    "en": "Fujairah FC",
-    "ar": "الفجيرة",
-    "aliases": [],
-    "country": "AE",
-    "region": "GCC",
-    "league": "UAE First Division League",
-    "stadium": "Fujairah Club Stadium",
-    "founded": 1968,
-    "source": "https://en.wikipedia.org/wiki/Fujairah_FC",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "ae-al-dhaid-sc",
-    "en": "Al Dhaid SC",
-    "ar": "الذيد",
-    "aliases": [],
-    "country": "AE",
-    "region": "GCC",
-    "league": "UAE First Division League",
-    "stadium": "Al-Dhaid Stadium",
-    "founded": 1980,
-    "source": "https://en.wikipedia.org/wiki/Al_Dhaid_SC",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "ae-al-hamriyah-sc",
-    "en": "Al Hamriyah SC",
-    "ar": "الحمرية",
-    "aliases": [],
-    "country": "AE",
-    "region": "GCC",
-    "league": "UAE First Division League",
-    "stadium": "Al Hamriya Sports Club Stadium",
-    "founded": 1984,
-    "source": "https://en.wikipedia.org/wiki/Al_Hamriyah_SC",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
     "id": "ae-dibba-scc",
     "en": "Dibba SCC",
     "ar": "دبا الفجيرة",
@@ -5994,7 +3467,15 @@
     "founded": null,
     "source": "https://globalsportsarchive.com/en/soccer/competition/first-division-league-2026-2027/81053",
     "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "ae-dibba-scc.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/uae/dibba-al-fujairah/",
+        "license": "Non-commercial fan project",
+        "sha1": "8167d1370c91bb8e883932cbb358fc9dfa644fa4"
+      }
+    ]
   },
   {
     "id": "ae-al-bataeh",
@@ -6008,49 +3489,15 @@
     "founded": null,
     "source": "https://globalsportsarchive.com/en/soccer/competition/first-division-league-2026-2027/81053",
     "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "ae-gulf-united-fc",
-    "en": "Gulf United FC",
-    "ar": "غلف يونايتد",
-    "aliases": [],
-    "country": "AE",
-    "region": "GCC",
-    "league": "UAE First Division League",
-    "stadium": null,
-    "founded": 2019,
-    "source": "https://en.wikipedia.org/wiki/Gulf_United_FC",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "ae-al-jazirah-al-hamra-club",
-    "en": "Al Jazirah Al Hamra Club",
-    "ar": "الجزيرة الحمراء",
-    "aliases": [],
-    "country": "AE",
-    "region": "GCC",
-    "league": "UAE First Division League",
-    "stadium": null,
-    "founded": 1968,
-    "source": "https://en.wikipedia.org/wiki/Al_Jazirah_Al_Hamra_Club",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "ae-al-ittifaq-fc-uae",
-    "en": "Al-Ittifaq FC (UAE)",
-    "ar": "الاتفاق الإماراتي",
-    "aliases": [],
-    "country": "AE",
-    "region": "GCC",
-    "league": "UAE First Division League",
-    "stadium": null,
-    "founded": 2020,
-    "source": "https://en.wikipedia.org/wiki/Al-Ittifaq_FC_(UAE)",
-    "checked": "2026-12-14",
-    "crests": []
+    "crests": [
+      {
+        "file": "ae-al-bataeh.webp",
+        "era": "current",
+        "source": "https://football-logos.cc/ar/uae/al-bataeh/",
+        "license": "Non-commercial fan project",
+        "sha1": "a306a1a80d54415de9f405cafe98055064f1ea2e"
+      }
+    ]
   },
   {
     "id": "ae-dubai-city-f-c",
@@ -6075,551 +3522,5 @@
         "sha1": "c574663c2fde7df5e60d532c61a489c353841b92"
       }
     ]
-  },
-  {
-    "id": "ae-masfout-club",
-    "en": "Masfout Club",
-    "ar": "مصفوت",
-    "aliases": [],
-    "country": "AE",
-    "region": "GCC",
-    "league": "UAE Second Division League",
-    "stadium": "Masfut Club Stadium",
-    "founded": 1995,
-    "source": "https://en.wikipedia.org/wiki/Masfout_Club",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "ae-modern-sport-fc",
-    "en": "Modern Sport FC",
-    "ar": "مودرن سبورت",
-    "aliases": [],
-    "country": "AE",
-    "region": "GCC",
-    "league": "UAE Second Division League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/second-division-league-2026-2027/81055",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "ae-rimal-al-sahra-sc",
-    "en": "Rimal Al Sahra SC",
-    "ar": "رمال الصحراء",
-    "aliases": [],
-    "country": "AE",
-    "region": "GCC",
-    "league": "UAE Second Division League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/second-division-league-2026-2027/81055",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "ae-al-ittihad-fc",
-    "en": "Al Ittihad FC",
-    "ar": "الاتحاد الإماراتي",
-    "aliases": [],
-    "country": "AE",
-    "region": "GCC",
-    "league": "UAE Second Division League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/second-division-league-2026-2027/81055",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "ae-arabian-falcons-fc",
-    "en": "Arabian Falcons FC",
-    "ar": "أرابيان فالكونز",
-    "aliases": [],
-    "country": "AE",
-    "region": "GCC",
-    "league": "UAE Second Division League",
-    "stadium": null,
-    "founded": 2023,
-    "source": "https://en.wikipedia.org/wiki/Arabian_Falcons_FC",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "ae-nova-star-sc",
-    "en": "Nova Star SC",
-    "ar": "نوفا ستار",
-    "aliases": [],
-    "country": "AE",
-    "region": "GCC",
-    "league": "UAE Second Division League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/second-division-league-2026-2027/81055",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "ae-fursan-hispania-fc",
-    "en": "Fursan Hispania FC",
-    "ar": "فرسان هيسبانيا",
-    "aliases": [],
-    "country": "AE",
-    "region": "GCC",
-    "league": "UAE Second Division League",
-    "stadium": null,
-    "founded": 2020,
-    "source": "https://en.wikipedia.org/wiki/Fursan_Hispania_FC",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "ae-precision-football",
-    "en": "Precision Football",
-    "ar": "بريسيجن",
-    "aliases": [],
-    "country": "AE",
-    "region": "GCC",
-    "league": "UAE Second Division League",
-    "stadium": null,
-    "founded": 2023,
-    "source": "https://en.wikipedia.org/wiki/Precision_Football",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "ae-baynounah-sc",
-    "en": "Baynounah SC",
-    "ar": "بينونة",
-    "aliases": [],
-    "country": "AE",
-    "region": "GCC",
-    "league": "UAE Second Division League",
-    "stadium": null,
-    "founded": 2019,
-    "source": "https://en.wikipedia.org/wiki/Baynounah_SC",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "ae-legentus-fc",
-    "en": "Legentus FC",
-    "ar": "ليجنتوس",
-    "aliases": [],
-    "country": "AE",
-    "region": "GCC",
-    "league": "UAE Second Division League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/second-division-league-2026-2027/81055",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "ae-al-rams-club",
-    "en": "Al Rams Club",
-    "ar": "الرمس",
-    "aliases": [],
-    "country": "AE",
-    "region": "GCC",
-    "league": "UAE Second Division League",
-    "stadium": null,
-    "founded": 1965,
-    "source": "https://en.wikipedia.org/wiki/Al_Rams_Club",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "ae-royal-fc-dubai",
-    "en": "Royal FC Dubai",
-    "ar": "رويال دبي",
-    "aliases": [],
-    "country": "AE",
-    "region": "GCC",
-    "league": "UAE Second Division League",
-    "stadium": "Al Hamra Stadium",
-    "founded": 2021,
-    "source": "https://en.wikipedia.org/wiki/Royal_FC_Dubai",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "ae-majd-fc",
-    "en": "Majd FC",
-    "ar": "مجد",
-    "aliases": [],
-    "country": "AE",
-    "region": "GCC",
-    "league": "UAE Second Division League",
-    "stadium": null,
-    "founded": 2022,
-    "source": "https://en.wikipedia.org/wiki/Majd_FC",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "ae-ise-fc",
-    "en": "ISE FC",
-    "ar": "آي إس إي",
-    "aliases": [],
-    "country": "AE",
-    "region": "GCC",
-    "league": "UAE Third Division League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/third-division-league-2026-2027/81056",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "ae-desert-falcon-fc",
-    "en": "Desert Falcon FC",
-    "ar": "ديزرت فالكون",
-    "aliases": [],
-    "country": "AE",
-    "region": "GCC",
-    "league": "UAE Third Division League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/third-division-league-2026-2027/81056",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "ae-al-fath-fc",
-    "en": "Al Fath FC",
-    "ar": "الفتح الإماراتي",
-    "aliases": [],
-    "country": "AE",
-    "region": "GCC",
-    "league": "UAE Third Division League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/third-division-league-2026-2027/81056",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "ae-fc-al-madinah",
-    "en": "FC Al Madinah",
-    "ar": "المدينة",
-    "aliases": [],
-    "country": "AE",
-    "region": "GCC",
-    "league": "UAE Third Division League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/third-division-league-2026-2027/81056",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "ae-red-castle-fc",
-    "en": "Red Castle FC",
-    "ar": "ريد كاسل",
-    "aliases": [],
-    "country": "AE",
-    "region": "GCC",
-    "league": "UAE Third Division League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/third-division-league-2026-2027/81056",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "ae-dubai-irish-fc",
-    "en": "Dubai Irish FC",
-    "ar": "دبي آيرش",
-    "aliases": [],
-    "country": "AE",
-    "region": "GCC",
-    "league": "UAE Third Division League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/third-division-league-2026-2027/81056",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "ae-al-shahama-fc",
-    "en": "Al Shahama FC",
-    "ar": "الشهامة",
-    "aliases": [],
-    "country": "AE",
-    "region": "GCC",
-    "league": "UAE Third Division League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/third-division-league-2026-2027/81056",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "ae-the-football-circle",
-    "en": "The Football Circle",
-    "ar": "ذا فوتبول سيركل",
-    "aliases": [],
-    "country": "AE",
-    "region": "GCC",
-    "league": "UAE Third Division League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/third-division-league-2026-2027/81056",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "ae-maracuja-fc",
-    "en": "Maracuja FC",
-    "ar": "ماراكوجا",
-    "aliases": [],
-    "country": "AE",
-    "region": "GCC",
-    "league": "UAE Third Division League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/third-division-league-2026-2027/81056",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "ae-phoenix-united-fc",
-    "en": "Phoenix United FC",
-    "ar": "فينيكس يونايتد",
-    "aliases": [],
-    "country": "AE",
-    "region": "GCC",
-    "league": "UAE Third Division League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/third-division-league-2026-2027/81056",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "ae-stryx-fc",
-    "en": "Stryx FC",
-    "ar": "ستريكس",
-    "aliases": [],
-    "country": "AE",
-    "region": "GCC",
-    "league": "UAE Third Division League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/third-division-league-2026-2027/81056",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "ae-olympic-fc",
-    "en": "Olympic FC",
-    "ar": "أولمبيك",
-    "aliases": [],
-    "country": "AE",
-    "region": "GCC",
-    "league": "UAE Third Division League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/third-division-league-2026-2027/81056",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "ae-stallions-fc",
-    "en": "Stallions FC",
-    "ar": "ستاليونز",
-    "aliases": [],
-    "country": "AE",
-    "region": "GCC",
-    "league": "UAE Third Division League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/third-division-league-2026-2027/81056",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "ae-pass",
-    "en": "PASS",
-    "ar": "باس",
-    "aliases": [],
-    "country": "AE",
-    "region": "GCC",
-    "league": "UAE Third Division League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/third-division-league-2026-2027/81056",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "ae-g-reds-fc",
-    "en": "G-Reds FC",
-    "ar": "جي ريدز",
-    "aliases": [],
-    "country": "AE",
-    "region": "GCC",
-    "league": "UAE Third Division League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/third-division-league-2026-2027/81056",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "ae-al-hiyar-fc",
-    "en": "Al Hiyar FC",
-    "ar": "الهير",
-    "aliases": [],
-    "country": "AE",
-    "region": "GCC",
-    "league": "UAE Third Division League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/third-division-league-2026-2027/81056",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "ae-al-granada-fc",
-    "en": "Al Granada FC",
-    "ar": "غرناطة",
-    "aliases": [],
-    "country": "AE",
-    "region": "GCC",
-    "league": "UAE Third Division League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/third-division-league-2026-2027/81056",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "ae-united-sport-fc",
-    "en": "United Sport FC",
-    "ar": "يونايتد سبورت",
-    "aliases": [],
-    "country": "AE",
-    "region": "GCC",
-    "league": "UAE Third Division League",
-    "stadium": "As-hab Al-Himam Stadium",
-    "founded": 2020,
-    "source": "https://en.wikipedia.org/wiki/United_Sport_FC",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "ae-athletic-fc",
-    "en": "Athletic FC",
-    "ar": "أتلتيك",
-    "aliases": [],
-    "country": "AE",
-    "region": "GCC",
-    "league": "UAE Third Division League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/third-division-league-2026-2027/81056",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "ae-al-etihad-sa",
-    "en": "Al Etihad SA",
-    "ar": "الاتحاد الرياضي",
-    "aliases": [],
-    "country": "AE",
-    "region": "GCC",
-    "league": "UAE Third Division League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/third-division-league-2026-2027/81056",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "ae-madenat-fc",
-    "en": "Madenat FC",
-    "ar": "مدينة",
-    "aliases": [],
-    "country": "AE",
-    "region": "GCC",
-    "league": "UAE Third Division League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/third-division-league-2026-2027/81056",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "ae-golden-star-fc",
-    "en": "Golden Star FC",
-    "ar": "جولدن ستار",
-    "aliases": [],
-    "country": "AE",
-    "region": "GCC",
-    "league": "UAE Third Division League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/third-division-league-2026-2027/81056",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "ae-emerald-sc",
-    "en": "Emerald SC",
-    "ar": "إميرالد",
-    "aliases": [],
-    "country": "AE",
-    "region": "GCC",
-    "league": "UAE Third Division League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/third-division-league-2026-2027/81056",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "ae-f-frank-fa",
-    "en": "F. Frank FA",
-    "ar": "إف فرانك",
-    "aliases": [],
-    "country": "AE",
-    "region": "GCC",
-    "league": "UAE Third Division League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/third-division-league-2026-2027/81056",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "ae-dragon-city-fc",
-    "en": "Dragon City FC",
-    "ar": "دراغون سيتي",
-    "aliases": [],
-    "country": "AE",
-    "region": "GCC",
-    "league": "UAE Third Division League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/third-division-league-2026-2027/81056",
-    "checked": "2026-12-14",
-    "crests": []
-  },
-  {
-    "id": "ae-sma-almohtarefeen-fc",
-    "en": "Sma Almohtarefeen FC",
-    "ar": "سما المحترفين",
-    "aliases": [],
-    "country": "AE",
-    "region": "GCC",
-    "league": "UAE Third Division League",
-    "stadium": null,
-    "founded": null,
-    "source": "https://globalsportsarchive.com/en/soccer/competition/third-division-league-2026-2027/81056",
-    "checked": "2026-12-14",
-    "crests": []
   }
 ]

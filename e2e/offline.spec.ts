@@ -33,7 +33,7 @@ test('the bilingual privacy notice opens as a standalone page offline', async ({
     await navigator.serviceWorker.ready
   })
   await page.waitForFunction(() => navigator.serviceWorker.controller !== null)
-  const link = page.locator('footer a')
+  const link = page.locator('footer a[href$="privacy.html"]')
   await expect(link).toHaveAttribute('href', '/football-memory/privacy.html')
   await context.setOffline(true)
   await page.goto('./privacy.html')
